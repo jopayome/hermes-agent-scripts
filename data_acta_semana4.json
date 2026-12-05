@@ -1,0 +1,1822 @@
+[
+  {
+    "ficha": 35,
+    "cruce": "C14 K66",
+    "codigo_cron": "C14XK66",
+    "direccion": "Calle 14 con Carrera 66",
+    "ubicacion_db": "CALLE 14 con CARRERA 66",
+    "fecha": "06/11/2026",
+    "hora_ini": "12:30",
+    "hora_fin": "13:10",
+    "firmas": "Juan David Rivas (SM) + Luis Mendoza (UT)",
+    "controlador_sn": "Cross (4456)",
+    "condicion_5_4": "FUNCIONAL",
+    "validacion_5_4": "Validado en campo",
+    "equipos_5_4": "Dual*",
+    "obs_5_4": "Funcionando con equipo y mobiliario de la SM, equipo y mobiliario SSI instalado sin funcionar. Al realizar prueba de lámparas, un módulo rojo de semáforo vehicular S1 no encendió.",
+    "condicion_general": "FUNCIONAL — Validado en campo (Dual*)",
+    "obs_campo": "(Dual*) Funcionando con equipo y mobiliario de la Secretaría de Movilidad; equipo controlador Cross Rs4s (SN 4456) y mobiliario de SSI instalados sin funcionar. Al realizar la prueba de lámparas en campo, un (1) módulo rojo de semáforo vehicular S1 no encendió.",
+    "resumen_ccd": "51 insumos registrados por CCD (44 catalogados como 'Instalado Funcional' y 7 como 'Instalado no funcional'). Observaciones textuales CCD: CONTROLADOR DE TRAFICO 32 GRUPOS: Se encuentra funcional , pero no enciende la pantalla de la controladora.; UPS 1 KVA: El equipo se encuentra instalado pero no esta encendido al realizar el inventario.; SWITCH: El equipo se encuentra instalado pero no esta encendido al realizar el inventario.; TRANSCIVER: El equipo se encuentra instalado pero no esta encendido al realizar el inventario.; CAMARAS DE MONITOREO - FLIR: La camara esta instalada pero no se puede validar imagen.; SEMAFOROS S1 - 200 mm: Led verde no funciona; ITS Bluetooth-Wifi: El equipo se encuentra almacenado no funcional en el armario de la interseccion.; POSTES T2, 6.50 mts: Tiene tensor.",
+    "ccd_func": 44,
+    "ccd_nofunc": 7,
+    "pdf_maint": "Item_35_C14_K66_Requerimiento_Mantenimiento.pdf",
+    "total_ccd": 51,
+    "total_campo": 51,
+    "total_maint": 7,
+    "maint_items": [
+      {
+        "desc": "UPS 1 KVA (UND)",
+        "marca": "Apc",
+        "serial": "As2232193581",
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: El equipo se encuentra instalado pero no esta encendido al realizar el inventario.]",
+        "cant": 1
+      },
+      {
+        "desc": "SWITCH (UND)",
+        "marca": "Advantech",
+        "serial": "Kma8819279",
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: El equipo se encuentra instalado pero no esta encendido al realizar el inventario.]",
+        "cant": 1
+      },
+      {
+        "desc": "TRANSCIVER",
+        "marca": "Mikrotik",
+        "serial": "Ol22111504737",
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: El equipo se encuentra instalado pero no esta encendido al realizar el inventario.]",
+        "cant": 1
+      },
+      {
+        "desc": "CAMARAS DE MONITOREO - FLIR (UND)",
+        "marca": "Flir",
+        "serial": "539893",
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: La camara esta instalada pero no se puede validar imagen.]",
+        "cant": 1
+      },
+      {
+        "desc": "SEMAFOROS S1 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial": "SIN SERIAL",
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: Led verde no funciona] | Campo: Verificado en campo (12/12 en total) – 1 módulo rojo S1 no enciende en prueba de lámparas",
+        "cant": 2
+      },
+      {
+        "desc": "ITS Bluetooth-Wifi",
+        "marca": "Deepblue",
+        "serial": "21731072",
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: El equipo se encuentra almacenado no funcional en el armario de la interseccion.]",
+        "cant": 1
+      }
+    ],
+    "table_items": [
+      {
+        "desc": "CONTROLADOR DE TRAFICO 32 GRUPOS (UND)",
+        "marca": "Cross",
+        "serial_ccd": "4456",
+        "serial_placa": "4456",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD) [Obs. CCD: Se encuentra funcional , pero no enciende la pantalla de la controladora.]",
+        "is_maint": false
+      },
+      {
+        "desc": "GABINETE (UND)",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "UPS 1 KVA (UND)",
+        "marca": "Apc",
+        "serial_ccd": "As2232193581",
+        "serial_placa": "As2232193581",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: El equipo se encuentra instalado pero no esta encendido al realizar el inventario.]",
+        "is_maint": true
+      },
+      {
+        "desc": "SWITCH (UND)",
+        "marca": "Advantech",
+        "serial_ccd": "Kma8819279",
+        "serial_placa": "Kma8819279",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: El equipo se encuentra instalado pero no esta encendido al realizar el inventario.]",
+        "is_maint": true
+      },
+      {
+        "desc": "TRANSCIVER",
+        "marca": "Mikrotik",
+        "serial_ccd": "Ol22111504737",
+        "serial_placa": "Ol22111504737",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: El equipo se encuentra instalado pero no esta encendido al realizar el inventario.]",
+        "is_maint": true
+      },
+      {
+        "desc": "CAMARAS DE MONITOREO - FLIR (UND)",
+        "marca": "Flir",
+        "serial_ccd": "539893",
+        "serial_placa": "539893",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: La camara esta instalada pero no se puede validar imagen.]",
+        "is_maint": true
+      },
+      {
+        "desc": "CAMARAS DE MONITOREO - FLIR (UND)",
+        "marca": "Flir",
+        "serial_ccd": "539864",
+        "serial_placa": "539864",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "CAMARAS DE MONITOREO - FLIR (UND)",
+        "marca": "Flir",
+        "serial_ccd": "539893",
+        "serial_placa": "539893",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "SEMAFOROS S1 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 2,
+        "cant_campo": 2,
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: Led verde no funciona] | Campo: Verificado en campo (12/12 en total) – 1 módulo rojo S1 no enciende en prueba de lámparas",
+        "is_maint": true
+      },
+      {
+        "desc": "SEMAFOROS S1 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 10,
+        "cant_campo": 10,
+        "estado": "Instalado – Funcional (CCD) | Campo: Verificado en campo (12/12 en total) – 1 módulo rojo S1 no enciende en prueba de lámparas",
+        "is_maint": false
+      },
+      {
+        "desc": "SEMAFOROS S3 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 17,
+        "cant_campo": 17,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "ITS Bluetooth-Wifi",
+        "marca": "Deepblue",
+        "serial_ccd": "21731072",
+        "serial_placa": "21731072",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: El equipo se encuentra almacenado no funcional en el armario de la interseccion.]",
+        "is_maint": true
+      },
+      {
+        "desc": "POSTES  T1 X",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 2,
+        "cant_campo": 2,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "POSTES T1, 3.80 mts",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 7,
+        "cant_campo": 7,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "POSTES T2, 4.50 mts",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "POSTES T2, 6.50 mts",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 3,
+        "cant_campo": 3,
+        "estado": "Instalado – Funcional (CCD) [Obs. CCD: Tiene tensor]",
+        "is_maint": false
+      }
+    ],
+    "excluded": false,
+    "all_zero": false
+  },
+  {
+    "ficha": 36,
+    "cruce": "C14 K56",
+    "codigo_cron": "C14XK56",
+    "direccion": "Calle 14 con Carrera 56",
+    "ubicacion_db": "CALLEL 14 con CARRERA 56",
+    "fecha": "09/11/2026",
+    "hora_ini": "09:20",
+    "hora_fin": "10:00",
+    "firmas": "Juan David Rivas (SM) + Luis Mendoza (UT)",
+    "controlador_sn": "Cross (4463)",
+    "condicion_5_4": "FUNCIONAL",
+    "validacion_5_4": "Validado en campo",
+    "equipos_5_4": "Dual*",
+    "obs_5_4": "Funcionando con equipo controlador y mobiliario de la SM, equipo controlador y mobiliario de SSI instalado sin funcionar.",
+    "condicion_general": "FUNCIONAL — Validado en campo (Dual*)",
+    "obs_campo": "(Dual*) Funcionando con equipo controlador y mobiliario de la Secretaría de Movilidad; equipo controlador Cross Rs4s (SN 4463) y mobiliario de SSI instalados sin funcionar (49 de 49 insumos verificados físicamente).",
+    "resumen_ccd": "49 insumos registrados por CCD (47 catalogados como 'Instalado Funcional' y 2 como 'Instalado no funcional'). Observaciones textuales CCD: CONTROLADOR DE TRAFICO 32 GRUPOS: El equipo se encuentra instalado funcional, pero al validar la interseccion y el armario este no se encontraba encendido ..",
+    "ccd_func": 47,
+    "ccd_nofunc": 2,
+    "pdf_maint": "",
+    "total_ccd": 49,
+    "total_campo": 49,
+    "total_maint": 2,
+    "maint_items": [
+      {
+        "desc": "CONTROLADOR DE TRAFICO 32 GRUPOS (UND)",
+        "marca": "Cross",
+        "serial": "4463",
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: El equipo se encuentra instalado funcional, pero al validar la interseccion y el armario este no se encontraba encendido .]",
+        "cant": 1
+      },
+      {
+        "desc": "CAMARAS DE MONITOREO - FLIR (UND)",
+        "marca": "Flir",
+        "serial": "SIN SERIAL",
+        "estado": "Instalado – No Funcional (CCD)",
+        "cant": 1
+      }
+    ],
+    "table_items": [
+      {
+        "desc": "CONTROLADOR DE TRAFICO 32 GRUPOS (UND)",
+        "marca": "Cross",
+        "serial_ccd": "4463",
+        "serial_placa": "4463",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: El equipo se encuentra instalado funcional, pero al validar la interseccion y el armario este no se encontraba encendido .]",
+        "is_maint": true
+      },
+      {
+        "desc": "GABINETE (UND)",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "UPS 1 KVA (UND)",
+        "marca": "Apc",
+        "serial_ccd": "As2232193583",
+        "serial_placa": "As2232193583 (Sin Serie en placa)",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "SWITCH (UND)",
+        "marca": "Advantech",
+        "serial_ccd": "Kma8717083",
+        "serial_placa": "Kma8717083",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "TRANSCIVER",
+        "marca": "Mikrotik",
+        "serial_ccd": "Ol22111504738",
+        "serial_placa": "Ol22111504738",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "CAMARAS DE MONITOREO - FLIR (UND)",
+        "marca": "Flir",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – No Funcional (CCD)",
+        "is_maint": true
+      },
+      {
+        "desc": "SEMAFOROS S1 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 14,
+        "cant_campo": 14,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "SEMAFOROS S3 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 16,
+        "cant_campo": 16,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "SEMAFOROS S4 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "POSTES  T1 X",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 3,
+        "cant_campo": 3,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "POSTES T1, 3.80 mts",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 5,
+        "cant_campo": 5,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "POSTES T2, 4.50 mts",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 2,
+        "cant_campo": 2,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "POSTES T2, 5.50 mts",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 2,
+        "cant_campo": 2,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      }
+    ],
+    "excluded": false,
+    "all_zero": false
+  },
+  {
+    "ficha": 37,
+    "cruce": "C14 K44",
+    "codigo_cron": "C14XK44",
+    "direccion": "Calle 14 con Carrera 44",
+    "ubicacion_db": "CALLEL 14 con CARRERA 44",
+    "fecha": "09/11/2026",
+    "hora_ini": "10:15",
+    "hora_fin": "10:40",
+    "firmas": "Jimmy Opayome (SM) + Juan David Rivas (SM) + Luis Mendoza (UT)",
+    "controlador_sn": "Cross (4457)",
+    "condicion_5_4": "NO FUNCIONAL",
+    "validacion_5_4": "Validado y NO aceptado para recepción",
+    "equipos_5_4": "SSI",
+    "obs_5_4": "Operando con equipos del proyecto SSI. Se constatan cuatro (4) módulos ópticos rojos de semáforos vehiculares S1 fuera de servicio por falta de mantenimiento correctivo.",
+    "condicion_general": "NO FUNCIONAL — Validado y NO aceptado para recepción (SSI)",
+    "obs_campo": "Operando con equipos del proyecto SSI (Cross SN 4457); sin embargo, se constatan cuatro (4) módulos ópticos rojos de semáforos vehiculares S1 apagados/fuera de servicio por falta de mantenimiento correctivo, razón por la cual se califica como Validado y NO aceptado para recepción.",
+    "resumen_ccd": "46 insumos registrados por CCD (40 catalogados como 'Instalado Funcional' y 6 como 'Instalado no funcional'). Observaciones textuales CCD: SEMAFOROS S1 - 200 mm: Led rojo no funciona; SEMAFOROS S1 - 200 mm: Led rojo baja intensidad; SEMAFOROS S3 - 200 mm: Led rojo no funciona; SEMAFOROS S3 - 200 mm: Led rojo baja intensidad.",
+    "ccd_func": 40,
+    "ccd_nofunc": 6,
+    "pdf_maint": "Item_37_C14_K44_Requerimiento_Mantenimiento.pdf",
+    "total_ccd": 46,
+    "total_campo": 46,
+    "total_maint": 6,
+    "maint_items": [
+      {
+        "desc": "SEMAFOROS S1 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial": "SIN SERIAL",
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: Led rojo no funciona; Led rojo baja intensidad] | Campo: 4 módulos rojos S1 fuera de servicio por falta de mantenimiento correctivo",
+        "cant": 2
+      },
+      {
+        "desc": "SEMAFOROS S3 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial": "SIN SERIAL",
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: Led rojo no funciona; Led rojo baja intensidad]",
+        "cant": 3
+      },
+      {
+        "desc": "ITS Bluetooth-Wifi",
+        "marca": "Deepblue",
+        "serial": "SIN SERIAL",
+        "estado": "Instalado – No Funcional (CCD)",
+        "cant": 1
+      }
+    ],
+    "table_items": [
+      {
+        "desc": "CONTROLADOR DE TRAFICO 32 GRUPOS (UND)",
+        "marca": "Cross",
+        "serial_ccd": "4457",
+        "serial_placa": "4457",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "GABINETE (UND)",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "UPS 1 KVA (UND)",
+        "marca": "Apc",
+        "serial_ccd": "As2232193403",
+        "serial_placa": "As2232193403",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "SWITCH (UND)",
+        "marca": "Advantech",
+        "serial_ccd": "Kma8717108",
+        "serial_placa": "Kma8717108",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "TRANSCIVER",
+        "marca": "Mikrotik",
+        "serial_ccd": "Ol22111504740",
+        "serial_placa": "Ol22111504740",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "SEMAFOROS S1 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 2,
+        "cant_campo": 2,
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: Led rojo no funciona; Led rojo baja intensidad] | Campo: 4 módulos rojos S1 fuera de servicio por falta de mantenimiento correctivo",
+        "is_maint": true
+      },
+      {
+        "desc": "SEMAFOROS S1 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 8,
+        "cant_campo": 8,
+        "estado": "Instalado – Funcional (CCD) | Campo: 4 módulos rojos S1 fuera de servicio por falta de mantenimiento correctivo",
+        "is_maint": false
+      },
+      {
+        "desc": "SEMAFOROS S3 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 3,
+        "cant_campo": 3,
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: Led rojo no funciona; Led rojo baja intensidad]",
+        "is_maint": true
+      },
+      {
+        "desc": "SEMAFOROS S3 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 13,
+        "cant_campo": 13,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "SEMAFOROS S4 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "ITS Bluetooth-Wifi",
+        "marca": "Deepblue",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – No Funcional (CCD)",
+        "is_maint": true
+      },
+      {
+        "desc": "ITS Bluetooth-Wifi",
+        "marca": "Deepblue",
+        "serial_ccd": "21731065",
+        "serial_placa": "21731065",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "POSTES T1, 3.80 mts",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 8,
+        "cant_campo": 8,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "POSTES TRONCOCONICO T2, 5.50 mts",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 2,
+        "cant_campo": 2,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "POSTES TRONCOCONICO T2, 6.50 mts",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 2,
+        "cant_campo": 2,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      }
+    ],
+    "excluded": false,
+    "all_zero": false
+  },
+  {
+    "ficha": 38,
+    "cruce": "C14 K39",
+    "codigo_cron": "C14XK39",
+    "direccion": "Calle 14 con Carrera 39",
+    "ubicacion_db": "CALLEL 14 con CARRERA 39",
+    "fecha": "09/11/2026",
+    "hora_ini": "10:45",
+    "hora_fin": "11:15",
+    "firmas": "Jimmy Opayome (SM) + Juan David Rivas (SM) + Luis Mendoza (UT)",
+    "controlador_sn": "Cross (4454)",
+    "condicion_5_4": "NO FUNCIONAL",
+    "validacion_5_4": "Validado y NO aceptado para recepción",
+    "equipos_5_4": "SSI",
+    "obs_5_4": "Operando con equipos del proyecto SSI. Se evidencia un módulo rojo y cinco (5) módulos verdes de semáforos peatonales S3 apagados; falta un semáforo especial S4. Se recomienda mantenimiento correctivo general.",
+    "condicion_general": "NO FUNCIONAL — Validado y NO aceptado para recepción (SSI)",
+    "obs_campo": "Operando con equipos del proyecto SSI (Cross SN 4454). Se evidencia un (1) módulo rojo y cinco (5) módulos verdes de semáforos peatonales S3 apagados, y falta un (1) semáforo especial S4 en terreno (0/1 verificado; 61/62 insumos totales). Se califica como Validado y NO aceptado para recepción.",
+    "resumen_ccd": "62 insumos registrados por CCD (47 catalogados como 'Instalado Funcional' y 15 como 'Instalado no funcional'). Observaciones textuales CCD: GABINETE: Contiene grafitis; CAMARAS DE MONITOREO - FLIR: Las camaras no funcionan debido a hechos de vandalismos; SEMAFOROS S1 - 200 mm: Led rojo no funciona; SEMAFOROS S1 - 200 mm: No funciona; SEMAFOROS S1 - 200 mm: Led rojo baja intensidad; SEMAFOROS S3 - 200 mm: No funciona; SEMAFOROS S3 - 200 mm: Led rojo no funciona; SEMAFOROS S3 - 200 mm: Led rojo intermitente; SEMAFOROS S4 - 200 mm: No funcional.",
+    "ccd_func": 47,
+    "ccd_nofunc": 15,
+    "pdf_maint": "Item_38_C14_K39_Requerimiento_Mantenimiento.pdf",
+    "total_ccd": 62,
+    "total_campo": 61,
+    "total_maint": 15,
+    "maint_items": [
+      {
+        "desc": "CAMARAS DE MONITOREO - FLIR (UND)",
+        "marca": "Flir",
+        "serial": "539867",
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: Las camaras no funcionan debido a hechos de vandalismos]",
+        "cant": 1
+      },
+      {
+        "desc": "CAMARAS DE MONITOREO - FLIR (UND)",
+        "marca": "Flir",
+        "serial": "539892",
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: Las camaras no funcionan debido a hechos de vandalismos]",
+        "cant": 1
+      },
+      {
+        "desc": "SEMAFOROS S1 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial": "SIN SERIAL",
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: Led rojo no funciona; No funciona; Led rojo baja intensidad]",
+        "cant": 5
+      },
+      {
+        "desc": "SEMAFOROS S3 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial": "SIN SERIAL",
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: No funciona; Led rojo no funciona; Led rojo intermitente] | Campo: 1 módulo rojo y 5 módulos verdes peatonales S3 sin encender",
+        "cant": 6
+      },
+      {
+        "desc": "SEMAFOROS S4 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial": "SIN SERIAL",
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: No funcional] | Campo: Faltante en campo (0/1 verificado)",
+        "cant": 1
+      },
+      {
+        "desc": "ITS Bluetooth-Wifi",
+        "marca": "Deepblue",
+        "serial": "SIN SERIAL",
+        "estado": "Instalado – No Funcional (CCD)",
+        "cant": 1
+      }
+    ],
+    "table_items": [
+      {
+        "desc": "CONTROLADOR DE TRAFICO 32 GRUPOS (UND)",
+        "marca": "Cross",
+        "serial_ccd": "4454",
+        "serial_placa": "4454",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "GABINETE (UND)",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD) [Obs. CCD: Contiene grafitis]",
+        "is_maint": false
+      },
+      {
+        "desc": "UPS 1 KVA (UND)",
+        "marca": "Apc",
+        "serial_ccd": "As2232193395",
+        "serial_placa": "As2232193395",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "SWITCH (UND)",
+        "marca": "Advantech",
+        "serial_ccd": "Kma8717096",
+        "serial_placa": "Kma8717096",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "WIRELESS LTE - DIGI (UND)",
+        "marca": "Digi",
+        "serial_ccd": "Ix20100903012304",
+        "serial_placa": "Ix20100903012304",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "TRANSCIVER",
+        "marca": "Mikrotik",
+        "serial_ccd": "Ol22111504736",
+        "serial_placa": "Ol22111504736",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "CAMARAS DE MONITOREO - FLIR (UND)",
+        "marca": "Flir",
+        "serial_ccd": "539867",
+        "serial_placa": "539867",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: Las camaras no funcionan debido a hechos de vandalismos]",
+        "is_maint": true
+      },
+      {
+        "desc": "CAMARAS DE MONITOREO - FLIR (UND)",
+        "marca": "Flir",
+        "serial_ccd": "539892",
+        "serial_placa": "539892",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: Las camaras no funcionan debido a hechos de vandalismos]",
+        "is_maint": true
+      },
+      {
+        "desc": "CAMARAS DE MONITOREO - FLIR (UND)",
+        "marca": "Flir",
+        "serial_ccd": "538026",
+        "serial_placa": "538026",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "CAMARAS DE MONITOREO - FLIR (UND)",
+        "marca": "Flir",
+        "serial_ccd": "539889",
+        "serial_placa": "539889",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "SEMAFOROS S1 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 5,
+        "cant_campo": 5,
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: Led rojo no funciona; No funciona; Led rojo baja intensidad]",
+        "is_maint": true
+      },
+      {
+        "desc": "SEMAFOROS S1 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 10,
+        "cant_campo": 10,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "SEMAFOROS S3 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 6,
+        "cant_campo": 6,
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: No funciona; Led rojo no funciona; Led rojo intermitente] | Campo: 1 módulo rojo y 5 módulos verdes peatonales S3 sin encender",
+        "is_maint": true
+      },
+      {
+        "desc": "SEMAFOROS S3 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 12,
+        "cant_campo": 12,
+        "estado": "Instalado – Funcional (CCD) | Campo: 1 módulo rojo y 5 módulos verdes peatonales S3 sin encender",
+        "is_maint": false
+      },
+      {
+        "desc": "SEMAFOROS S4 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 1,
+        "cant_campo": 0,
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: No funcional] | Campo: Faltante en campo (0/1 verificado)",
+        "is_maint": true
+      },
+      {
+        "desc": "ITS Bluetooth-Wifi",
+        "marca": "Deepblue",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – No Funcional (CCD)",
+        "is_maint": true
+      },
+      {
+        "desc": "PATCH CORD",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 2,
+        "cant_campo": 2,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "POSTES  T1 X",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "POSTES T1, 3.80 mts",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 9,
+        "cant_campo": 9,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "POSTES TRONCOCONICO T2, 4.50 mts",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 2,
+        "cant_campo": 2,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "POSTES TRONCOCONICO T2, 5.50 mts",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 2,
+        "cant_campo": 2,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "POSTES TRONCOCONICO T2, 6.50 mts",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      }
+    ],
+    "excluded": false,
+    "all_zero": false
+  },
+  {
+    "ficha": 39,
+    "cruce": "C10 K66",
+    "codigo_cron": "C10XKR 66",
+    "direccion": "Calle 10 con Carrera 66",
+    "ubicacion_db": "CALLE 10 con CARRERA 66",
+    "fecha": "06/11/2026",
+    "hora_ini": "11:10",
+    "hora_fin": "11:50",
+    "firmas": "Juan David Rivas (SM) + Luis Mendoza (UT)",
+    "controlador_sn": "Cross (4445)",
+    "condicion_5_4": "FUNCIONAL",
+    "validacion_5_4": "Validado en campo",
+    "equipos_5_4": "Dual*",
+    "obs_5_4": "Funcionando con equipo controlador y mobiliario de la SM, equipo controlador y mobiliario de SSI instalado sin funcionar. Se constata un (1) poste T1 siniestrado.",
+    "condicion_general": "FUNCIONAL — Validado en campo (Dual*)",
+    "obs_campo": "(Dual*) Funcionando con equipo controlador y mobiliario de la Secretaría de Movilidad; equipo controlador Cross Rs4s (SN 4445) y mobiliario de SSI instalados sin funcionar (50 de 50 insumos verificados). Se constata un (1) poste T1 siniestrado en vía.",
+    "resumen_ccd": "50 insumos registrados por CCD (26 catalogados como 'Instalado Funcional' y 24 como 'Instalado no funcional'). Observaciones textuales CCD: CONTROLADOR DE TRAFICO 32 GRUPOS: La controladora no se encuentra encendida cuando se interviene el armario; UPS 1 KVA: La ups no se encuentra encendida al intervenir el punto; SWITCH: Cuando se hace la intervencion del equipo este no se encuentra encendido; CAMARAS DE MONITOREO - FLIR: La camara no se encuentra en funcionamiento.; CAMARAS DE MONITOREO - FLIR: La camara no se encuentra en funcional; PIGTAILS: Cuando se hace la intervencion del equipo este no se encuentra encendido.",
+    "ccd_func": 26,
+    "ccd_nofunc": 24,
+    "pdf_maint": "Item_39_C10_K66_Requerimiento_Mantenimiento.pdf",
+    "total_ccd": 50,
+    "total_campo": 50,
+    "total_maint": 24,
+    "maint_items": [
+      {
+        "desc": "CONTROLADOR DE TRAFICO 32 GRUPOS (UND)",
+        "marca": "Cross",
+        "serial": "4445",
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: La controladora no se encuentra encendida cuando se interviene el armario]",
+        "cant": 1
+      },
+      {
+        "desc": "UPS 1 KVA (UND)",
+        "marca": "Apc",
+        "serial": "As2232193405",
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: La ups no se encuentra encendida al intervenir el punto]",
+        "cant": 1
+      },
+      {
+        "desc": "SWITCH (UND)",
+        "marca": "Advantech",
+        "serial": "Kma8717125",
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: Cuando se hace la intervencion del equipo este no se encuentra encendido]",
+        "cant": 1
+      },
+      {
+        "desc": "CAMARAS DE MONITOREO - FLIR (UND)",
+        "marca": "Flir",
+        "serial": "SIN SERIAL",
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: La camara no se encuentra en funcionamiento.; La camara no se encuentra en funcional]",
+        "cant": 2
+      },
+      {
+        "desc": "SEMAFOROS S1 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial": "SIN SERIAL",
+        "estado": "Instalado – No Funcional (CCD)",
+        "cant": 10
+      },
+      {
+        "desc": "SEMAFOROS S3 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial": "SIN SERIAL",
+        "estado": "Instalado – No Funcional (CCD)",
+        "cant": 8
+      },
+      {
+        "desc": "PIGTAILS",
+        "marca": "Teralan",
+        "serial": "SIN SERIAL",
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: Cuando se hace la intervencion del equipo este no se encuentra encendido]",
+        "cant": 1
+      }
+    ],
+    "table_items": [
+      {
+        "desc": "CONTROLADOR DE TRAFICO 32 GRUPOS (UND)",
+        "marca": "Cross",
+        "serial_ccd": "4445",
+        "serial_placa": "4445",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: La controladora no se encuentra encendida cuando se interviene el armario]",
+        "is_maint": true
+      },
+      {
+        "desc": "GABINETE (UND)",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "UPS 1 KVA (UND)",
+        "marca": "Apc",
+        "serial_ccd": "As2232193405",
+        "serial_placa": "As2232193405",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: La ups no se encuentra encendida al intervenir el punto]",
+        "is_maint": true
+      },
+      {
+        "desc": "SWITCH (UND)",
+        "marca": "Advantech",
+        "serial_ccd": "Kma8717125",
+        "serial_placa": "Kma8717125",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: Cuando se hace la intervencion del equipo este no se encuentra encendido]",
+        "is_maint": true
+      },
+      {
+        "desc": "TRANSCIVER",
+        "marca": "Mikrotik",
+        "serial_ccd": "Ol22111504616",
+        "serial_placa": "Ol22111504616",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "CAMARAS DE MONITOREO - FLIR (UND)",
+        "marca": "Flir",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 2,
+        "cant_campo": 2,
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: La camara no se encuentra en funcionamiento.; La camara no se encuentra en funcional]",
+        "is_maint": true
+      },
+      {
+        "desc": "CAMARAS DE MONITOREO - FLIR (UND)",
+        "marca": "Flir",
+        "serial_ccd": "539878",
+        "serial_placa": "539878",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "SEMAFOROS S1 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 10,
+        "cant_campo": 10,
+        "estado": "Instalado – No Funcional (CCD)",
+        "is_maint": true
+      },
+      {
+        "desc": "SEMAFOROS S1 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 4,
+        "cant_campo": 4,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "SEMAFOROS S3 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 8,
+        "cant_campo": 8,
+        "estado": "Instalado – No Funcional (CCD)",
+        "is_maint": true
+      },
+      {
+        "desc": "SEMAFOROS S3 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 6,
+        "cant_campo": 6,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "PIGTAILS",
+        "marca": "Teralan",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: Cuando se hace la intervencion del equipo este no se encuentra encendido]",
+        "is_maint": true
+      },
+      {
+        "desc": "POSTES T1, 3.80 mts",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 8,
+        "cant_campo": 8,
+        "estado": "Instalado – Funcional (CCD) | Campo: 1 poste T1 siniestrado en vía (8/8 contabilizados en base CCD; 9/8 registrados en planilla)",
+        "is_maint": false
+      },
+      {
+        "desc": "POSTES T2, 4.50 mts",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 2,
+        "cant_campo": 2,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "POSTES T2, 8.50 mts",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 3,
+        "cant_campo": 3,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      }
+    ],
+    "excluded": false,
+    "all_zero": false
+  },
+  {
+    "ficha": 40,
+    "cruce": "C10 K56",
+    "codigo_cron": "C10XK56",
+    "direccion": "Calle 10 con Carrera 56",
+    "ubicacion_db": "CALLE 10 con CARRERA 56",
+    "fecha": "06/11/2026",
+    "hora_ini": "10:30",
+    "hora_fin": "10:55",
+    "firmas": "Juan David Rivas (SM) + Luis Mendoza (UT)",
+    "controlador_sn": "Cross (4426)",
+    "condicion_5_4": "FUNCIONAL",
+    "validacion_5_4": "Validado en campo",
+    "equipos_5_4": "Dual*",
+    "obs_5_4": "Operando en modalidad dual. Apagados 3 módulos verdes y 3 rojos peatonales; en S4 un módulo rojo no enciende y del otro S4 falta módulo y carcasa. Novedades físicas: falta 1 S1 (10/11), faltan 2 S3 (7/9) y un (1) poste T1 siniestrado.",
+    "condicion_general": "FUNCIONAL — Validado en campo (Dual*)",
+    "obs_campo": "(Dual*) Operando en modalidad dual (Cross SN 4426). Apagados 3 módulos verdes y 3 módulos rojos peatonales; en S4 un módulo rojo no enciende y del otro S4 falta el módulo verde y su carcasa. Novedades físicas en planilla: falta 1 semáforo S1 (10/11 en el segundo renglón; 21/22 total), faltan 2 semáforos peatonales S3 (7/9 en el segundo renglón; 30/32 total) y un (1) poste T1 siniestrado.",
+    "resumen_ccd": "92 insumos registrados por CCD (67 catalogados como 'Instalado Funcional' y 25 como 'Instalado no funcional'). Observaciones textuales CCD: CAMARAS DE MONITOREO - FLIR: Las camaras no tienen visualizacion por que la interfaz esta bloqueada; SEMAFOROS S1 - 200 mm: Ledverde no funciona, led rojo baja intensidad; SEMAFOROS S1 - 200 mm: Led verde no funciona; SEMAFOROS S1 - 200 mm: Led rojo baja intensidad; SEMAFOROS S1 - 200 mm: Led rojo no funciona; SEMAFOROS S1 - 200 mm: No funciona; SEMAFOROS S3 - 200 mm: Led verde no funciona; SEMAFOROS S3 - 200 mm: Led verde y rojo baja intensidad; SEMAFOROS S3 - 200 mm: Led rojo baja intensidad; SEMAFOROS S3 - 200 mm: Led verde baja intensidad; SEMAFOROS S3 - 200 mm: Led rojo intermitente; SEMAFOROS S4 - 200 mm: Falta por hurto toda la parte de la luz verde; POSTES T1, 3.80 mts: Inclinado levemente por siniestro; POSTES T2, 4.50 mts: Falta un tornillo en placa; POSTES T2, 6.50 mts: Tiene tensor; POSTES T2, 6.50 mts: Con tensor.",
+    "ccd_func": 67,
+    "ccd_nofunc": 25,
+    "pdf_maint": "Item_40_C10_K56_Requerimiento_Mantenimiento.pdf",
+    "total_ccd": 92,
+    "total_campo": 89,
+    "total_maint": 25,
+    "maint_items": [
+      {
+        "desc": "CAMARAS DE MONITOREO - FLIR (UND)",
+        "marca": "Flir",
+        "serial": "SIN SERIAL",
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: Las camaras no tienen visualizacion por que la interfaz esta bloqueada]",
+        "cant": 4
+      },
+      {
+        "desc": "SEMAFOROS S1 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial": "SIN SERIAL",
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: Ledverde no funciona, led rojo baja intensidad; Led verde no funciona; Led rojo baja intensidad; Led rojo no funciona; No funciona] | Campo: Faltante en campo (10/11 en grupo no funcional; 21/22 total)",
+        "cant": 11
+      },
+      {
+        "desc": "SEMAFOROS S3 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial": "SIN SERIAL",
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: Led verde no funciona; Led verde y rojo baja intensidad; Led rojo baja intensidad; Led verde baja intensidad; Led rojo intermitente] | Campo: Faltantes en campo (7/9 en grupo no funcional; 30/32 total)",
+        "cant": 9
+      },
+      {
+        "desc": "SEMAFOROS S4 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial": "SIN SERIAL",
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: Falta por hurto toda la parte de la luz verde] | Campo: 1 módulo rojo apagado y en el otro S4 falta módulo verde y carcasa por hurto",
+        "cant": 1
+      }
+    ],
+    "table_items": [
+      {
+        "desc": "CONTROLADOR DE TRAFICO 32 GRUPOS (UND)",
+        "marca": "Cross",
+        "serial_ccd": "4426",
+        "serial_placa": "4426",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "GABINETE (UND)",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "UPS 1 KVA (UND)",
+        "marca": "Apc",
+        "serial_ccd": "As2232193575",
+        "serial_placa": "As2232193575",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "SWITCH (UND)",
+        "marca": "Advantech",
+        "serial_ccd": "Kma8516159",
+        "serial_placa": "Kma8516159",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "WIRELESS LTE - DIGI (UND)",
+        "marca": "Digi",
+        "serial_ccd": "Ix20100860012398",
+        "serial_placa": "Ix20100860012398",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "TRANSCIVER",
+        "marca": "Mikrotik",
+        "serial_ccd": "Ol22111504572",
+        "serial_placa": "Ol22111504572",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "CAMARAS DE MONITOREO - FLIR (UND)",
+        "marca": "Flir",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 4,
+        "cant_campo": 4,
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: Las camaras no tienen visualizacion por que la interfaz esta bloqueada]",
+        "is_maint": true
+      },
+      {
+        "desc": "SEMAFOROS S1 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 11,
+        "cant_campo": 10,
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: Ledverde no funciona, led rojo baja intensidad; Led verde no funciona; Led rojo baja intensidad; Led rojo no funciona; No funciona] | Campo: Faltante en campo (10/11 en grupo no funcional; 21/22 total)",
+        "is_maint": true
+      },
+      {
+        "desc": "SEMAFOROS S1 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 11,
+        "cant_campo": 11,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "SEMAFOROS S3 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 9,
+        "cant_campo": 7,
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: Led verde no funciona; Led verde y rojo baja intensidad; Led rojo baja intensidad; Led verde baja intensidad; Led rojo intermitente] | Campo: Faltantes en campo (7/9 en grupo no funcional; 30/32 total)",
+        "is_maint": true
+      },
+      {
+        "desc": "SEMAFOROS S3 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 23,
+        "cant_campo": 23,
+        "estado": "Instalado – Funcional (CCD) [Obs. CCD: Led rojo baja intensidad]",
+        "is_maint": false
+      },
+      {
+        "desc": "SEMAFOROS S4 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: Falta por hurto toda la parte de la luz verde] | Campo: 1 módulo rojo apagado y en el otro S4 falta módulo verde y carcasa por hurto",
+        "is_maint": true
+      },
+      {
+        "desc": "SEMAFOROS S4 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD) | Campo: 1 módulo rojo apagado y en el otro S4 falta módulo verde y carcasa por hurto",
+        "is_maint": false
+      },
+      {
+        "desc": "PATCH CORD",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 2,
+        "cant_campo": 2,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "PIGTAILS",
+        "marca": "Teralan",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "POSTES T1, 3.80 mts",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 15,
+        "cant_campo": 15,
+        "estado": "Instalado – Funcional (CCD) [Obs. CCD: Inclinado levemente por siniestro] | Campo: 1 poste T1 siniestrado (inclinado por siniestro)",
+        "is_maint": false
+      },
+      {
+        "desc": "POSTES T2, 4.50 mts",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 5,
+        "cant_campo": 5,
+        "estado": "Instalado – Funcional (CCD) [Obs. CCD: Falta un tornillo en placa]",
+        "is_maint": false
+      },
+      {
+        "desc": "POSTES T2, 6.50 mts",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 3,
+        "cant_campo": 3,
+        "estado": "Instalado – Funcional (CCD) [Obs. CCD: Tiene tensor; Con tensor]",
+        "is_maint": false
+      }
+    ],
+    "excluded": false,
+    "all_zero": false
+  },
+  {
+    "ficha": 41,
+    "cruce": "C10 K39",
+    "codigo_cron": "C10XK39",
+    "direccion": "Calle 10 con Carrera 39",
+    "ubicacion_db": "CALLE 10 con CARRERA 39",
+    "fecha": "05/11/2026",
+    "hora_ini": "10:20",
+    "hora_fin": "12:00",
+    "firmas": "Juan David Rivas (SM) + Luis Mendoza (UT)",
+    "controlador_sn": "Cross (4460)",
+    "condicion_5_4": "FUNCIONAL",
+    "validacion_5_4": "Validado y aceptado para recepción",
+    "equipos_5_4": "SSI",
+    "obs_5_4": "Operando con equipo controlador y mobiliario de SSI, se recomienda mantenimiento preventivo general.",
+    "condicion_general": "FUNCIONAL — Validado y aceptado para recepción (SSI)",
+    "obs_campo": "Operando con equipo controlador Cross Rs4s (SN 4460) y mobiliario de SSI al 100% de presencia física en terreno (70 de 70 insumos verificados sin faltantes); se recomienda mantenimiento preventivo general.",
+    "resumen_ccd": "70 insumos registrados por CCD (28 catalogados como 'Instalado Funcional' y 42 como 'Instalado no funcional'). Observaciones textuales CCD: GABINETE: El armario se encuentra con vandalismo y grafitis; CAMARAS DE MONITOREO - FLIR: La camara no se encuentra en funcionamiento.; POSTES T1, 3.80 mts: Levemente inclinado por siniestro; POSTES T1, 3.80 mts: Falta un tornillo en platina; POSTES T1, 3.80 mts: Faltan 2 tornillos en platina; POSTES T2, 4.50 mts: Falta un tornillo en platina; POSTES T2, 6.50 mts: Tiene tensor.",
+    "ccd_func": 28,
+    "ccd_nofunc": 42,
+    "pdf_maint": "Item_41_C10_K39_Requerimiento_Mantenimiento.pdf",
+    "total_ccd": 70,
+    "total_campo": 70,
+    "total_maint": 42,
+    "maint_items": [
+      {
+        "desc": "CAMARAS DE MONITOREO - FLIR (UND)",
+        "marca": "Flir",
+        "serial": "SIN SERIAL",
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: La camara no se encuentra en funcionamiento.]",
+        "cant": 2
+      },
+      {
+        "desc": "SEMAFOROS S1 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial": "SIN SERIAL",
+        "estado": "Instalado – No Funcional (CCD)",
+        "cant": 20
+      },
+      {
+        "desc": "SEMAFOROS S3 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial": "SIN SERIAL",
+        "estado": "Instalado – No Funcional (CCD)",
+        "cant": 18
+      },
+      {
+        "desc": "SEMAFOROS S4 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial": "SIN SERIAL",
+        "estado": "Instalado – No Funcional (CCD)",
+        "cant": 2
+      }
+    ],
+    "table_items": [
+      {
+        "desc": "CONTROLADOR DE TRAFICO 32 GRUPOS (UND)",
+        "marca": "Cross",
+        "serial_ccd": "4460",
+        "serial_placa": "4460",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "GABINETE (UND)",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD) [Obs. CCD: El armario se encuentra con vandalismo y grafitis]",
+        "is_maint": false
+      },
+      {
+        "desc": "UPS 1 KVA (UND)",
+        "marca": "Apc",
+        "serial_ccd": "As2232193576",
+        "serial_placa": "As2232193576",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "SWITCH (UND)",
+        "marca": "Advantech",
+        "serial_ccd": "Kma8516156",
+        "serial_placa": "Kma8516156",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "WIRELESS LTE - DIGI (UND)",
+        "marca": "Digi",
+        "serial_ccd": "Ix20100856012312",
+        "serial_placa": "Ix20100856012312",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "TRANSCIVER",
+        "marca": "Mikrotik",
+        "serial_ccd": "Ol22111504576",
+        "serial_placa": "Ol22111504576",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "CAMARAS DE MONITOREO - FLIR (UND)",
+        "marca": "Flir",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 2,
+        "cant_campo": 2,
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: La camara no se encuentra en funcionamiento.]",
+        "is_maint": true
+      },
+      {
+        "desc": "SEMAFOROS S1 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 20,
+        "cant_campo": 20,
+        "estado": "Instalado – No Funcional (CCD)",
+        "is_maint": true
+      },
+      {
+        "desc": "SEMAFOROS S3 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 18,
+        "cant_campo": 18,
+        "estado": "Instalado – No Funcional (CCD)",
+        "is_maint": true
+      },
+      {
+        "desc": "SEMAFOROS S4 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 2,
+        "cant_campo": 2,
+        "estado": "Instalado – No Funcional (CCD)",
+        "is_maint": true
+      },
+      {
+        "desc": "PATCH CORD",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 2,
+        "cant_campo": 2,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "PIGTAILS",
+        "marca": "Teralan",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "POSTES  T1 X",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 2,
+        "cant_campo": 2,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "POSTES T1, 3.80 mts",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 10,
+        "cant_campo": 10,
+        "estado": "Instalado – Funcional (CCD) [Obs. CCD: Levemente inclinado por siniestro; Falta un tornillo en platina; Faltan 2 tornillos en platina]",
+        "is_maint": false
+      },
+      {
+        "desc": "POSTES T2, 4.50 mts",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 2,
+        "cant_campo": 2,
+        "estado": "Instalado – Funcional (CCD) [Obs. CCD: Falta un tornillo en platina]",
+        "is_maint": false
+      },
+      {
+        "desc": "POSTES T2, 5.50 mts",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 4,
+        "cant_campo": 4,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "POSTES T2, 6.50 mts",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD) [Obs. CCD: Tiene tensor]",
+        "is_maint": false
+      }
+    ],
+    "excluded": false,
+    "all_zero": false
+  },
+  {
+    "ficha": 42,
+    "cruce": "C10 K32",
+    "codigo_cron": "C10XK32",
+    "direccion": "Calle 10 con Carrera 32",
+    "ubicacion_db": "CALLE 10 con CARRERA 32",
+    "fecha": "05/11/2026",
+    "hora_ini": "09:45",
+    "hora_fin": "10:15",
+    "firmas": "Juan David Rivas (SM) + Luis Mendoza (UT)",
+    "controlador_sn": "Cross (4466)",
+    "condicion_5_4": "FUNCIONAL",
+    "validacion_5_4": "Validado y aceptado para recepción",
+    "equipos_5_4": "SSI",
+    "obs_5_4": "Operando con equipos SSI.",
+    "condicion_general": "FUNCIONAL — Validado y aceptado para recepción (SSI)",
+    "obs_campo": "Operando con equipos SSI (Cross SN 4466; 27 de 27 insumos verificados al 100%). Recibida el 06 de noviembre tras recuperación de Transceiver y Pigtail por intento de hurto (cable Pigtail arrancado); gabinete asegurado con cinta Band-It.",
+    "resumen_ccd": "27 insumos registrados por CCD (19 catalogados como 'Instalado Funcional' y 8 como 'Instalado no funcional'). Observaciones textuales CCD: CAMARAS DE MONITOREO - FLIR: No funciona; SEMAFOROS S1 - 200 mm: No funciona luz roja; SEMAFOROS S1 - 200 mm: Led rojo baja intensidad; SEMAFOROS S3 - 200 mm: Led rojo no funciona.",
+    "ccd_func": 19,
+    "ccd_nofunc": 8,
+    "pdf_maint": "Item_42_C10_K32_Requerimiento_Mantenimiento.pdf",
+    "total_ccd": 27,
+    "total_campo": 27,
+    "total_maint": 8,
+    "maint_items": [
+      {
+        "desc": "CAMARAS DE MONITOREO - FLIR (UND)",
+        "marca": "Flir",
+        "serial": "SIN SERIAL",
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: No funciona]",
+        "cant": 3
+      },
+      {
+        "desc": "SEMAFOROS S1 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial": "SIN SERIAL",
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: No funciona luz roja; Led rojo baja intensidad]",
+        "cant": 2
+      },
+      {
+        "desc": "SEMAFOROS S3 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial": "SIN SERIAL",
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: Led rojo no funciona]",
+        "cant": 2
+      },
+      {
+        "desc": "ITS Bluetooth-Wifi",
+        "marca": "Deepblue",
+        "serial": "SIN SERIAL",
+        "estado": "Instalado – No Funcional (CCD)",
+        "cant": 1
+      }
+    ],
+    "table_items": [
+      {
+        "desc": "CONTROLADOR DE TRAFICO 16 GRUPOS (UND)",
+        "marca": "Cross",
+        "serial_ccd": "4466",
+        "serial_placa": "4466",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "GABINETE (UND)",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "UPS 1 KVA (UND)",
+        "marca": "Apc",
+        "serial_ccd": "As2232193573",
+        "serial_placa": "As2232193573",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "SWITCH (UND)",
+        "marca": "Advantech",
+        "serial_ccd": "Kma8819277",
+        "serial_placa": "Kma8819277",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "WIRELESS LTE - DIGI (UND)",
+        "marca": "Digi",
+        "serial_ccd": "Ix20100855012339",
+        "serial_placa": "Ix20100855012339",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "TRANSCIVER",
+        "marca": "Mikrotik",
+        "serial_ccd": "Ol22111504618",
+        "serial_placa": "Ol22111504618 (Recuperado tras hurto)",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "CAMARAS DE MONITOREO - FLIR (UND)",
+        "marca": "Flir",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 3,
+        "cant_campo": 3,
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: No funciona]",
+        "is_maint": true
+      },
+      {
+        "desc": "SEMAFOROS S1 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 2,
+        "cant_campo": 2,
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: No funciona luz roja; Led rojo baja intensidad]",
+        "is_maint": true
+      },
+      {
+        "desc": "SEMAFOROS S1 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 4,
+        "cant_campo": 4,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "SEMAFOROS S3 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 2,
+        "cant_campo": 2,
+        "estado": "Instalado – No Funcional (CCD) [Obs. CCD: Led rojo no funciona]",
+        "is_maint": true
+      },
+      {
+        "desc": "SEMAFOROS S3 - 200 mm (UND)",
+        "marca": "Reflex",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 2,
+        "cant_campo": 2,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "ITS Bluetooth-Wifi",
+        "marca": "Deepblue",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – No Funcional (CCD)",
+        "is_maint": true
+      },
+      {
+        "desc": "PATCH CORD",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 2,
+        "cant_campo": 2,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "PIGTAILS",
+        "marca": "Teralan",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD) | Campo: Cable arrancado en intento de hurto (recuperado en sitio; gabinete asegurado con cinta Band-It)",
+        "is_maint": false
+      },
+      {
+        "desc": "POSTES T1, 3.80 mts",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 1,
+        "cant_campo": 1,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      },
+      {
+        "desc": "POSTES T2, 5.50 mts",
+        "marca": "Generico",
+        "serial_ccd": "SIN SERIAL",
+        "serial_placa": "SIN SERIAL",
+        "cant_ccd": 3,
+        "cant_campo": 3,
+        "estado": "Instalado – Funcional (CCD)",
+        "is_maint": false
+      }
+    ],
+    "excluded": false,
+    "all_zero": false
+  }
+]

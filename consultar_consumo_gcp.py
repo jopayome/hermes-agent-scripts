@@ -1,0 +1,1 @@
+/root/hermes-agent/CORE_PERMANENTE/devops/consultar_consumo_gcp.py

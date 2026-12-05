@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "mensaje": "Estado H10",
+    "nivel": 0,
+    "status": "COMPLETED_LOCAL",
+    "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+    "tokens_llm": 0,
+    "costo_cop": 0.10649730000000002,
+    "latencia_ms": 447.76032492518425,
+    "respuesta_snippet": "{\n  \"samuel\": false,\n  \"santiago\": false,\n  \"switch\": false,\n  \"updated_at\": \"2026-09-25 20:10:13\",\n"
+  },
+  {
+    "id": 2,
+    "mensaje": "Busca en SSI los contratos de Lote 1 y Lote 2",
+    "nivel": 0,
+    "status": "COMPLETED_LOCAL",
+    "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+    "tokens_llm": 0,
+    "costo_cop": 0.1085889,
+    "latencia_ms": 229.99608516693115,
+    "respuesta_snippet": "Comando determinista Nivel 0 reconocido."
+  },
+  {
+    "id": 3,
+    "mensaje": "Cuál es el número del contrato de Lote 2 de SSI",
+    "nivel": 0,
+    "status": "COMPLETED_LOCAL",
+    "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+    "tokens_llm": 0,
+    "costo_cop": 0.10806600000000001,
+    "latencia_ms": 234.88986864686012,
+    "respuesta_snippet": "Comando determinista Nivel 0 reconocido."
+  },
+  {
+    "id": 4,
+    "mensaje": "comsumo tokens",
+    "nivel": 1,
+    "status": "FORWARD_TO_LLM",
+    "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+    "tokens_llm": "Llamaría LLM",
+    "costo_cop": 0.10649730000000002,
+    "latencia_ms": 248.84705990552902,
+    "respuesta_snippet": ""
+  },
+  {
+    "id": 5,
+    "mensaje": "Estado de H10",
+    "nivel": 0,
+    "status": "COMPLETED_LOCAL",
+    "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+    "tokens_llm": 0,
+    "costo_cop": 0.10667160000000002,
+    "latencia_ms": 234.35023985803127,
+    "respuesta_snippet": "{\n  \"samuel\": false,\n  \"santiago\": false,\n  \"switch\": false,\n  \"updated_at\": \"2026-09-25 20:10:13\",\n"
+  },
+  {
+    "id": 6,
+    "mensaje": "Poner este hallazgo en la lista de pendientes",
+    "nivel": 0,
+    "status": "COMPLETED_LOCAL",
+    "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+    "tokens_llm": 0,
+    "costo_cop": 0.1077174,
+    "latencia_ms": 286.69496439397335,
+    "respuesta_snippet": "📋 **Tus Pendientes Activos (6):**\n- [ ] **Sesión de Blindaje y Aislamiento de Facturación GCP:** Des"
+  },
+  {
+    "id": 7,
+    "mensaje": "Correr súper auditoría",
+    "nivel": 2,
+    "status": "FORWARD_TO_LLM",
+    "accion": "📚 FORWARD RAZONADOR (Profundo)",
+    "tokens_llm": "Llamaría LLM",
+    "costo_cop": 0.10684590000000002,
+    "latencia_ms": 375.54232962429523,
+    "respuesta_snippet": ""
+  },
+  {
+    "id": 8,
+    "mensaje": "Hermes, cuanto llevo de tokens?",
+    "nivel": 0,
+    "status": "COMPLETED_LOCAL",
+    "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+    "tokens_llm": 0,
+    "costo_cop": 0.10719450000000001,
+    "latencia_ms": 429.3685834854841,
+    "respuesta_snippet": "Error consultando tokens: Command '['/usr/local/bin/consultar_tokens']' timed out after 5 seconds"
+  },
+  {
+    "id": 9,
+    "mensaje": "Poner internet a Santi",
+    "nivel": 0,
+    "status": "COMPLETED_LOCAL",
+    "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+    "tokens_llm": 0,
+    "costo_cop": 0.10684590000000002,
+    "latencia_ms": 274.99042451381683,
+    "respuesta_snippet": "{\n  \"status\": \"ok\",\n  \"target\": \"santi\",\n  \"action\": \"on\",\n  \"active_state\": {\n    \"samuel\": false,\n"
+  },
+  {
+    "id": 10,
+    "mensaje": "Quitar internet",
+    "nivel": 0,
+    "status": "COMPLETED_LOCAL",
+    "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+    "tokens_llm": 0,
+    "costo_cop": 0.10632300000000001,
+    "latencia_ms": 310.4406241327524,
+    "respuesta_snippet": "{\n  \"samuel\": false,\n  \"santiago\": true,\n  \"switch\": false,\n  \"updated_at\": \"2026-09-25 22:32:26\",\n "
+  },
+  {
+    "id": 11,
+    "mensaje": "Puedes buscar 5 alternativas",
+    "nivel": 1,
+    "status": "FORWARD_TO_LLM",
+    "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+    "tokens_llm": "Llamaría LLM",
+    "costo_cop": 0.10684590000000002,
+    "latencia_ms": 242.87309683859348,
+    "respuesta_snippet": ""
+  },
+  {
+    "id": 12,
+    "mensaje": "Que tablet me recomienda rías comprar y porque?",
+    "nivel": 1,
+    "status": "FORWARD_TO_LLM",
+    "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+    "tokens_llm": "Llamaría LLM",
+    "costo_cop": 0.10754310000000002,
+    "latencia_ms": 256.54823519289494,
+    "respuesta_snippet": ""
+  },
+  {
+    "id": 13,
+    "mensaje": "Del 80 al 90% la uso para leer sabes si viene de fábrica. On alguna app o utilidad para este propósito",
+    "nivel": 1,
+    "status": "FORWARD_TO_LLM",
+    "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+    "tokens_llm": "Llamaría LLM",
+    "costo_cop": 0.11050620000000001,
+    "latencia_ms": 249.52255561947823,
+    "respuesta_snippet": ""
+  },
+  {
+    "id": 14,
+    "mensaje": "250 USD te parece razonable para este cambio teniendo en cuenta mi perfil, gustos y preferencias",
+    "nivel": 1,
+    "status": "FORWARD_TO_LLM",
+    "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+    "tokens_llm": "Llamaría LLM",
+    "costo_cop": 0.1101576,
+    "latencia_ms": 306.9127518683672,
+    "respuesta_snippet": ""
+  },
+  {
+    "id": 15,
+    "mensaje": "Lenovo P11 1ra Generation",
+    "nivel": 1,
+    "status": "FORWARD_TO_LLM",
+    "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+    "tokens_llm": "Llamaría LLM",
+    "costo_cop": 0.10736880000000001,
+    "latencia_ms": 257.5612049549818,
+    "respuesta_snippet": ""
+  },
+  {
+    "id": 16,
+    "mensaje": "Cuál sería el cálculo en pesos colombianos teniendo en cuenta las tarifas de EMCALI estrato 4",
+    "nivel": 1,
+    "status": "FORWARD_TO_LLM",
+    "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+    "tokens_llm": "Llamaría LLM",
+    "costo_cop": 0.1094604,
+    "latencia_ms": 518.0694069713354,
+    "respuesta_snippet": ""
+  },
+  {
+    "id": 17,
+    "mensaje": "Ea posible hacer un estimado energético",
+    "nivel": 1,
+    "status": "FORWARD_TO_LLM",
+    "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+    "tokens_llm": "Llamaría LLM",
+    "costo_cop": 0.10702020000000001,
+    "latencia_ms": 245.40043994784355,
+    "respuesta_snippet": ""
+  },
+  {
+    "id": 18,
+    "mensaje": "Según las indagaciones que hemos hecho a H10 ha estado muy estable",
+    "nivel": 1,
+    "status": "FORWARD_TO_LLM",
+    "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+    "tokens_llm": "Llamaría LLM",
+    "costo_cop": 0.1089375,
+    "latencia_ms": 248.97222593426704,
+    "respuesta_snippet": ""
+  },
+  {
+    "id": 19,
+    "mensaje": "Que opinas de la temperatura",
+    "nivel": 1,
+    "status": "FORWARD_TO_LLM",
+    "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+    "tokens_llm": "Llamaría LLM",
+    "costo_cop": 0.10684590000000002,
+    "latencia_ms": 244.26978826522827,
+    "respuesta_snippet": ""
+  },
+  {
+    "id": 20,
+    "mensaje": "Que se puede decir de esta máquina",
+    "nivel": 1,
+    "status": "FORWARD_TO_LLM",
+    "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+    "tokens_llm": "Llamaría LLM",
+    "costo_cop": 0.10702020000000001,
+    "latencia_ms": 294.30486261844635,
+    "respuesta_snippet": ""
+  }
+]

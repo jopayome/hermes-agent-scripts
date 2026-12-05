@@ -1,0 +1,1 @@
+/root/hermes-agent/CORE_PERMANENTE/homelab/control_domotica.py

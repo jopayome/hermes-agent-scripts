@@ -1,0 +1,91 @@
+{
+  "fecha": "2026-09-26 23:09:44",
+  "ccd_folder_id": "1OPgQDA-fwDvlLRthAaK5yOR8n_xdT9QK",
+  "total_copiados": 14,
+  "archivos": [
+    {
+      "name": "Informe Final Diagnostico Técnico-Financiero Liquidación de Contratos Firmado.pdf",
+      "subfolder": "01_Informes_y_Presentacion_Final",
+      "original_id": "1iRW4OyfbJBXncsN6hokVWG1RrOdKtIrt",
+      "new_id": "1MKWuAkb5JItKxJY-1x3mKT_jq2705qkg"
+    },
+    {
+      "name": "Informe Final Diagnostico Técnico-Financiero Liquidación de Contratos.pdf",
+      "subfolder": "01_Informes_y_Presentacion_Final",
+      "original_id": "1JNSyJmcviRyDf9YvDz-Zh1OSG_Whtph-",
+      "new_id": "1N8-uqvPlVp1qlfkccZVfHAdWVghK6HiE"
+    },
+    {
+      "name": "Presentación Colombia Digital - Semaforización Inteligente.pdf",
+      "subfolder": "01_Informes_y_Presentacion_Final",
+      "original_id": "14LVfdfBlHONkoEivZixKvA3mmEPoVyPR",
+      "new_id": "11jkJ5UtPOJxc2E-O0uV2_x-O9bZDDO-0"
+    },
+    {
+      "name": "Informe Diagnóstico Técnico en Campo - Inventario Lote 1 y 2.pdf",
+      "subfolder": "01_Informes_y_Presentacion_Final",
+      "original_id": "1ttkx33mKLDWjPeLc3GjqeeO2_vljXgNn",
+      "new_id": "1ilCNo5zT10qkQ9KZUvClwnY5j4VkZnHu"
+    },
+    {
+      "name": "INVENTARIO LOTE 1 DEFINITIVO.xlsx",
+      "subfolder": "02_Bases_de_Datos_Inventario_Excel",
+      "original_id": "1f0Lkp5umzL8MILXm19KSqnSrh7spCWJU",
+      "new_id": "1oExGKIFAV8VgKM_B1s2KbT2StuSZVHJU"
+    },
+    {
+      "name": "INVENTARIO LOTE 2 DEFINITIVO.xlsx",
+      "subfolder": "02_Bases_de_Datos_Inventario_Excel",
+      "original_id": "113cDua0SN_KwcbzOScne1ijJ3uYTKqaA",
+      "new_id": "15sKA75Iu6L0xzDusxRoc3gVUnQHBZJua"
+    },
+    {
+      "name": "Informe inventario físico de elementos verificados en Lote 1 y Lote 2.pdf",
+      "subfolder": "02_Bases_de_Datos_Inventario_Excel",
+      "original_id": "1NKu-_rwQhMLkefejyeUVjoVihHA1nIY2",
+      "new_id": "1uJmn2vAWX2GM1UVAA0jKyjtWNFZ1armk"
+    },
+    {
+      "name": "Lote 1.kmz",
+      "subfolder": "03_Georreferenciacion_y_Capas_GIS",
+      "original_id": "1P_HcL0kqlD2rWvR80A6sqCYmwIlb3ur4",
+      "new_id": "1BhQcZ-JAJSrKWKFFRMQz1ky3h3u_tn9l"
+    },
+    {
+      "name": "Lote 2.kmz",
+      "subfolder": "03_Georreferenciacion_y_Capas_GIS",
+      "original_id": "1v976WLJFQ2nkc0smtCPz477CDllBtlLY",
+      "new_id": "1BjU6iqNoF083Q5VScSiE4kWeXCtRbWGa"
+    },
+    {
+      "name": "Lote1_FGDB.zip",
+      "subfolder": "03_Georreferenciacion_y_Capas_GIS",
+      "original_id": "17bZfBHjHS19T2VN648iWDJ5tHdePor_M",
+      "new_id": "1Wnm0HT79YifvCz3WERpJ_-SvPYYVqNt1"
+    },
+    {
+      "name": "Lote2_FGDB.zip",
+      "subfolder": "03_Georreferenciacion_y_Capas_GIS",
+      "original_id": "1xLmSBhUle41ked-YwKlfTw87lfIKCqPV",
+      "new_id": "1HizsJm4oa8XWvd3x6uSwcw6ryz_M7oik"
+    },
+    {
+      "name": "Anexo 3 Desarrollo de la Herramienta de captura de información.pdf",
+      "subfolder": "03_Georreferenciacion_y_Capas_GIS",
+      "original_id": "1tw9QDEtVggvhzVIT9qAHzZCaLG1-tRx5",
+      "new_id": "1OmqI4YkCVvuDuW6VWY_qkzvaVj-cdZbA"
+    },
+    {
+      "name": "Informe de Pruebas de Interoperabilidad Sistema Semaforos Inteligente - Cali.pdf",
+      "subfolder": "04_Resultados_Pruebas_Interoperabilidad",
+      "original_id": "1FZNOtldHsq59BpmAuDhbJtGBRbU7-nug",
+      "new_id": "1aOYNda7hS6TjEZ40lLvvWBanZTZGVMXP"
+    },
+    {
+      "name": "Respuestas Dudas Interoperabilidad.docx",
+      "subfolder": "04_Resultados_Pruebas_Interoperabilidad",
+      "original_id": "1-JM8LUzYgabd-YMVlmJv6cx28qNR8VAs",
+      "new_id": "1EqS-che-rEZeE6_DaXMTlF8t2lKx04TI"
+    }
+  ]
+}

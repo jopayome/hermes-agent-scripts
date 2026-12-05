@@ -1,0 +1,12 @@
+# Plantilla para Nuevo Cartucho de Trabajo
+modulo: nombre_del_modulo
+nombre: "Nombre del Cliente o Proyecto"
+estado: INACTIVO
+fecha_activacion: YYYY-MM-DD
+palabras_clave:
+  - cliente
+  - proyecto
+  - tarea
+base_de_datos: data/datos.db
+drive_folder: "Carpeta Drive"
+descripcion: "Propósito del módulo..."

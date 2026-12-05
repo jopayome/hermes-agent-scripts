@@ -1,0 +1,21 @@
+# Manifiesto Oficial de Cartucho
+modulo: movilidad_cali
+nombre: "Contrato 4152.010.26.1.946-2026 - Supervisión SSI Movilidad Cali"
+estado: ACTIVO
+fecha_activacion: 2026-09-26
+contratista: "JIMMY OPAYOME"
+supervisor: "GUSTAVO RACINES"
+palabras_clave:
+  - semaforos
+  - cruces
+  - inventario
+  - ssi
+  - vandalismo
+  - enruta
+  - 32p
+  - contrato
+  - evidencia
+base_de_datos: data/inventario_ssi.db
+drive_folder: "Evidencias 2026"
+drive_folder_id: "16Y5D_lL4V5VnhAqK8nuklyWaNdmvM7js"
+descripcion: "Gestión técnica contractual, seguimiento a 3.917 semáforos e informes de supervisión."

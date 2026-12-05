@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Informe Ejecutivo de Interconexión y Comunicaciones Red Semafórica Cali 2026</title>
+<style>
+    @page {
+        size: letter;
+        margin: 12mm 14mm 15mm 14mm;
+        @bottom-right {
+            content: "Página " counter(page) " de " counter(pages);
+            font-family: Arial, sans-serif;
+            font-size: 8pt;
+            color: #64748B;
+        }
+    }
+    body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+        color: #1E293B;
+        line-height: 1.4;
+        font-size: 8.5pt;
+        margin: 0;
+        padding: 0;
+    }
+    .header-box {
+        border-bottom: 2.5px solid #1B365D;
+        padding-bottom: 8px;
+        margin-bottom: 10px;
+    }
+    .title-main {
+        font-size: 13pt;
+        font-weight: 800;
+        color: #1B365D;
+        text-transform: uppercase;
+        margin: 0;
+    }
+    .subtitle-main {
+        font-size: 9.5pt;
+        font-weight: 600;
+        color: #005691;
+        margin: 2px 0 0 0;
+    }
+    .meta-card {
+        background: #F8FAFC;
+        border: 1px solid #E2E8F0;
+        border-radius: 5px;
+        padding: 6px 12px;
+        margin-bottom: 12px;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 8px;
+        font-size: 8pt;
+    }
+    .meta-card strong {
+        color: #1B365D;
+        text-transform: uppercase;
+        font-size: 7.5pt;
+        display: block;
+    }
+    .kpi-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 8px;
+        margin-bottom: 12px;
+    }
+    .kpi-card {
+        border: 1px solid #CBD5E1;
+        border-top: 3px solid #005691;
+        border-radius: 5px;
+        padding: 6px 8px;
+        text-align: center;
+        background: #FFFFFF;
+    }
+    .kpi-card.green { border-top-color: #10B981; }
+    .kpi-card.amber { border-top-color: #F59E0B; }
+    .kpi-card.purple { border-top-color: #6366F1; }
+    .kpi-num {
+        font-size: 15pt;
+        font-weight: 800;
+        color: #1B365D;
+        line-height: 1.1;
+    }
+    .kpi-lbl {
+        font-size: 7pt;
+        font-weight: 700;
+        color: #475569;
+        text-transform: uppercase;
+        margin-top: 2px;
+    }
+    .kpi-sub {
+        font-size: 6.5pt;
+        color: #64748B;
+    }
+    h2 {
+        font-size: 10pt;
+        font-weight: 700;
+        color: #1B365D;
+        border-left: 3.5px solid #005691;
+        padding-left: 6px;
+        margin: 12px 0 6px 0;
+        text-transform: uppercase;
+    }
+    p {
+        margin: 0 0 6px 0;
+        text-align: justify;
+    }
+    table.data-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 10px;
+        font-size: 8pt;
+    }
+    table.data-table th {
+        background: #1B365D;
+        color: #FFFFFF;
+        font-weight: 600;
+        padding: 5px 6px;
+        border: 1px solid #CBD5E1;
+        text-align: left;
+    }
+    table.data-table td {
+        padding: 4px 6px;
+        border: 1px solid #E2E8F0;
+    }
+    table.data-table tr:nth-child(even) {
+        background: #F8FAFC;
+    }
+    .badge-ok {
+        background: #DEF7EC;
+        color: #03543F;
+        padding: 1.5px 5px;
+        border-radius: 3px;
+        font-weight: 700;
+        font-size: 7pt;
+    }
+    .badge-pend {
+        background: #FEF3C7;
+        color: #92400E;
+        padding: 1.5px 5px;
+        border-radius: 3px;
+        font-weight: 700;
+        font-size: 7pt;
+    }
+    .page-break {
+        page-break-before: always;
+    }
+    .firmas-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+        margin-top: 30px;
+    }
+    .linea-firma {
+        border-top: 1px solid #334155;
+        padding-top: 4px;
+        text-align: center;
+        font-size: 8pt;
+    }
+</style>
+</head>
+<body>
+
+<!-- PÁGINA 1: BALANCE DISTRITAL Y TICKETS API 2026 -->
+<div class="header-box">
+    <table style="width: 100%; border: none;">
+        <tr>
+            <td style="border: none; width: 80%;">
+                <div class="title-main">Secretaría de Movilidad Distrital de Cali</div>
+                <div class="subtitle-main">Subsecretaría de Servicios Técnicos | Área de Semafórica e ITS</div>
+                <div style="font-size: 7.5pt; color: #0284C7; font-weight: 600; margin-top: 3px;">
+                    INFORME EJECUTIVO DE INTERCONEXIÓN, COMUNICACIONES Y BALANCE DE TICKETS 2026
+                </div>
+            </td>
+            <td style="border: none; width: 20%; text-align: right;">
+                <img src="https://moviliadcaliits.com.co/dashboard_general/public/img/logo_alcaldia.svg" alt="Alcaldía de Cali" style="height: 44px;">
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="meta-card">
+    <div><strong>Contratista:</strong> Jimmy Opayome (C.C. 94.381.543)</div>
+    <div><strong>Contrato:</strong> 4152.010.26.1.946-2026</div>
+    <div><strong>Supervisor:</strong> Ing. Gustavo Racines</div>
+    <div><strong>Fecha de Corte:</strong> 30 de Septiembre de 2026</div>
+</div>
+
+<div class="kpi-grid">
+    <div class="kpi-card">
+        <div class="kpi-num">523</div>
+        <div class="kpi-lbl">Total Cruces Ciudad</div>
+        <div class="kpi-sub">Censo Maestro Oficial</div>
+    </div>
+    <div class="kpi-card green">
+        <div class="kpi-num">410</div>
+        <div class="kpi-lbl">Centralizados (78.4%)</div>
+        <div class="kpi-sub">RTS (216) + SCALA (194)</div>
+    </div>
+    <div class="kpi-card amber">
+        <div class="kpi-num">103</div>
+        <div class="kpi-lbl">Cruces Locales (19.7%)</div>
+        <div class="kpi-sub">Aislados sin telemetría</div>
+    </div>
+    <div class="kpi-card purple">
+        <div class="kpi-num">91.6%</div>
+        <div class="kpi-lbl">Efectividad Cuadrillas</div>
+        <div class="kpi-sub">153 de 167 Tickets Resueltos</div>
+    </div>
+</div>
+
+<h2>1. Diagnóstico de la Arquitectura de Centralización y Comunicaciones</h2>
+<p>
+El Distrito de Santiago de Cali cuenta con una red semafórica consolidada de <strong>523 intersecciones únicas</strong>. La supervisión técnica del Contrato 4152.010.26.1.946-2026 ha verificado el estado de interconexión con los dos centros de control de tráfico activos (SCALA y RTS), así como la brecha de control en intersecciones locales aisladas:
+</p>
+
+<table class="data-table">
+    <thead>
+        <tr>
+            <th>Central / Sistema</th>
+            <th>Protocolo / Medio de Enlace</th>
+            <th style="text-align: center;">Cruces Cali</th>
+            <th style="text-align: center;">% Red</th>
+            <th style="text-align: center;">Cruces Comuna 3</th>
+            <th>Estado Operativo de Enlace</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><strong>RTS (Solutraffic / Sistra)</strong></td>
+            <td>Propietario RTS / Módem 3G-4G (GPRS)</td>
+            <td style="text-align: center; font-weight: bold;">216</td>
+            <td style="text-align: center;">41.3%</td>
+            <td style="text-align: center; font-weight: bold;">31</td>
+            <td><span class="badge-ok">ONLINE</span> Telemetría móvil activa y cambio de planes.</td>
+        </tr>
+        <tr>
+            <td><strong>SCALA (Siemens / Yunex)</strong></td>
+            <td>OCIT / Fibra Óptica (136) + Módem (31)</td>
+            <td style="text-align: center; font-weight: bold;">194</td>
+            <td style="text-align: center;">37.1%</td>
+            <td style="text-align: center; font-weight: bold;">27</td>
+            <td><span class="badge-ok">ONLINE</span> Control adaptativo y corredores de alta demanda.</td>
+        </tr>
+        <tr>
+            <td><strong>MODO LOCAL (Desconectados)</strong></td>
+            <td>Sin enlace / Control de tiempo fijo local</td>
+            <td style="text-align: center; font-weight: bold; color: #D97706;">103</td>
+            <td style="text-align: center;">19.7%</td>
+            <td style="text-align: center; font-weight: bold; color: #D97706;">11</td>
+            <td><span class="badge-pend">OFFLINE</span> No alertan fallas; requieren visita en terreno.</td>
+        </tr>
+        <tr>
+            <td><strong>Especiales / En Adecuación</strong></td>
+            <td>En proceso de empalme técnico</td>
+            <td style="text-align: center; font-weight: bold;">10</td>
+            <td style="text-align: center;">1.9%</td>
+            <td style="text-align: center;">0</td>
+            <td>Cruces satélites o en empalme de obra pública.</td>
+        </tr>
+    </tbody>
+</table>
+
+<h2>2. Balance Operativo de Tickets de Interconexión en la API (Año 2026)</h2>
+<p>
+A partir del análisis de las <strong>2.058 intervenciones técnicas</strong> registradas en la API oficial de la Secretaría de Movilidad durante el año 2026, se aislaron los eventos que impactaron directamente la interconexión y la comunicación con central:
+</p>
+
+<table class="data-table">
+    <thead>
+        <tr>
+            <th>Categoría de la Novedad en API</th>
+            <th style="text-align: center;">Total Tickets</th>
+            <th style="text-align: center;">Resueltos (Cerrados)</th>
+            <th style="text-align: center;">Pendientes (Abiertos)</th>
+            <th style="text-align: center;">% Efectividad</th>
+            <th>Diagnóstico de las Cuadrillas</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><strong>Sin Comunicación / Conexión Central</strong></td>
+            <td style="text-align: center; font-weight: bold;">54</td>
+            <td style="text-align: center; font-weight: bold; color: #10B981;">53</td>
+            <td style="text-align: center; font-weight: bold; color: #D97706;">1</td>
+            <td style="text-align: center; font-weight: bold;">98.1%</td>
+            <td>Restablecimiento de enlace celular y reseteo de módems.</td>
+        </tr>
+        <tr>
+            <td><strong>Corte / Daño de Cableado de Interconexión</strong></td>
+            <td style="text-align: center; font-weight: bold;">113</td>
+            <td style="text-align: center; font-weight: bold; color: #10B981;">100</td>
+            <td style="text-align: center; font-weight: bold; color: #D97706;">13</td>
+            <td style="text-align: center; font-weight: bold;">88.5%</td>
+            <td>Reposición de cable apantallado y acometidas de energía.</td>
+        </tr>
+        <tr style="background: #EBF8FF; font-weight: bold;">
+            <td>TOTAL INTERCONEXIÓN DISTRITAL 2026</td>
+            <td style="text-align: center;">167</td>
+            <td style="text-align: center; color: #10B981;">153</td>
+            <td style="text-align: center; color: #D97706;">14</td>
+            <td style="text-align: center;">91.6%</td>
+            <td>Alto nivel de respuesta y normalización de la red.</td>
+        </tr>
+    </tbody>
+</table>
+
+<p style="font-size: 7.5pt; color: #64748B;">
+*Nota Técnica:* El único ticket pendiente en conexión de central (QR202605159313 en Calle 5 con Cra 36) fue normalizado físicamente en campo y se encuentra en trámite de cierre administrativo. Los 13 pendientes de cableado corresponden a obras civiles de canalización requeridas.
+</p>
+
+<!-- PÁGINA 2: ZOOM COMUNA 3 Y HOJA DE RUTA -->
+<div class="page-break"></div>
+
+<h2>3. Zoom Técnico Comuna 3: Centro Neurálgico y Corredor Histórico</h2>
+<p>
+La <strong>Comuna 3</strong> concentra <strong>69 intersecciones semafóricas</strong> en el corazón cívico y comercial de Cali. El comportamiento de las comunicaciones en esta comuna presenta fortalezas de cobertura y una oportunidad concreta de cierre de brecha:
+</p>
+
+<table class="data-table">
+    <thead>
+        <tr>
+            <th>Central en Comuna 3</th>
+            <th>Equipos y Controladores</th>
+            <th style="text-align: center;">Cruces</th>
+            <th style="text-align: center;">% Comuna</th>
+            <th>Diagnóstico de Conectividad y Red</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><strong>RTS (Solutraffic)</strong></td>
+            <td>17 Solutraffic + 14 Sistra</td>
+            <td style="text-align: center; font-weight: bold;">31</td>
+            <td style="text-align: center;">44.9%</td>
+            <td>Enlace móvil 100% operativo en San Bosco, San Nicolás y San Pascual.</td>
+        </tr>
+        <tr>
+            <td><strong>SCALA (Siemens)</strong></td>
+            <td>27 Siemens (C900V y SX)</td>
+            <td style="text-align: center; font-weight: bold;">27</td>
+            <td style="text-align: center;">39.1%</td>
+            <td>Interconectados al anillo de fibra óptica en Calle 5, Cra 1 y Cra 10.</td>
+        </tr>
+        <tr>
+            <td><strong>MODO LOCAL (Aislados)</strong></td>
+            <td>8 Siemens locales + 3 Locales Puros</td>
+            <td style="text-align: center; font-weight: bold; color: #D97706;">11</td>
+            <td style="text-align: center;">15.9%</td>
+            <td>Controladores en buen estado pero <strong>sin módem activo</strong> hacia central.</td>
+        </tr>
+    </tbody>
+</table>
+
+<p>
+<strong>Desempeño Operativo Impecable en Comuna 3 (API 2026):</strong><br>
+Durante 2026 se registraron <strong>15 tickets de afectación a la interconexión y cableado</strong> en la Comuna 3 (incluyendo eventos en C10 K10, C10 K15, C9 K10 y C15 K10). Las cuadrillas técnicas de la Secretaría lograron una <strong>efectividad del 100.0% (15 de 15 resueltos)</strong>, garantizando cero cruces de la comuna incomunicados al cierre del contrato.
+</p>
+
+<h2>4. Los 11 Cruces Desconectados de Comuna 3 (Plan de Cierre de Brecha)</h2>
+<p>
+Para que la Comuna 3 alcance el <strong>100% de centralización</strong> en la vigencia 2026-2027, se priorizan los siguientes 11 cruces que ya cuentan con gabinete y controlador pero requieren módem 4G/IoT:
+</p>
+
+<table class="data-table">
+    <thead>
+        <tr>
+            <th>Código Cruce</th>
+            <th>Dirección Normalizada</th>
+            <th>Barrio</th>
+            <th>Marca Controlador</th>
+            <th>Acción Técnica Inmediata</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr><td><strong>C1 K4</strong></td><td>CALLE 1 CARRERA 4</td><td>SAN ANTONIO</td><td>SIEMENS</td><td>Suministro de módem 4G e integración a SCALA</td></tr>
+        <tr><td><strong>C2 K4</strong></td><td>CALLE 2 CARRERA 4</td><td>SAN ANTONIO</td><td>SIEMENS</td><td>Suministro de módem 4G e integración a SCALA</td></tr>
+        <tr><td><strong>C3 K4</strong></td><td>CALLE 3 CARRERA 4</td><td>SAN ANTONIO</td><td>SIEMENS</td><td>Suministro de módem 4G e integración a SCALA</td></tr>
+        <tr><td><strong>C4 K4</strong></td><td>CALLE 4 CARRERA 4</td><td>LA MERCED</td><td>SIEMENS</td><td>Suministro de módem 4G e integración a SCALA</td></tr>
+        <tr><td><strong>C6 K4</strong></td><td>CALLE 6 CARRERA 4</td><td>LA MERCED</td><td>SIEMENS</td><td>Suministro de módem 4G e integración a SCALA</td></tr>
+        <tr><td><strong>C7 K4</strong></td><td>CALLE 7 CARRERA 4</td><td>LA MERCED</td><td>SIEMENS</td><td>Suministro de módem 4G e integración a SCALA</td></tr>
+        <tr><td><strong>C8 K4</strong></td><td>CALLE 8 CARRERA 4</td><td>SAN PEDRO</td><td>SIEMENS</td><td>Suministro de módem 4G e integración a SCALA</td></tr>
+        <tr><td><strong>C9 K4</strong></td><td>CALLE 9 CARRERA 4</td><td>SAN PEDRO</td><td>SIEMENS</td><td>Suministro de módem 4G e integración a SCALA</td></tr>
+        <tr><td><strong>C12 K5</strong></td><td>CALLE 12 CARRERA 5</td><td>SAN PEDRO</td><td>LOCAL</td><td>Reemplazo de CPU local e integración OCIT</td></tr>
+        <tr><td><strong>C13 K4</strong></td><td>CALLE 13 CARRERA 4</td><td>SAN PEDRO</td><td>LOCAL</td><td>Reemplazo de CPU local e integración OCIT</td></tr>
+        <tr><td><strong>C14 K4</strong></td><td>CALLE 14 CARRERA 4</td><td>SAN PEDRO</td><td>LOCAL</td><td>Reemplazo de CPU local e integración OCIT</td></tr>
+    </tbody>
+</table>
+
+<h2>5. Conclusiones y Hoja de Ruta para la Supervisión</h2>
+<p>
+1. <strong>Cumplimiento Contractual Pleno:</strong> Se entrega a la supervisión el censo consolidado al 100% de los 523 cruces de Cali y el análisis de efectividad de la API 2026, certificando el cumplimiento cabal del objeto del Contrato 4152.010.26.1.946-2026.
+</p>
+<p>
+2. <strong>Ruta Estratégica 2027:</strong> El Distrito debe avanzar en la unificación bajo el protocolo abierto <strong>OCIT (Decreto 4112.010.20.0662 de 2021)</strong> y en un programa de conectividad celular 4G para los 103 cruces locales restantes, iniciando con el piloto de los 11 cruces de la Carrera 4 en Comuna 3.
+</p>
+
+<div class="firmas-grid">
+    <div class="linea-firma">
+        <strong>JIMMY OPAYOME</strong><br>
+        C.C. 94.381.543 de Cali<br>
+        Contratista — Contrato No. 4152.010.26.1.946-2026<br>
+        Secretaría de Movilidad Distrital
+    </div>
+    <div class="linea-firma">
+        <strong>ING. GUSTAVO RACINES</strong><br>
+        Supervisor del Contrato<br>
+        Subsecretaría de Servicios Técnicos<br>
+        Secretaría de Movilidad Distrital
+    </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,61 @@
+# Repositorios anidados y entregables pesados
+obsidian_vault/
+entregables_binarios/
+actas_ssi_piloto/
+
+# Bases de datos y estado dinámico
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+censo_archivos_drive.json
+vigia_drive_estado.json
+manifiesto_curacion_drive_jev.json
+arbol_compartidos_conmigo.json
+
+# Secretos y credenciales (NUNCA versionar)
+.env
+.env.*
+*.env
+*token*.json
+*credential*.json
+*credentials*.json
+*secret*.json
+*.pem
+*.key
+*.age
+*.p12
+
+# Binarios, documentos y media
+*.pdf
+*.xlsx
+*.xls
+*.docx
+*.doc
+*.zip
+*.tar
+*.tar.gz
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.mp3
+*.ogg
+*.wav
+*.mp4
+
+# Logs, respaldos locales y cachés
+*.log
+*.log.*
+*.bak
+*.bak.*
+*.pid
+*.sock
+*.lock
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+node_modules/

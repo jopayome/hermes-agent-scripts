@@ -1,0 +1,1 @@
+/root/hermes-agent/CORE_PERMANENTE/devops/enviar_audio.py

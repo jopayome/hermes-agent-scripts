@@ -1,0 +1,1 @@
+/root/hermes-agent/CORE_PERMANENTE/homelab/gestor_castigo_h10.py

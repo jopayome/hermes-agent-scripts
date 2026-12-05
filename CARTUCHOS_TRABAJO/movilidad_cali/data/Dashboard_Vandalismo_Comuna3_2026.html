@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Informe Ejecutivo Vandalismo 2026 - Comuna 3</title>
+<style>
+    @page {
+        size: A4;
+        margin: 12mm 15mm 12mm 15mm;
+    }
+    * {
+        box-sizing: border-box;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    body {
+        margin: 0;
+        padding: 0;
+        color: #1E293B;
+        background-color: #FFFFFF;
+        font-size: 10px;
+        line-height: 1.4;
+    }
+    .page {
+        page-break-after: always;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+    }
+    .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 2px solid #1B365D;
+        padding-bottom: 8px;
+        margin-bottom: 12px;
+    }
+    .header-titles h1 {
+        margin: 0;
+        color: #1B365D;
+        font-size: 16px;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+    }
+    .header-titles h2 {
+        margin: 2px 0 0 0;
+        color: #64748B;
+        font-size: 10.5px;
+        font-weight: 500;
+    }
+    .badge {
+        background: #1B365D;
+        color: white;
+        padding: 4px 10px;
+        border-radius: 4px;
+        font-size: 9px;
+        font-weight: 700;
+        text-align: right;
+    }
+    .kpi-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 10px;
+        margin-bottom: 14px;
+    }
+    .kpi-card {
+        background: #F8FAFC;
+        border: 1px solid #E2E8F0;
+        border-left: 4px solid #1B365D;
+        border-radius: 6px;
+        padding: 8px 10px;
+    }
+    .kpi-card.highlight {
+        border-left-color: #D97706;
+        background: #FFFBEB;
+    }
+    .kpi-title {
+        font-size: 8px;
+        font-weight: 700;
+        color: #64748B;
+        text-transform: uppercase;
+        margin-bottom: 2px;
+    }
+    .kpi-value {
+        font-size: 15px;
+        font-weight: 800;
+        color: #1B365D;
+    }
+    .kpi-sub {
+        font-size: 8px;
+        color: #64748B;
+        margin-top: 2px;
+    }
+    .section-title {
+        font-size: 11px;
+        font-weight: 700;
+        color: #1B365D;
+        text-transform: uppercase;
+        border-bottom: 1px solid #CBD5E1;
+        padding-bottom: 3px;
+        margin-bottom: 8px;
+        display: flex;
+        justify-content: space-between;
+    }
+    .two-col {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+        margin-bottom: 12px;
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 9px;
+    }
+    th {
+        background: #1B365D;
+        color: white;
+        text-align: left;
+        padding: 5px 8px;
+        font-weight: 600;
+    }
+    td {
+        padding: 4px 8px;
+        border-bottom: 1px solid #E2E8F0;
+    }
+    tr:nth-child(even) td {
+        background: #F8FAFC;
+    }
+    .text-right { text-align: right; }
+    .text-center { text-align: center; }
+    .tag {
+        display: inline-block;
+        padding: 1px 6px;
+        border-radius: 3px;
+        font-size: 8px;
+        font-weight: 700;
+    }
+    .tag-c3 { background: #FEF3C7; color: #B45309; }
+    .tag-ok { background: #DCFCE7; color: #15803D; }
+    .footer-bar {
+        margin-top: auto;
+        border-top: 1px solid #E2E8F0;
+        padding-top: 6px;
+        display: flex;
+        justify-content: space-between;
+        font-size: 8px;
+        color: #94A3B8;
+    }
+    .callout {
+        background: #EFF6FF;
+        border-left: 3px solid #3B82F6;
+        padding: 8px 10px;
+        border-radius: 4px;
+        margin-bottom: 12px;
+        font-size: 9px;
+    }
+</style>
+</head>
+<body>
+
+<!-- PÁGINA 1: DASHBOARD GENERAL Y DIAGNÓSTICO COMUNA 3 -->
+<div class="page">
+    <div class="header">
+        <div class="header-titles">
+            <h1>Alcaldía de Santiago de Cali | Secretaría de Movilidad</h1>
+            <h2>Subsecretaría de Movilidad Sostenible y Seguridad Vial — Semaforización Electrónica</h2>
+        </div>
+        <div class="badge">
+            INFORME EJECUTIVO SUBSECRETARÍA<br>
+            Corte: 30 de September de 2026
+        </div>
+    </div>
+
+    <div class="callout">
+        <strong>OBJETIVO DEL INFORME:</strong> Proporcionar a la Dirección Técnica y a la Subsecretaría el balance consolidado del impacto económico, físico y legal del vandalismo y hurto en la red semafórica durante 2026, con foco territorial y diagnóstico prioritario sobre la <strong>Comuna 3 (Centro Histórico)</strong> para la toma de decisiones presupuestales y operativas.
+    </div>
+
+    <!-- TARJETAS KPIS -->
+    <div class="kpi-grid">
+        <div class="kpi-card">
+            <div class="kpi-title">Total Eventos Cali 2026</div>
+            <div class="kpi-value">134</div>
+            <div class="kpi-sub">128 radicadas ante Fiscalía (95.5%)</div>
+        </div>
+        <div class="kpi-card">
+            <div class="kpi-title">Costo Acumulado Cali</div>
+            <div class="kpi-value">$2,147,625,000</div>
+            <div class="kpi-sub">Promedio distrital: $16,027,052</div>
+        </div>
+        <div class="kpi-card highlight">
+            <div class="kpi-title">Comuna 3: Eventos</div>
+            <div class="kpi-value">18 incidentes</div>
+            <div class="kpi-sub"><strong>13.4%</strong> del total de Cali</div>
+        </div>
+        <div class="kpi-card highlight">
+            <div class="kpi-title">Comuna 3: Costo Total</div>
+            <div class="kpi-value">$303,800,000</div>
+            <div class="kpi-sub"><strong>14.1%</strong> del presupuesto total</div>
+        </div>
+    </div>
+
+    <!-- BLOQUE COMPARATIVO EN DOS COLUMNAS -->
+    <div class="two-col">
+        <div>
+            <div class="section-title">
+                <span>1. Comparativa: Cali vs. Comuna 3</span>
+            </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Indicador</th>
+                        <th class="text-right">Cali Total</th>
+                        <th class="text-right">Comuna 3</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Eventos Vandalizados</strong></td>
+                        <td class="text-right">134</td>
+                        <td class="text-right"><strong>18</strong> (13.4%)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Costo Total Daños</strong></td>
+                        <td class="text-right">$2,147,625,000</td>
+                        <td class="text-right"><strong>$303,800,000</strong> (14.1%)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Costo Promedio / Evento</strong></td>
+                        <td class="text-right">$16,027,052</td>
+                        <td class="text-right"><strong>$16,877,778</strong> (+5.3%)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Censo Intersecciones</strong></td>
+                        <td class="text-right">523 cruces</td>
+                        <td class="text-right">69 cruces (13.2%)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Centralizados SCALA</strong></td>
+                        <td class="text-right">227 cruces</td>
+                        <td class="text-right">27 cruces (11.9%)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Interconectados RTS</strong></td>
+                        <td class="text-right">180 cruces</td>
+                        <td class="text-right">31 cruces (17.2%)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Operación Local Aislada</strong></td>
+                        <td class="text-right">116 cruces</td>
+                        <td class="text-right">11 cruces (9.5%)</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div>
+            <div class="section-title">
+                <span>2. Top Comunas Más Afectadas (Cali)</span>
+            </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Comuna</th>
+                        <th class="text-center">Eventos</th>
+                        <th class="text-right">Costo Acumulado</th>
+                        <th class="text-right">% Costo</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr style="">
+                        <td><strong>#1</strong></td>
+                        <td>Comuna Sin asignar </td>
+                        <td class="text-center"><strong>29</strong></td>
+                        <td class="text-right">$490,670,000</td>
+                        <td class="text-right">22.8%</td>
+                    </tr>
+                    <tr style="">
+                        <td><strong>#2</strong></td>
+                        <td>Comuna 17 </td>
+                        <td class="text-center"><strong>20</strong></td>
+                        <td class="text-right">$271,310,000</td>
+                        <td class="text-right">12.6%</td>
+                    </tr>
+                    <tr style="background:#FEF3C7;">
+                        <td><strong>#3</strong></td>
+                        <td>Comuna 3 <span class="tag tag-c3">Foco</span></td>
+                        <td class="text-center"><strong>18</strong></td>
+                        <td class="text-right">$303,800,000</td>
+                        <td class="text-right">14.1%</td>
+                    </tr>
+                    <tr style="">
+                        <td><strong>#4</strong></td>
+                        <td>Comuna 19 </td>
+                        <td class="text-center"><strong>18</strong></td>
+                        <td class="text-right">$483,810,000</td>
+                        <td class="text-right">22.5%</td>
+                    </tr>
+                    <tr style="">
+                        <td><strong>#5</strong></td>
+                        <td>Comuna 9 </td>
+                        <td class="text-center"><strong>11</strong></td>
+                        <td class="text-right">$280,050,000</td>
+                        <td class="text-right">13.0%</td>
+                    </tr>
+                    <tr style="">
+                        <td><strong>#6</strong></td>
+                        <td>Comuna 4 </td>
+                        <td class="text-center"><strong>7</strong></td>
+                        <td class="text-right">$23,000,000</td>
+                        <td class="text-right">1.1%</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div style="margin-top: 10px;" class="section-title">
+                <span>3. Distribución por Barrios (Comuna 3)</span>
+            </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Barrio Afectado</th>
+                        <th class="text-center">Casos</th>
+                        <th>Cruces Representativos</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td><strong>SANTA ROSA</strong></td><td class="text-center">4</td><td>C7 K10, C8 K10, C9 K10, C10 K10</td></tr>
+                    <tr><td><strong>SAN BOSCO</strong></td><td class="text-center">4</td><td>C10 K15 (x2), C11 K15 (x2)</td></tr>
+                    <tr><td><strong>EL PILOTO</strong></td><td class="text-center">3</td><td>C23 K1 (x2), C24 K1</td></tr>
+                    <tr><td><strong>SAN PEDRO</strong></td><td class="text-center">3</td><td>C15 K4 (x2), C15 K2</td></tr>
+                    <tr><td><strong>SAN PASCUAL</strong></td><td class="text-center">1</td><td>C13 K15 (Acometida $120M)</td></tr>
+                    <tr><td><strong>SAN ANTONIO</strong></td><td class="text-center">1</td><td>C5 K6 (Caja de paso)</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- NOTA TÉCNICA ESTRATÉGICA -->
+    <div style="background: #F8FAFC; border: 1px solid #E2E8F0; padding: 7px 10px; border-radius: 4px; font-size: 8.5px; color: #475569;">
+        <strong>HALLAZGO TÉCNICO CLAVE:</strong> El costo promedio en la Comuna 3 supera la media distrital en un 5.3% debido a dos incidentes de alta gravedad: la sustracción total de cableado de fuerza en el cruce de <strong>C23 con Cra 1 ($150M)</strong> y la afectación mayor en <strong>C13 con Cra 15 ($120M)</strong>, lo cual demandó cuadrillas pesadas de reposición.
+    </div>
+
+    <div class="footer-bar">
+        <span>Secretaría de Movilidad de Santiago de Cali — Semaforización Electrónica</span>
+        <span>Página 1 de 2 | Dashboard & Diagnóstico Territorial</span>
+    </div>
+</div>
+
+<!-- PÁGINA 2: LISTADO COMPLETO DE LOS 18 CASOS DE LA COMUNA 3 Y ACCIONES -->
+<div class="page">
+    <div class="header">
+        <div class="header-titles">
+            <h1>Detalle Operativo de los 18 Eventos en Comuna 3</h1>
+            <h2>Trazabilidad de Direcciones, Barrios, Costos y Hallazgos Técnicos</h2>
+        </div>
+        <div class="badge">ANEXO TÉCNICO FORMAL</div>
+    </div>
+
+    <div class="section-title">
+        <span>Registro de Incidentes de Vandalismo y Hurto — Comuna 3 (Año 2026)</span>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th style="width: 25px;">#</th>
+                <th style="width: 60px;">Fecha</th>
+                <th style="width: 55px;">Cruce</th>
+                <th style="width: 120px;">Dirección Normalizada</th>
+                <th style="width: 80px;">Barrio</th>
+                <th style="width: 75px;" class="text-right">Costo (COP)</th>
+                <th>Descripción Técnica del Daño</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td class="text-center"><strong>1</strong></td>
+                <td>2026-01-21</td>
+                <td><strong>C7 K10</strong></td>
+                <td>CALLE 7 CARRERA 10</td>
+                <td>SANTA ROSA</td>
+                <td class="text-right"><strong>$1,800,000</strong></td>
+                <td>C7 C8 C9 K10 | Llegamos a la intersección la cual se encuentra en intermitencia, se e...</td>
+            </tr>
+            <tr>
+                <td class="text-center"><strong>2</strong></td>
+                <td>2026-01-21</td>
+                <td><strong>C8 K10</strong></td>
+                <td>CALLE 8 CARRERA 10</td>
+                <td>SANTA ROSA</td>
+                <td class="text-right"><strong>$1,800,000</strong></td>
+                <td>C7 C8 C9 K10 | Llegamos a la intersección la cual se encuentra en intermitencia, se e...</td>
+            </tr>
+            <tr>
+                <td class="text-center"><strong>3</strong></td>
+                <td>2026-01-21</td>
+                <td><strong>C9 K10</strong></td>
+                <td>CALLE 9 CARRERA 10</td>
+                <td>SANTA ROSA</td>
+                <td class="text-right"><strong>$1,800,000</strong></td>
+                <td>C7 C8 C9 K10 | Llegamos a la intersección la cual se encuentra en intermitencia, se e...</td>
+            </tr>
+            <tr>
+                <td class="text-center"><strong>4</strong></td>
+                <td>2026-02-05</td>
+                <td><strong>C23 K1</strong></td>
+                <td>CALLE 23 CARRERA 1</td>
+                <td>PILOTO</td>
+                <td class="text-right"><strong>$1,800,000</strong></td>
+                <td>El cruce. Se encuentra 57 se verifica y se encuentra piedras y dañada la tapa de la c...</td>
+            </tr>
+            <tr>
+                <td class="text-center"><strong>5</strong></td>
+                <td>2026-02-06</td>
+                <td><strong>C15 K4</strong></td>
+                <td>CALLE 15 CARRERA 4</td>
+                <td>SAN PEDRO</td>
+                <td class="text-right"><strong>$2,000,000</strong></td>
+                <td>Llegamos a la intersección la cual se encuentra apagada, procedemos a revisar el equi...</td>
+            </tr>
+            <tr>
+                <td class="text-center"><strong>6</strong></td>
+                <td>2026-02-23</td>
+                <td><strong>C21 K8</strong></td>
+                <td>CALLE 21 CARRERA 8</td>
+                <td>SAN NICOLAS</td>
+                <td class="text-right"><strong>$3,600,000</strong></td>
+                <td>C21 K8
+ 
+ Llegamos a la intersección la cual se encuentra apagada, se procede a revis...</td>
+            </tr>
+            <tr>
+                <td class="text-center"><strong>7</strong></td>
+                <td>2026-03-31</td>
+                <td><strong>C10 K15</strong></td>
+                <td>CALLE 10 CARRERA 15</td>
+                <td>San Bosco</td>
+                <td class="text-right"><strong>$3,000,000</strong></td>
+                <td>Caja del T1 del F1 vandalizada, cable que alimenta dicho flujo cortado. Se realiza em...</td>
+            </tr>
+            <tr>
+                <td class="text-center"><strong>8</strong></td>
+                <td>2026-04-06</td>
+                <td><strong>C5 K6</strong></td>
+                <td>CALLE 5 CARRERA 6</td>
+                <td>SAN ANTONIO</td>
+                <td class="text-right"><strong>$3,000,000</strong></td>
+                <td>Vandalismo en la caja de paso ubicada sobre el F2, al lado de la ménsula izquierda. S...</td>
+            </tr>
+            <tr>
+                <td class="text-center"><strong>9</strong></td>
+                <td>2026-05-11</td>
+                <td><strong>C23 K1</strong></td>
+                <td>CALLE 23 CARRERA 1</td>
+                <td>PILOTO</td>
+                <td class="text-right"><strong>$150,000,000</strong></td>
+                <td>El hallazgo se produjo a las 07:42 horas del 11 de mayo de 2026. por el equipo técnic...</td>
+            </tr>
+            <tr>
+                <td class="text-center"><strong>10</strong></td>
+                <td>2026-05-11</td>
+                <td><strong>C24 K1</strong></td>
+                <td>CALLE 24 CARRERA 1</td>
+                <td>PILOTO</td>
+                <td class="text-right"><strong>$3,000,000</strong></td>
+                <td>El hallazgo se produjo a las 07:44 horas del 11 de mayo de 2026. por el equipo técnic...</td>
+            </tr>
+            <tr>
+                <td class="text-center"><strong>11</strong></td>
+                <td>2026-05-22</td>
+                <td><strong>C11 K15</strong></td>
+                <td>CALLE 11 CARRERA 15</td>
+                <td>SAN BOSCO</td>
+                <td class="text-right"><strong>$1,000,000</strong></td>
+                <td>El hallazgo se produjo a las 07:19 horas del 22 de mayo de 2026. por el equipo técnic...</td>
+            </tr>
+            <tr>
+                <td class="text-center"><strong>12</strong></td>
+                <td>2026-06-13</td>
+                <td><strong>C15 K2</strong></td>
+                <td>CALLE 15 CARRERA 2</td>
+                <td>SAN PEDRO</td>
+                <td class="text-right"><strong>$1,000,000</strong></td>
+                <td>"El hallazgo se produjo a las 08:40 horas del 13 de junio de 2026, por el equipo técn...</td>
+            </tr>
+            <tr>
+                <td class="text-center"><strong>13</strong></td>
+                <td>2026-06-16</td>
+                <td><strong>C10 K15</strong></td>
+                <td>CALLE 10 CARRERA 15</td>
+                <td>San Bosco</td>
+                <td class="text-right"><strong>$1,000,000</strong></td>
+                <td>El hallazgo se produjo a las 13:40 horas del 16 de junio de 2026, por el equipo técni...</td>
+            </tr>
+            <tr>
+                <td class="text-center"><strong>14</strong></td>
+                <td>2026-08-04</td>
+                <td><strong>C15 K4</strong></td>
+                <td>CALLE 15 CARRERA 4</td>
+                <td>SAN PEDRO</td>
+                <td class="text-right"><strong>$1,000,000</strong></td>
+                <td>Se llega al 5/20 la intersección se encuentra apagada, se evidencia que el equipo fue...</td>
+            </tr>
+            <tr>
+                <td class="text-center"><strong>15</strong></td>
+                <td>2026-08-08</td>
+                <td><strong>C13 K15</strong></td>
+                <td>CALLE 13 CARRERA 15</td>
+                <td>SAN PASCUAL</td>
+                <td class="text-right"><strong>$120,000,000</strong></td>
+                <td>C13 K15 | C13 k15 Se llega al 5.20 por solicitud del coordinador de la zona, la cuál ...</td>
+            </tr>
+            <tr>
+                <td class="text-center"><strong>16</strong></td>
+                <td>2026-08-11</td>
+                <td><strong>C11 K15</strong></td>
+                <td>CALLE 11 CARRERA 15</td>
+                <td>SAN BOSCO</td>
+                <td class="text-right"><strong>$3,000,000</strong></td>
+                <td>Se llega al 5 20 por solicitud del coordinador de zona para verificar el funcionamien...</td>
+            </tr>
+            <tr>
+                <td class="text-center"><strong>17</strong></td>
+                <td>2026-08-20</td>
+                <td><strong>C5 K22</strong></td>
+                <td>CALLE 5 CARRERA 22</td>
+                <td>LOS LIBERTADORES</td>
+                <td class="text-right"><strong>$3,000,000</strong></td>
+                <td>Se llega al cruce por solicitud del coordinador de la zona, encontrando el cruce apag...</td>
+            </tr>
+            <tr>
+                <td class="text-center"><strong>18</strong></td>
+                <td>2026-08-25</td>
+                <td><strong>C10 K10</strong></td>
+                <td>CALLE 10 CARRERA 10</td>
+                <td>SANTA ROSA</td>
+                <td class="text-right"><strong>$2,000,000</strong></td>
+                <td>Se llega al cruce por solicitud del coordinador de zona, encontrando el cruce de la C...</td>
+            </tr>
+            <tr style="background: #1B365D; color: white; font-weight: bold;">
+                <td colspan="5" class="text-right" style="color:white;">TOTAL ACUMULADO COMUNA 3:</td>
+                <td class="text-right" style="color:white; font-size:10px;">$303,800,000 COP</td>
+                <td style="color:#CBD5E1; font-size:8px;">18 Casos Verificados en Base de Datos</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div style="margin-top: 14px;" class="section-title">
+        <span>Recomendaciones Tácticas para la Reunión con el Subsecretario</span>
+    </div>
+
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; font-size: 8.5px;">
+        <div style="background: #F1F5F9; padding: 7px 9px; border-radius: 4px; border-left: 3px solid #1B365D;">
+            <strong>1. Blindaje Físico en Corredores Reincidentes:</strong> Priorizar la soldadura de tapas y encamisado en concreto de las cajas de paso de la Carrera 10 (Santa Rosa) y Carrera 15 (San Bosco/San Pascual), donde se concentran 8 de los 18 casos.
+        </div>
+        <div style="background: #F1F5F9; padding: 7px 9px; border-radius: 4px; border-left: 3px solid #1B365D;">
+            <strong>2. Solicitud de Grabaciones a Seguridad y Justicia:</strong> Solicitar formalmente a la Policía y a la Secretaría de Seguridad las grabaciones de las cámaras de videovigilancia aledañas a los cruces de C23 K1 y C13 K15 antes del vencimiento del ciclo de almacenamiento (30 días).
+        </div>
+        <div style="background: #F1F5F9; padding: 7px 9px; border-radius: 4px; border-left: 3px solid #1B365D;">
+            <strong>3. Suministro de Cable Conductor en Taller:</strong> Asegurar con la cuadrilla de mantenimiento el stock de cable 4x16 y 3x16 en bodega para no retrasar la restitución del servicio en el centro histórico ante nuevos conatos de hurto.
+        </div>
+        <div style="background: #F1F5F9; padding: 7px 9px; border-radius: 4px; border-left: 3px solid #1B365D;">
+            <strong>4. Seguimiento Fiscal SPOA:</strong> Radicar la minuta formal ante la Fiscalía General de la Nación para los 16 casos de la Comuna 3 que aún se encuentran en fase de preregistro técnico, para alcanzar el 100% de radicación.
+        </div>
+    </div>
+
+    <div class="footer-bar">
+        <span>Ing. Jimmy Ricardo Opayome | Contrato 4152.010.26.1.946-2026</span>
+        <span>Página 2 de 2 | Detalle de Casos & Recomendaciones</span>
+    </div>
+</div>
+
+</body>
+</html>

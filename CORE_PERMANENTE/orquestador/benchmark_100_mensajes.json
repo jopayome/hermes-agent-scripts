@@ -1,0 +1,1012 @@
+{
+  "total_mensajes": 100,
+  "tiempo_ejecucion_segundos": 10.73,
+  "nivel_0_codigo_directo": 58,
+  "nivel_1_economico_flash": 40,
+  "nivel_2_razonador_profundo": 2,
+  "pct_ahorro_cero_tokens": 58.0,
+  "costo_total_evaluacion_cop": 10.83,
+  "latencia_promedio_ms": 508.6,
+  "detalles": [
+    {
+      "id": 1,
+      "mensaje": "Estado H10",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.10649730000000002,
+      "latencia_ms": 1209.1394867748022
+    },
+    {
+      "id": 2,
+      "mensaje": "Busca en SSI los contratos de Lote 1 y Lote 2",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.1085889,
+      "latencia_ms": 541.7650677263737
+    },
+    {
+      "id": 3,
+      "mensaje": "Cuál es el número del contrato de Lote 2 de SSI",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.10806600000000001,
+      "latencia_ms": 500.3795474767685
+    },
+    {
+      "id": 4,
+      "mensaje": "comsumo tokens",
+      "nivel": 1,
+      "status": "FORWARD_TO_LLM",
+      "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.10649730000000002,
+      "latencia_ms": 546.6945711523294
+    },
+    {
+      "id": 5,
+      "mensaje": "Estado de H10",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.10667160000000002,
+      "latencia_ms": 1199.2492843419313
+    },
+    {
+      "id": 6,
+      "mensaje": "Poner este hallazgo en la lista de pendientes",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.1077174,
+      "latencia_ms": 243.37059818208218
+    },
+    {
+      "id": 7,
+      "mensaje": "Correr súper auditoría",
+      "nivel": 2,
+      "status": "FORWARD_TO_LLM",
+      "accion": "📚 FORWARD RAZONADOR (Profundo)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.10684590000000002,
+      "latencia_ms": 270.2671382576227
+    },
+    {
+      "id": 8,
+      "mensaje": "Hermes, cuanto llevo de tokens?",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.10719450000000001,
+      "latencia_ms": 4456.652149558067
+    },
+    {
+      "id": 9,
+      "mensaje": "Poner internet a Santi",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.10684590000000002,
+      "latencia_ms": 1052.9915522783995
+    },
+    {
+      "id": 10,
+      "mensaje": "Quitar internet",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.10632300000000001,
+      "latencia_ms": 985.657824203372
+    },
+    {
+      "id": 11,
+      "mensaje": "Puedes buscar 5 alternativas",
+      "nivel": 1,
+      "status": "FORWARD_TO_LLM",
+      "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.10684590000000002,
+      "latencia_ms": 295.03440856933594
+    },
+    {
+      "id": 12,
+      "mensaje": "Que tablet me recomienda rías comprar y porque?",
+      "nivel": 1,
+      "status": "FORWARD_TO_LLM",
+      "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.10754310000000002,
+      "latencia_ms": 282.84773975610733
+    },
+    {
+      "id": 13,
+      "mensaje": "Del 80 al 90% la uso para leer sabes si viene de fábrica. On alguna app o utilidad para este propósito",
+      "nivel": 1,
+      "status": "FORWARD_TO_LLM",
+      "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.11050620000000001,
+      "latencia_ms": 237.3802475631237
+    },
+    {
+      "id": 14,
+      "mensaje": "250 USD te parece razonable para este cambio teniendo en cuenta mi perfil, gustos y preferencias",
+      "nivel": 1,
+      "status": "FORWARD_TO_LLM",
+      "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.1101576,
+      "latencia_ms": 327.9601205140352
+    },
+    {
+      "id": 15,
+      "mensaje": "Lenovo P11 1ra Generation",
+      "nivel": 1,
+      "status": "FORWARD_TO_LLM",
+      "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.10736880000000001,
+      "latencia_ms": 269.7944585233927
+    },
+    {
+      "id": 16,
+      "mensaje": "Me gustaría cambiar de tablet puedes ver la que tengo y dime si vale la pena esta Lenovo Idea Tab - Tablet para Universidad - Pantalla táctil IPS de 11\" 2.5K - 90Hz - MediaTek Dimensity 6300 - 8 GB de memoria - 256 GB de almacenamiento - Arm Mali-G57 MC2 integrado - Lenovo Tab Pen",
+      "nivel": 1,
+      "status": "FORWARD_TO_LLM",
+      "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.1207899,
+      "latencia_ms": 327.0811401307583
+    },
+    {
+      "id": 17,
+      "mensaje": "Cuál sería el cálculo en pesos colombianos teniendo en cuenta las tarifas de EMCALI estrato 4",
+      "nivel": 1,
+      "status": "FORWARD_TO_LLM",
+      "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.1094604,
+      "latencia_ms": 254.79605048894882
+    },
+    {
+      "id": 18,
+      "mensaje": "Ea posible hacer un estimado energético",
+      "nivel": 1,
+      "status": "FORWARD_TO_LLM",
+      "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.10702020000000001,
+      "latencia_ms": 248.96913766860962
+    },
+    {
+      "id": 19,
+      "mensaje": "Según las indagaciones que hemos hecho a H10 ha estado muy estable",
+      "nivel": 1,
+      "status": "FORWARD_TO_LLM",
+      "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.1089375,
+      "latencia_ms": 428.8664981722832
+    },
+    {
+      "id": 20,
+      "mensaje": "Que opinas de la temperatura",
+      "nivel": 1,
+      "status": "FORWARD_TO_LLM",
+      "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.10684590000000002,
+      "latencia_ms": 294.7703544050455
+    },
+    {
+      "id": 21,
+      "mensaje": "Que se puede decir de esta máquina",
+      "nivel": 1,
+      "status": "FORWARD_TO_LLM",
+      "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.10702020000000001,
+      "latencia_ms": 284.42361764609814
+    },
+    {
+      "id": 22,
+      "mensaje": "Poner internet a todos",
+      "nivel": 1,
+      "status": "FORWARD_TO_LLM",
+      "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.10667160000000002,
+      "latencia_ms": 275.4542827606201
+    },
+    {
+      "id": 23,
+      "mensaje": "Quitar castigo a Samuel hasta nueva orden",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.10736880000000001,
+      "latencia_ms": 1382.7395010739565
+    },
+    {
+      "id": 24,
+      "mensaje": "Castigo para Santi",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.10667160000000002,
+      "latencia_ms": 1090.196143835783
+    },
+    {
+      "id": 25,
+      "mensaje": "Cuánto tiempo le queda a Santi para volver a castigo",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.10841460000000001,
+      "latencia_ms": 1630.0251204520464
+    },
+    {
+      "id": 26,
+      "mensaje": "Quise decir ir quitar castigo",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.10702020000000001,
+      "latencia_ms": 1304.153310135007
+    },
+    {
+      "id": 27,
+      "mensaje": "Levantar castigo a Santi por una hora",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.1077174,
+      "latencia_ms": 1037.6906022429466
+    },
+    {
+      "id": 28,
+      "mensaje": "Puedes averiguar como ha estado la temperatura en las ultimas 10 horas",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.1087632,
+      "latencia_ms": 270.5827821046114
+    },
+    {
+      "id": 29,
+      "mensaje": "Hermes, estado de H10",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.10719450000000001,
+      "latencia_ms": 760.2055445313454
+    },
+    {
+      "id": 30,
+      "mensaje": "lo hare por el explorador",
+      "nivel": 1,
+      "status": "FORWARD_TO_LLM",
+      "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.10702020000000001,
+      "latencia_ms": 322.5410059094429
+    },
+    {
+      "id": 31,
+      "mensaje": "sincronizar en esta carpeta https://drive.google.com/drive/folders/16Y5D_lL4V5VnhAqK8nuklyWaNdmvM7js?usp=drive_link",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.11451510000000002,
+      "latencia_ms": 261.1292079091072
+    },
+    {
+      "id": 32,
+      "mensaje": "puedes actualizar Obsidian en el Drive",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.10736880000000001,
+      "latencia_ms": 265.81560261547565
+    },
+    {
+      "id": 33,
+      "mensaje": "Recuérdame la placa",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.10702020000000001,
+      "latencia_ms": 270.8053607493639
+    },
+    {
+      "id": 34,
+      "mensaje": "Según las características de H10 que se podría hacer con el desarrollo del proyecto 06",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.1092861,
+      "latencia_ms": 760.0938137620687
+    },
+    {
+      "id": 35,
+      "mensaje": "Muéstrame el roadmap",
+      "nivel": 1,
+      "status": "FORWARD_TO_LLM",
+      "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.10684590000000002,
+      "latencia_ms": 348.57359156012535
+    },
+    {
+      "id": 36,
+      "mensaje": "Que otra función tiene H10 puedes  consultar en Obsidian",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.10824030000000001,
+      "latencia_ms": 709.4739992171526
+    },
+    {
+      "id": 37,
+      "mensaje": "Hermes, regálame la guía de uso para H10",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.10824030000000001,
+      "latencia_ms": 713.2784593850374
+    },
+    {
+      "id": 38,
+      "mensaje": "Esa temperatura es normal",
+      "nivel": 1,
+      "status": "FORWARD_TO_LLM",
+      "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.10667160000000002,
+      "latencia_ms": 301.81761644780636
+    },
+    {
+      "id": 39,
+      "mensaje": "Dame las cantidades de cada item instalado",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.10719450000000001,
+      "latencia_ms": 289.47553038597107
+    },
+    {
+      "id": 40,
+      "mensaje": "Y en la Calle 13 con Carrera 32",
+      "nivel": 1,
+      "status": "FORWARD_TO_LLM",
+      "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.10789170000000001,
+      "latencia_ms": 265.93651808798313
+    },
+    {
+      "id": 41,
+      "mensaje": "En la Calle 14 con Carrera 32 que hay",
+      "nivel": 1,
+      "status": "FORWARD_TO_LLM",
+      "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.10806600000000001,
+      "latencia_ms": 355.3524613380432
+    },
+    {
+      "id": 42,
+      "mensaje": "Puedes darme las intersecciones que no está fucional",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.10824030000000001,
+      "latencia_ms": 271.4750077575445
+    },
+    {
+      "id": 43,
+      "mensaje": "Puedes analizar si está instalado",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.10684590000000002,
+      "latencia_ms": 256.25414587557316
+    },
+    {
+      "id": 44,
+      "mensaje": "Si buscar similares",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.10632300000000001,
+      "latencia_ms": 274.36723560094833
+    },
+    {
+      "id": 45,
+      "mensaje": "En cuántas intersecciones hay controlador instalado",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.10806600000000001,
+      "latencia_ms": 350.4666853696108
+    },
+    {
+      "id": 46,
+      "mensaje": "Como interactuas con la BD DE SSI",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.10736880000000001,
+      "latencia_ms": 325.3391236066818
+    },
+    {
+      "id": 47,
+      "mensaje": "Dame un ejemplo",
+      "nivel": 1,
+      "status": "FORWARD_TO_LLM",
+      "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.10649730000000002,
+      "latencia_ms": 334.8752446472645
+    },
+    {
+      "id": 48,
+      "mensaje": "Cuáles son sus funciones",
+      "nivel": 1,
+      "status": "FORWARD_TO_LLM",
+      "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.10684590000000002,
+      "latencia_ms": 254.02027182281017
+    },
+    {
+      "id": 49,
+      "mensaje": "Puedes consultar mi LinkedIn",
+      "nivel": 1,
+      "status": "FORWARD_TO_LLM",
+      "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.10702020000000001,
+      "latencia_ms": 255.11347874999046
+    },
+    {
+      "id": 50,
+      "mensaje": "Hoja de vida",
+      "nivel": 1,
+      "status": "FORWARD_TO_LLM",
+      "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.10649730000000002,
+      "latencia_ms": 262.54201121628284
+    },
+    {
+      "id": 51,
+      "mensaje": "Busca en la VPS",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.10667160000000002,
+      "latencia_ms": 291.64369218051434
+    },
+    {
+      "id": 52,
+      "mensaje": "Tienes mi CV",
+      "nivel": 1,
+      "status": "FORWARD_TO_LLM",
+      "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.10649730000000002,
+      "latencia_ms": 244.72369626164436
+    },
+    {
+      "id": 53,
+      "mensaje": "Hermes, sincroniza mi salud: {\"pasos\": 76, \"hr_prom\":76}",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.10980900000000002,
+      "latencia_ms": 285.2793373167515
+    },
+    {
+      "id": 54,
+      "mensaje": "Hermes, sincroniza mi biometría de hoy: {\"pasos\": [Suma], \"hr_prom\": [Muestras médicas]}",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.11155200000000001,
+      "latencia_ms": 271.02761529386044
+    },
+    {
+      "id": 55,
+      "mensaje": "Como estas, cual es tu estado hoy",
+      "nivel": 1,
+      "status": "FORWARD_TO_LLM",
+      "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.10719450000000001,
+      "latencia_ms": 272.5823037326336
+    },
+    {
+      "id": 56,
+      "mensaje": "Hazme un resumen de la propuesta de Enruta",
+      "nivel": 1,
+      "status": "FORWARD_TO_LLM",
+      "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.10754310000000002,
+      "latencia_ms": 269.7312794625759
+    },
+    {
+      "id": 57,
+      "mensaje": "Veo que el sistema Hermes está corriendo muy lento y no se que está pasando, ayer generamos un .py que generaba una auditoria del sistema",
+      "nivel": 2,
+      "status": "FORWARD_TO_LLM",
+      "accion": "📚 FORWARD RAZONADOR (Profundo)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.11155200000000001,
+      "latencia_ms": 363.69706876575947
+    },
+    {
+      "id": 58,
+      "mensaje": "Puedes correr Hermes Doctor",
+      "nivel": 1,
+      "status": "FORWARD_TO_LLM",
+      "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.10667160000000002,
+      "latencia_ms": 261.5343611687422
+    },
+    {
+      "id": 59,
+      "mensaje": "listado de cronjobs",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.10667160000000002,
+      "latencia_ms": 255.4670125246048
+    },
+    {
+      "id": 60,
+      "mensaje": "consumo de tokens",
+      "nivel": 1,
+      "status": "FORWARD_TO_LLM",
+      "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.10649730000000002,
+      "latencia_ms": 254.43520210683346
+    },
+    {
+      "id": 61,
+      "mensaje": "suspende lo de las intersecciones",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.10736880000000001,
+      "latencia_ms": 264.59648832678795
+    },
+    {
+      "id": 62,
+      "mensaje": "teniamos un cron del pago de la ARL, recuerdas?\nYa lompague",
+      "nivel": 1,
+      "status": "FORWARD_TO_LLM",
+      "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.10911180000000001,
+      "latencia_ms": 281.6080078482628
+    },
+    {
+      "id": 63,
+      "mensaje": "Definitivamente estas confundido",
+      "nivel": 1,
+      "status": "FORWARD_TO_LLM",
+      "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.10719450000000001,
+      "latencia_ms": 305.3098749369383
+    },
+    {
+      "id": 64,
+      "mensaje": "pero ya lo hiciste, creo que estas en un bucle",
+      "nivel": 1,
+      "status": "FORWARD_TO_LLM",
+      "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.10806600000000001,
+      "latencia_ms": 263.8258021324873
+    },
+    {
+      "id": 65,
+      "mensaje": "me puedes mostrar la lista de pendientes",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.10702020000000001,
+      "latencia_ms": 279.6280346810818
+    },
+    {
+      "id": 66,
+      "mensaje": "La discrepancia la puedes poner en obsidian en la lista de pendientes pf",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.1089375,
+      "latencia_ms": 258.09781439602375
+    },
+    {
+      "id": 67,
+      "mensaje": "puedes colocar todos estos descubrimientos en la bitacora pf",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.1085889,
+      "latencia_ms": 260.4881152510643
+    },
+    {
+      "id": 68,
+      "mensaje": "ven pero a las 7 no interactue contigo, debio ser algun cronjob, puedes validar",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.1094604,
+      "latencia_ms": 297.47909493744373
+    },
+    {
+      "id": 69,
+      "mensaje": "Analiza esta grafica y dime donde estamos consumiendo tantos tokens\n\n[Image attached at: /root/.hermes/cache/images/img_dffbf4199ae7.jpg]\n[screenshot]",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.1134693,
+      "latencia_ms": 3767.846455797553
+    },
+    {
+      "id": 70,
+      "mensaje": "Consumo de tokens hoy",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.10667160000000002,
+      "latencia_ms": 3894.656928256154
+    },
+    {
+      "id": 71,
+      "mensaje": "Ayúdame con algo en esta carpeta de Drive eliminar los archivos repetidos https://drive.google.com/drive/folders/16280sbuAJmV9A46EJAO_Wuly-RCkBoMX",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.11486370000000001,
+      "latencia_ms": 318.0588949471712
+    },
+    {
+      "id": 72,
+      "mensaje": "dame el link de la carpeta contenedora de las fotos en Drive",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.1085889,
+      "latencia_ms": 258.90655629336834
+    },
+    {
+      "id": 73,
+      "mensaje": "ok, recuerdame el nombre del proyecto que estamos adelantando con Enruta",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.1089375,
+      "latencia_ms": 276.2301582843065
+    },
+    {
+      "id": 74,
+      "mensaje": "Cuál fue el último equipo controlador vandalizado",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.10789170000000001,
+      "latencia_ms": 308.49785543978214
+    },
+    {
+      "id": 75,
+      "mensaje": "Y cuantas cajas de paso o tapas",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.10754310000000002,
+      "latencia_ms": 277.72821858525276
+    },
+    {
+      "id": 76,
+      "mensaje": "Cuántos equipos han vandalizado en lo que va del año",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.1085889,
+      "latencia_ms": 251.8509104847908
+    },
+    {
+      "id": 77,
+      "mensaje": "Hola Hermes necesito que revises mi bitácora mi me des una relación de las intersecciones que visitamos o intervenimos",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.11120340000000001,
+      "latencia_ms": 270.64672484993935
+    },
+    {
+      "id": 78,
+      "mensaje": "Responde exactamente: PING_OK_HERMES_OPERATIVO",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.10824030000000001,
+      "latencia_ms": 273.1503378599882
+    },
+    {
+      "id": 79,
+      "mensaje": "el numero de titulo",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.10649730000000002,
+      "latencia_ms": 257.5206495821476
+    },
+    {
+      "id": 80,
+      "mensaje": "recuerdame los datos",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.10684590000000002,
+      "latencia_ms": 331.7343182861805
+    },
+    {
+      "id": 81,
+      "mensaje": "creo que era un cron para hoy",
+      "nivel": 1,
+      "status": "FORWARD_TO_LLM",
+      "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.10719450000000001,
+      "latencia_ms": 281.1350282281637
+    },
+    {
+      "id": 82,
+      "mensaje": "tenia que llamar por algo de la planilla tenia un saldo de cuatromil algo que pagar",
+      "nivel": 1,
+      "status": "FORWARD_TO_LLM",
+      "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.1096347,
+      "latencia_ms": 247.6002722978592
+    },
+    {
+      "id": 83,
+      "mensaje": "recuerdame lo que tenia que hacer hoy temprano llamar a quien",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.10841460000000001,
+      "latencia_ms": 324.87665861845016
+    },
+    {
+      "id": 84,
+      "mensaje": "Evidencia obligación 8, Orfeo\n\n[Image attached at: /root/.hermes/cache/images/img_5e45b646629c.jpg]\n[screenshot]",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.1134693,
+      "latencia_ms": 293.90764608979225
+    },
+    {
+      "id": 85,
+      "mensaje": "No por ahora no, esto quedo en la lista de pendientes de obsidian?",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.1085889,
+      "latencia_ms": 277.0486902445555
+    },
+    {
+      "id": 86,
+      "mensaje": "quedo algo pendiente por corregir?",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.10719450000000001,
+      "latencia_ms": 339.60975147783756
+    },
+    {
+      "id": 87,
+      "mensaje": "Estas corriendo algun proceso",
+      "nivel": 1,
+      "status": "FORWARD_TO_LLM",
+      "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.10684590000000002,
+      "latencia_ms": 360.6635723263025
+    },
+    {
+      "id": 88,
+      "mensaje": "Evidencias de obligacion 4, seriales",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.10806600000000001,
+      "latencia_ms": 302.2300433367491
+    },
+    {
+      "id": 89,
+      "mensaje": "no te envie ningun archivo",
+      "nivel": 1,
+      "status": "FORWARD_TO_LLM",
+      "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.10684590000000002,
+      "latencia_ms": 282.0819802582264
+    },
+    {
+      "id": 90,
+      "mensaje": "Que estas haciendo? creo que estas en un bucle",
+      "nivel": 1,
+      "status": "FORWARD_TO_LLM",
+      "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.1077174,
+      "latencia_ms": 290.8157706260681
+    },
+    {
+      "id": 91,
+      "mensaje": "Evidencia de reunión hoy\n\n[Image attached at: /root/.hermes/cache/images/img_bcc7fb49d413.jpg]\n[screenshot]",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.1124235,
+      "latencia_ms": 278.41513231396675
+    },
+    {
+      "id": 92,
+      "mensaje": "Consignar en la bitácora de hoy reunión de contratación Pública, Centro Comercial La Estación",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.1094604,
+      "latencia_ms": 277.1221697330475
+    },
+    {
+      "id": 93,
+      "mensaje": "regalame el link nuevamente que ya estoy en un pc y depronto es mas facil",
+      "nivel": 1,
+      "status": "FORWARD_TO_LLM",
+      "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.1089375,
+      "latencia_ms": 289.61670584976673
+    },
+    {
+      "id": 94,
+      "mensaje": "Cuál es la solución definitiva",
+      "nivel": 1,
+      "status": "FORWARD_TO_LLM",
+      "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.10667160000000002,
+      "latencia_ms": 294.6885395795107
+    },
+    {
+      "id": 95,
+      "mensaje": "Puedes averiguar cuando se modificó eso venía funcionando bien",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.10824030000000001,
+      "latencia_ms": 241.14025384187698
+    },
+    {
+      "id": 96,
+      "mensaje": "Puedes evaluar que más está roto, todos los días se rompe algo y estamos lejos de dejar a Hermes completamente funcional",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.10980900000000002,
+      "latencia_ms": 283.36647897958755
+    },
+    {
+      "id": 97,
+      "mensaje": "Puedes documentar este problema en obsidian en la lista de pendientes, por acá en el iPhone no se pudo y ya perdí más de media hora intentando corregir y nada",
+      "nivel": 0,
+      "status": "COMPLETED_LOCAL",
+      "accion": "⚙️ LOCAL DIRECTO (0 Tokens)",
+      "tokens_llm": 0,
+      "costo_cop": 0.1129464,
+      "latencia_ms": 356.7737564444542
+    },
+    {
+      "id": 98,
+      "mensaje": "Revisa obsidian ahí documentamos todo eso te puede dar una mano de la forma como usamos el navegador",
+      "nivel": 1,
+      "status": "FORWARD_TO_LLM",
+      "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.10980900000000002,
+      "latencia_ms": 316.0379324108362
+    },
+    {
+      "id": 99,
+      "mensaje": "Pero tú lo puedes hacer ayer o antes te instalamos un navegador",
+      "nivel": 1,
+      "status": "FORWARD_TO_LLM",
+      "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.10824030000000001,
+      "latencia_ms": 267.77829229831696
+    },
+    {
+      "id": 100,
+      "mensaje": "Lo q pasa es que el navegador no avanza a arrojarme la pág",
+      "nivel": 1,
+      "status": "FORWARD_TO_LLM",
+      "accion": "⚡ FORWARD FLASH (Chat/Rápido)",
+      "tokens_llm": "LLM",
+      "costo_cop": 0.1087632,
+      "latencia_ms": 332.21475034952164
+    }
+  ]
+}

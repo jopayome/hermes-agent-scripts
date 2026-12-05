@@ -1,0 +1,158 @@
+{
+  "plan": [
+    {
+      "id": "1VIMswkn6qbAVQVstvxqV2OJwYPATDsFg",
+      "name": "Informe Tecnico SSI.docx",
+      "origen": "Mi Unidad (Raíz)",
+      "destino_categoria": "MOVILIDAD_SSI",
+      "destino_carpeta": "01_MOVILIDAD_CALI_2026/06_SISTEMA_SEMAFORIZACION_INTELIGENTE_SSI",
+      "destino_id": "1zqlvg4sPr66o0_DS1VS3zuqusfmEjX-B",
+      "confianza_jev": 1
+    },
+    {
+      "id": "1ZEHcwdF2gZdtNdaBUEcaeANsDvq8-Mhw",
+      "name": "Cronograma 20OCT.xlsx",
+      "origen": "Mi Unidad (Raíz)",
+      "destino_categoria": "MOVILIDAD_SSI",
+      "destino_carpeta": "01_MOVILIDAD_CALI_2026/06_SISTEMA_SEMAFORIZACION_INTELIGENTE_SSI",
+      "destino_id": "1zqlvg4sPr66o0_DS1VS3zuqusfmEjX-B",
+      "confianza_jev": 0.84
+    },
+    {
+      "id": "15_Ic0MGRaY5CrzEAJmQu_upy1tX93Gr09kauEHKnvhA",
+      "name": "Cuaderno al Dia - Jueves 22 de Octubre (Texto Literal)",
+      "origen": "Mi Unidad (Raíz)",
+      "destino_categoria": "PERSONAL_FAMILIA",
+      "destino_carpeta": "04_PERSONAL_Y_FINANZAS/03_Salud_y_Familia",
+      "destino_id": "1gsb2ZyEylai0nDnmcfI4LfbKEFL2L2b4",
+      "confianza_jev": 0.84
+    },
+    {
+      "id": "1dnvilQYt6D4nJ-mTF2Xi5hxB0N6iU_1mRzNGEz9a-js",
+      "name": "Clases del Jueves 22 de Octubre - Cuaderno al Día",
+      "origen": "Mi Unidad (Raíz)",
+      "destino_categoria": "PERSONAL_FAMILIA",
+      "destino_carpeta": "04_PERSONAL_Y_FINANZAS/03_Salud_y_Familia",
+      "destino_id": "1gsb2ZyEylai0nDnmcfI4LfbKEFL2L2b4",
+      "confianza_jev": 0.99
+    },
+    {
+      "id": "1AQbprl2xFdbNh_lIuP1eTxPRBSxJl5WFCt6nxda-PI0",
+      "name": "Cronograma SSI 2026",
+      "origen": "Mi Unidad (Raíz)",
+      "destino_categoria": "MOVILIDAD_SSI",
+      "destino_carpeta": "01_MOVILIDAD_CALI_2026/06_SISTEMA_SEMAFORIZACION_INTELIGENTE_SSI",
+      "destino_id": "1zqlvg4sPr66o0_DS1VS3zuqusfmEjX-B",
+      "confianza_jev": 1
+    },
+    {
+      "id": "1xLPLhhp3LUOQNp-QBoG0-r6UcGgBVwquGqCd0DFZxwg",
+      "name": "Tablero Maestro Telemetría SCALA - Movilidad Cali",
+      "origen": "Mi Unidad (Raíz)",
+      "destino_categoria": "MOVILIDAD_CENTRALES",
+      "destino_carpeta": "01_MOVILIDAD_CALI_2026/03_CENTRALES_DE_TRAFICO_Y_SISTEMAS",
+      "destino_id": "1xiaoXm-3VhJKd_k4WHWHoPzz569iK4VP",
+      "confianza_jev": 1
+    },
+    {
+      "id": "1F2Sf-fRaKy2TChV4gIWU6dq-PIs-mHBiFUvSDrdTyVU",
+      "name": "Intersecciones Desconectadas SCALA",
+      "origen": "Mi Unidad (Raíz)",
+      "destino_categoria": "MOVILIDAD_CENTRALES",
+      "destino_carpeta": "01_MOVILIDAD_CALI_2026/03_CENTRALES_DE_TRAFICO_Y_SISTEMAS",
+      "destino_id": "1xiaoXm-3VhJKd_k4WHWHoPzz569iK4VP",
+      "confianza_jev": 0.98
+    },
+    {
+      "id": "1JhlBbvZqDbQscIHxZHhXZaGP2aBaF4JCSu_4IvaSKHo",
+      "name": "¿Cómo descargo un respaldo completo de mis convers...",
+      "origen": "Mi Unidad (Raíz)",
+      "destino_categoria": "PROYECTOS_IA",
+      "destino_carpeta": "02_PROYECTOS_IA_Y_TECNOLOGIA",
+      "destino_id": "1zTtskMZl8pjiEldY5j0DfPiakvgZUPNc",
+      "confianza_jev": 1
+    },
+    {
+      "id": "1Ppgm5EiLzhHrnj7WXY-ZjvgZSe5wMECE",
+      "name": "Jimmy .png",
+      "origen": "Mi Unidad (Raíz)",
+      "destino_categoria": "PERSONAL_DOCUMENTOS",
+      "destino_carpeta": "04_PERSONAL_Y_FINANZAS/01_Documentos_Identidad_y_Personales",
+      "destino_id": "1q-7D433DjowJkbZ7v2pKcY42avRl-EjM",
+      "confianza_jev": 1
+    },
+    {
+      "id": "1JiUGqcFc4BLhKI0RDdkv7zmoOZl2UyMumUt1Koxu4vM",
+      "name": "CV Jimmy Ricardo Opayome - Central Semafórica",
+      "origen": "04_PERSONAL_Y_FINANZAS (Suelto)",
+      "destino_categoria": "PERSONAL_DOCUMENTOS",
+      "destino_carpeta": "04_PERSONAL_Y_FINANZAS/01_Documentos_Identidad_y_Personales",
+      "destino_id": "1q-7D433DjowJkbZ7v2pKcY42avRl-EjM",
+      "confianza_jev": 0.99
+    },
+    {
+      "id": "1tcjRpOYkY8pZ1WHoZFcxu3XiC4Jlm1cHPpGKbUYTgHI",
+      "name": "CV Jimmy Ricardo Opayome - Central Semafórica (Actualizado)",
+      "origen": "04_PERSONAL_Y_FINANZAS (Suelto)",
+      "destino_categoria": "PERSONAL_DOCUMENTOS",
+      "destino_carpeta": "04_PERSONAL_Y_FINANZAS/01_Documentos_Identidad_y_Personales",
+      "destino_id": "1q-7D433DjowJkbZ7v2pKcY42avRl-EjM",
+      "confianza_jev": 0.99
+    },
+    {
+      "id": "1f7SLLkyLS9ZQFUAdvTS8XowrqEVCA1JIY36xRzLQRjY",
+      "name": "CV Jimmy Ricardo Opayome - Ingeniero Soporte y Operaciones Central Semafórica",
+      "origen": "04_PERSONAL_Y_FINANZAS (Suelto)",
+      "destino_categoria": "PERSONAL_DOCUMENTOS",
+      "destino_carpeta": "04_PERSONAL_Y_FINANZAS/01_Documentos_Identidad_y_Personales",
+      "destino_id": "1q-7D433DjowJkbZ7v2pKcY42avRl-EjM",
+      "confianza_jev": 0.99
+    },
+    {
+      "id": "1D1iygPYQIS17JKPUfscKfIKSGK7GURVoJjx2H3fcq1g",
+      "name": "CV Jimmy Opayome - Ingeniero Soporte y Operaciones Central Semafórica",
+      "origen": "04_PERSONAL_Y_FINANZAS (Suelto)",
+      "destino_categoria": "PERSONAL_DOCUMENTOS",
+      "destino_carpeta": "04_PERSONAL_Y_FINANZAS/01_Documentos_Identidad_y_Personales",
+      "destino_id": "1q-7D433DjowJkbZ7v2pKcY42avRl-EjM",
+      "confianza_jev": 1
+    },
+    {
+      "id": "1Q4qUbJqcYhqQd9BKkXSV2-9LeO1vbQhSPBkn95-d9t8",
+      "name": "Perfil de Cargo - Programador de Equipos SOLUTRAFFIC y SISTRA IMATIC",
+      "origen": "04_PERSONAL_Y_FINANZAS (Suelto)",
+      "destino_categoria": "PERSONAL_DOCUMENTOS",
+      "destino_carpeta": "04_PERSONAL_Y_FINANZAS/01_Documentos_Identidad_y_Personales",
+      "destino_id": "1q-7D433DjowJkbZ7v2pKcY42avRl-EjM",
+      "confianza_jev": 0.99
+    },
+    {
+      "id": "1YfGf5Rt0I1WzJFPB5yWuT4QjU2gN-lcm4-wOLS_f3qk",
+      "name": "Perfil de Cargo - Coordinador y Administrador de la Central de Tráfico (V2)",
+      "origen": "04_PERSONAL_Y_FINANZAS (Suelto)",
+      "destino_categoria": "PERSONAL_DOCUMENTOS",
+      "destino_carpeta": "04_PERSONAL_Y_FINANZAS/01_Documentos_Identidad_y_Personales",
+      "destino_id": "1q-7D433DjowJkbZ7v2pKcY42avRl-EjM",
+      "confianza_jev": 0.95
+    },
+    {
+      "id": "1nXQ9Z2_35dGbgsPCKKeL9glWNJS3lX0m",
+      "name": "Certificado_de_Afiliación.pdf",
+      "origen": "Guardado desde Chrome",
+      "destino_categoria": "PERSONAL_DOCUMENTOS",
+      "destino_carpeta": "04_PERSONAL_Y_FINANZAS/01_Documentos_Identidad_y_Personales",
+      "destino_id": "1q-7D433DjowJkbZ7v2pKcY42avRl-EjM",
+      "confianza_jev": 1
+    },
+    {
+      "id": "16MZYYq4JUwP_7WQ6YKASIa9P2N4mn73j",
+      "name": "Concepto,Detalle / Cálculo,Valor,Notas\nArriendo,,$ 1.800.000,\nServicios,\"50.000 + 114.000 + 280.000\",$ 450.000,\nPrepagada,,$ 750.000,\nColegio,,$ 1.800.000,\nYasmin,,$ 540.000,\nGasolina,,$ 500.000,\nMercado,,$ 2.000.000,\nAlmuerzos ocasionales CSS,,$ 160.000,\nJimmy Almuerzo,,$ 108.000,\nViernes de Pizza,,$ 200.000,\nDomingo,,$ 200.000,\nImprevistos,,$ 300.000,\nSOAT 1,,$ 62.000,\"* (No suma)\"\nSOAT 2,,$ 33.000,\"* (No suma)\"\nImpuestos 1,,$ 33.000,\"* (No suma)\"\nImpuestos 2,,$ 10.000,\"* (No suma)\"\nTecnicomec 1,,$ 30.000,\"* (No suma)\"\nTecnicomec 2,,$ 30.000,\"* (No suma)\"\nSonia,,$ 250.000,\"* (No suma)\"\nCrédito Bancolombia,,$ 440.000,\nCrédito Nu,,$ 360.000,\nCelular CSS,,$ 37.000,\nGemini,,$ 100.000,\nYouTube,,$ 27.800,\nNube,,$ 40.000,\"(Valor estimado)\"\nTOTAL (Sin *),,\"$ 9.812.800\",\n\n.txt",
+      "origen": "02_PROYECTOS_IA (Desubicado)",
+      "destino_categoria": "PERSONAL_FINANZAS",
+      "destino_carpeta": "04_PERSONAL_Y_FINANZAS/02_Finanzas_y_Trading",
+      "destino_id": "1xljKZsInXQdwKINMsFlF8EwICym7AOVq",
+      "confianza_jev": 0.98
+    }
+  ],
+  "costo_cop": 1.9211346000000002
+}

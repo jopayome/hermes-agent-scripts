@@ -1,0 +1,1 @@
+/root/hermes-agent/CORE_PERMANENTE/orquestador/ejecutar_seguro.py

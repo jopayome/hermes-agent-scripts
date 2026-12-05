@@ -1,0 +1,1 @@
+/root/hermes-agent/CARTUCHOS_TRABAJO/movilidad_cali/herramientas/consultar_inventario.py

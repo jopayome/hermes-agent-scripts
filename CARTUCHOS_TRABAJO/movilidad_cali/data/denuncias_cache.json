@@ -1,0 +1,940 @@
+[
+  {
+    "consecutivo": "2",
+    "fecha": "2026-01-16",
+    "ubicacion": "C67N A6N",
+    "hallazgo": "C67N A6N | Se llega al 520 por el cruce se encuentra 57 se revisa equipo encontrando gabinete abierto y fue hurtado el equipo en su totalidad se aísla a cometida con cinta aislante y el cruce sigue 57 hasta reponer equipo | Móvil 57 | Michael Douglas",
+    "costo": 120000000.0
+  },
+  {
+    "consecutivo": "3",
+    "fecha": "2026-01-17",
+    "ubicacion": "C10 K23",
+    "hallazgo": "C10/11 K23 | Se llega al 5 20 por solicitud del coordinador de zona para revisar el cruce se le hacen pruebas | En el grupo 9 del flujo | 3 los fusibles están quemados se hace revision visual y se encuentra camara vandalizadas se reconstruyen empalmes sé reinicia y equipo y entra en funcionamiento correctamente por todos sus flujos | M24 | Nathier Rodríguez | Guillermo bravo",
+    "costo": 1800000.0
+  },
+  {
+    "consecutivo": "4",
+    "fecha": "2026-01-17",
+    "ubicacion": "C11 K23",
+    "hallazgo": "C10/11 K23 | Se llega al 5 20 por solicitud del coordinador de zona para revisar el cruce se le hacen pruebas | En el grupo 9 del flujo | 3 los fusibles están quemados se hace revision visual y se encuentra camara vandalizadas se reconstruyen empalmes sé reinicia y equipo y entra en funcionamiento correctamente por todos sus flujos | M24 | Nathier Rodríguez | Guillermo bravo",
+    "costo": 1800000.0
+  },
+  {
+    "consecutivo": "5",
+    "fecha": "2026-01-17",
+    "ubicacion": "C34 K5N",
+    "hallazgo": "C34 K5N | Se llega al 5/20 el cruce se encuentra apagado se hace inspección de la zona y se evidencia que el cable del F4 y F2 fueron vandalizado se utilizan 200mt de cable 4x16 para reponer el cable hurtado. también se remplaza 3 fusibles en el equipo controlador | El cruce queda funcionando por todos sus flujos | M30 | Maicol gonzales | Pablo congo",
+    "costo": 3000000.0
+  },
+  {
+    "consecutivo": "6",
+    "fecha": "2026-01-20",
+    "ubicacion": "C10 K20",
+    "hallazgo": "C10 K20 | Se llega al 5/20 por solicitud del coordinador de zona el cruce se encuentra apagado se hace inspección de la zona y se evidencia cable vandalizado en el F1 y F3 cable en conflicto se corrige la falla y se hace su respectivo empalme y el cruce queda funcionando por todos sus flujos | M24 | Carlos nieto (tikes) | Guillermo bravo | Pablo congo",
+    "costo": 150000.0
+  },
+  {
+    "consecutivo": "7",
+    "fecha": "2026-01-21",
+    "ubicacion": "C7 K10",
+    "hallazgo": "C7 C8 C9 K10 | Llegamos a la intersección la cual se encuentra en intermitencia, se encuentra en una caja vandalizada por donde pasa el cable que alimenta el flujo de la C9, se reinicia el equipo controlador el cual entra en funcionamiento. | La intersección queda operando sin anomalía. | Nota: se requiere una lámina grande para poder sellar la caja de paso. | Móvil 24 | Julio cruz | Nicolas Pasmiño | Nattier Rodríguez | Pablo piedrahita | Andrés miramag",
+    "costo": 1800000.0
+  },
+  {
+    "consecutivo": "8",
+    "fecha": "2026-01-21",
+    "ubicacion": "C8 K10",
+    "hallazgo": "C7 C8 C9 K10 | Llegamos a la intersección la cual se encuentra en intermitencia, se encuentra en una caja vandalizada por donde pasa el cable que alimenta el flujo de la C9, se reinicia el equipo controlador el cual entra en funcionamiento. | La intersección queda operando sin anomalía. | Nota: se requiere una lámina grande para poder sellar la caja de paso. | Móvil 24 | Julio cruz | Nicolas Pasmiño | Nattier Rodríguez | Pablo piedrahita | Andrés miramag",
+    "costo": 1800000.0
+  },
+  {
+    "consecutivo": "9",
+    "fecha": "2026-01-21",
+    "ubicacion": "C9 K10",
+    "hallazgo": "C7 C8 C9 K10 | Llegamos a la intersección la cual se encuentra en intermitencia, se encuentra en una caja vandalizada por donde pasa el cable que alimenta el flujo de la C9, se reinicia el equipo controlador el cual entra en funcionamiento. | La intersección queda operando sin anomalía. | Nota: se requiere una lámina grande para poder sellar la caja de paso. | Móvil 24 | Julio cruz | Nicolas Pasmiño | Nattier Rodríguez | Pablo piedrahita | Andrés miramag",
+    "costo": 1800000.0
+  },
+  {
+    "consecutivo": "10",
+    "fecha": "2026-01-22",
+    "ubicacion": "C73 K26G5",
+    "hallazgo": "C73 K26g5 | El cruce se encuentra 57 se revisa el equipo y se encuentra vandalisado. | Móvil 57 | Michael Douglas",
+    "costo": 120000000.0
+  },
+  {
+    "consecutivo": "11",
+    "fecha": "2026-01-23",
+    "ubicacion": "C6 K36",
+    "hallazgo": "C6 K36 | Llegamos a la intersección la cual se encuentra funcionando con la novedad que sobre el F3 el T1 derecho no estaba dando ningún color, se revisa caja de paso y se evidencia vandalizada, se procede abrir caja de paso y se evidencia los cables cortados, de realiza empalme y entra en funcionamiento el T1, se procede a sellar caja con lámina y soldadura. | La intersección queda funcionando sin anomalias. | Móvil 24 | Nicolas Pasmiño | Julio cruz | Nattier Rodríguez | Pablo piedrahita",
+    "costo": 1800000.0
+  },
+  {
+    "consecutivo": "12",
+    "fecha": "2026-01-24",
+    "ubicacion": "C15 K17",
+    "hallazgo": "C15,C16 k17 | Se llega al 5.20 por solicitud del operador de turno la cual estaba apagada, se revisa el equipo controlador y el BAZ arroja fallo por luz en la C16 k17, por lo que se hace una inspección visual y se observa una caja que fue vandalizado, en el flujo 1 isq, encontramos cableado cortado y se procede a desoldar y se hace el respectivo empalme. | Se reinicia el equipo y entra en funcionamiento con la novedad que en dicho flujo antes mencionado queda intermitente, se requiere una revisión más afondo. | Se solda la caja y se refuerza con cemento, quedando ok | M24 | Pablo piedrahita | Edwin caicedo imagen omitida",
+    "costo": 1800000.0
+  },
+  {
+    "consecutivo": "13",
+    "fecha": "2026-01-24",
+    "ubicacion": "C17 K17",
+    "hallazgo": "C15,C16 k17 | Se llega al 5.20 por solicitud del operador de turno la cual estaba apagada, se revisa el equipo controlador y el BAZ arroja fallo por luz en la C16 k17, por lo que se hace una inspección visual y se observa una caja que fue vandalizado, en el flujo 1 isq, encontramos cableado cortado y se procede a desoldar y se hace el respectivo empalme. | Se reinicia el equipo y entra en funcionamiento con la novedad que en dicho flujo antes mencionado queda intermitente, se requiere una revisión más afondo. | Se solda la caja y se refuerza con cemento, quedando ok | M24 | Pablo piedrahita | Edwin caicedo imagen omitida",
+    "costo": 1800000.0
+  },
+  {
+    "consecutivo": "14",
+    "fecha": "2026-01-25",
+    "ubicacion": "C18N A6N",
+    "hallazgo": "C18N A6N | Llegamos a la intersección la cual se encuentra en intermitencia, procedemos a rezar el equipo controlador y se evidencia que la caja continua se encuentra abierta, y se evidencia que han cortado los cables que alimentan los flujos 3 y 4, se sigue con la inspección del área y se evidencia que hay una caja de las empresas municipales vandalizada qué es por donde pasa el cableado que alimentan dichos flujos. | Se procede apagar el equipo controlador y a cerrar las cajas para su respectiva reparación ya que no se cuenta con el material necesario para hacer la reparación. | La intersección queda apagada por la novedad mencionada. | Móvil 24 | Nicolas Pasmiño | Nattier Rodríguez",
+    "costo": 1800000.0
+  },
+  {
+    "consecutivo": "15",
+    "fecha": "2026-01-25",
+    "ubicacion": "C27 K34",
+    "hallazgo": "C27 K34 | Llegamos a la intersección la cual sobre el F1 no está dando ningún color, se procede a revisar el equipo y se evidencia que el fusible del rojo está reventado, se procede a cambiar y se revisa pero no da ningún color, se realiza inspección visual y se evidencia caja vandalizada, donde han cortado el cable de dicho flujo. | Se procede apagar el equipo hasta que se restablezca el cableado. | La intersección queda apagada por la novedad mencionada. | Móvil 24 | Nicolas Pasmiño | Nattier Rodríguez",
+    "costo": 1800000.0
+  },
+  {
+    "consecutivo": "16",
+    "fecha": "2026-01-25",
+    "ubicacion": "C3 K52",
+    "hallazgo": "C3 K52 | Se llega al 5/20 por solicitud del coordinador de zona, se evidencia que el cableado del F2 fue vandalizado. Se hacen los respectivos empalmes, con apoyo del móvil 24 se sella con concreto dicha recamara. | Se restablece el equipo nuevamente y entra en funcionamiento, se esperan varios ciclo. | La intersección queda funcionando correctamente. | M21 | Pablo Congo | Leandro Lerma | M24 | Nicolás pasmiño | Natier Rodríguez",
+    "costo": 150000.0
+  },
+  {
+    "consecutivo": "17",
+    "fecha": "2026-01-26",
+    "ubicacion": "C70 K26",
+    "hallazgo": "C70 K26 | Se llega a sitio por autorización de coordinador cruce se encuentra apagado se procede a revisar cruce y se evidencia que a sido vandalizada la comunicación de la tubería que viene del equipo controlador y pasa por un lado del canal de aguas negras, afectando los flujos 1,4 y derivados, la intersección continúa apagada | M24 | Nattier Rodríguez | Nicolás pasmiño | Pablo piedrahita",
+    "costo": 150000.0
+  },
+  {
+    "consecutivo": "18",
+    "fecha": "2026-01-26",
+    "ubicacion": "C27 K34",
+    "hallazgo": "C27 K34 | Se llega al 5/20 por solicitud del Coordinador de zona, la intersección se encuentra apagada, se procede a revisar intersección y se evidencia que el cable de la ménsula del F1 fue vandalizado, para realizar dicha labor se destapan 2 recámaras se utilizan 17 metros de cable 4x16, se refuerzan recámaras con concreto. Se restablece el equipo y entra en funcionamiento. | Se esperan varios ciclos, la intersección queda funcionando correctamente. | M21 | Mauricio Garces | Ricardo mosquera | Edwin caicedo | Leandro Lerma",
+    "costo": 255000.0
+  },
+  {
+    "consecutivo": "19",
+    "fecha": "2026-01-26",
+    "ubicacion": "C18N A6N",
+    "hallazgo": "C18N A6N | Llegamos a la intersección la cual fue vandalizada en dias anteriores, se procede a destapar dos cajas de paso y se instalan 50mts de cable 4x16 nuevo suministrado por la bodega, para recuperar las señal del F2 Y F3, se procede a realizar las conexiones correspondientes en el equipo controlador y en el empalme correspondiente y se prende el equipo controlador el cual entra en funcionamiento, se procede a sellar dos cajas de paso con mezcla y lamina para evitar posibles hechos de vandalismo a futuro. | La intersección queda funcionando en optimas condiciones. | Movil 24 | Nicolas Pasmiño | Nattier Rodriguez | Pablo Piedrahita",
+    "costo": 750000.0
+  },
+  {
+    "consecutivo": "20",
+    "fecha": "2026-01-27",
+    "ubicacion": "C10 K20",
+    "hallazgo": "C10 K20 | Llegamos a la intersección por solicitud del coordinador de la zona la cual se encuentra apagada revisamos el equipo controlador y se evidencia que lo han vandalizado por completo. | Se procede a retirar gabinete y es llevado para cómputo. | La intersección queda apagada por la novedad mencionada. | Móvil 24 | Nicolas Pasmiño | Nattier Rodríguez | Andrés miramag",
+    "costo": 120000000.0
+  },
+  {
+    "consecutivo": "21",
+    "fecha": "2026-01-30",
+    "ubicacion": "C10 K56",
+    "hallazgo": "C10 K56 | Llegamos a la intersección la cual se encuentra apagada, por solicitud del coordinador de la zona se realiza inspección visual y se evidencian las cajas de paso vandalizadas en el F3, F4, F94 y el mobiliario del F43. la intersección queda apagada y regulada por agentes de tránsito por la novedad mencionada. | Móvil 24 | Julio cruz | Nicolas Pasmiño | Nattier Rodríguez",
+    "costo": 5400000.0
+  },
+  {
+    "consecutivo": "22",
+    "fecha": "2026-02-03",
+    "ubicacion": "C10 K56",
+    "hallazgo": "C10 K56 Se llega al 5/20 el cruce se encuentra funcionando con la novedad que los flujos vehiculares denominados F91 F291 se encuentran apagados se hace inspección de la zona y se evidencia que las cajas de paso fueron vandalizados el cable semaforico fue cortado. Se empalman los cables de nuevo y se aseguran las cajas de paso con soldadura y láminas",
+    "costo": 150000.0
+  },
+  {
+    "consecutivo": "23",
+    "fecha": "2026-02-05",
+    "ubicacion": "C23 K1",
+    "hallazgo": "El cruce. Se encuentra 57 se verifica y se encuentra piedras y dañada la tapa de la caja contigua al equipo.\n Aparentemente por intento de hurto.\n Se llega al 5/20 la intersección se encuentra operando \n Por solicitud de Coord se procede a reforzar la tapa de recámara de paso que se encuentra vandalizada \n Se procede apertura la recámara y revisar el cableado y fibra que se encuentra en buen estado \n Las cuales se encuentran sin corte \n Se procede a instalar lámina y la tapa de la recámara se solda para finalizar con una capa de mezcla de concreto Michael Douglas",
+    "costo": 1800000.0
+  },
+  {
+    "consecutivo": "24",
+    "fecha": "2026-02-05",
+    "ubicacion": "C25 K69",
+    "hallazgo": "Se llega al 5 20 por solicitud del coordinador de zona \n El cruce se encuentra apagado se llega para corregir la acometida que se encuentra reventada en la mitad del tramo se corrige la falla \n Queda con el voltaje requerido \n Al encender el equipo se va falla se \n hacen pruebas \n Y persiste la falla \n Se hizo un recorrido visual se encontró tres cámaras vandalizadas \n El cruce continúa apagado",
+    "costo": 5400000.0
+  },
+  {
+    "consecutivo": "25",
+    "fecha": "2026-02-06",
+    "ubicacion": "C15 K4",
+    "hallazgo": "Llegamos a la intersección la cual se encuentra apagada, procedemos a revisar el equipo controlador y evidenciamos que la chapa del gabinete se encuentra forzada, se procede abrir el equipo y se evidencia que lo han vandalizado, se hurtaron el regulador y el BAZ, se procede a instalar regulador de 200v nuevo suministrado por la bodega con sus respectivas clajivas macho-hembra, se procede a realizar maniobra para recuperar la chapa, pero no es posible, ya que el pin de la parte de adentro es mas largo que la chapa nueva, se procede a prender el equipo controlador el cual entra en funcionamiento.\n La interseccion queda funcionando con la novedad que se encuentra sin chapa.",
+    "costo": 2000000.0
+  },
+  {
+    "consecutivo": "26",
+    "fecha": "2026-02-08",
+    "ubicacion": "C5 K62",
+    "hallazgo": "C5 K62 \n Se llega a la intersección por solicitud de cómputo, se encuentra funcionando, con la novedad que el F1B está apagado, me voy a revisar el equipo controlador y la caja de paso Contigua al equipo controlador está aún lado, se revisa dicha caja y hay cables cortados, y el T1 del F2 no está dando tampoco, me comunico con el coordinador de zona, y se deja la intersección funcionando como está para que después llegue un vehículo para poder apagar el equipo controlador y arreglar los flujos apagados por el vandalismo, se deja la caja de paso cerrada y por el momento funcionando, mientras se arregla el flujo afectado.\n M51C \n Ricardo Mosquera",
+    "costo": 120000.0
+  },
+  {
+    "consecutivo": "27",
+    "fecha": "2026-02-10",
+    "ubicacion": "C70 K26",
+    "hallazgo": "Se llega al 5/20 el cruce se encuentra apagado se procede a meter tuvo metálico dentro de ala antigua tubería pvc para protección de los cables .\n Se ha inspección en la zona y se encuentran 8 cajas de pasa que fueron vandalizadas y se hurtaron el cable entre esas cajas esta la principal.\n Se deja la tubería instalada",
+    "costo": 14400000.0
+  },
+  {
+    "consecutivo": "28",
+    "fecha": "2026-02-11",
+    "ubicacion": "C13 K83",
+    "hallazgo": "Se llega a la intersección se encuentra intermitente, se revisa el área y sobre el F4 en la ménsula del S2 está reventado cable de alimentación y en la caja de paso de la ménsula del mismo flujo para el giro a la derecha, han dañado la tapa de la caja del cableado y han hurtado y reventado el cableado, se necesita vehículo de altura con herramientas para arreglar el cable del S2 y desoldar la tapa que reventaron y empalmar/reponer cableado. La intersección queda intermitente ya que pertenece a Cali Inteligente nosé puede apagar.\n M51\n Ricardo Mosquera",
+    "costo": 1800000.0
+  },
+  {
+    "consecutivo": "29",
+    "fecha": "2026-02-11",
+    "ubicacion": "T25 K23",
+    "hallazgo": "Se llega al 5/20 por solicitud del Coordinador de zona, la intersección se encuentra apagada. Se procede a revisar equipo controlador y se evidencia ausencia de fluido eléctrico, se verifica acometida y se encuentra que fue vandalizada en la recámara del separador que queda frente al equipo. Antes de realizar empalme se le mide voltaje pero sigue sin tensión. Se continúa con el seguimiento a la acometida y en aproximadamente 100 metros se encuentra nuevamente abierto el cable, y se puede observar que fue por causa de un corto eléctrico, se verifica el voltaje y el medidor muestra 124 voltios. \n Se conecta acometida, se ratifica voltaje en el equipo y precisamente está llegando el que se requiere para su funcionamiento. \n Se reinicia el equipo controlador, se esperan varios ciclos, la intersección queda funcionando correctamente.\n Se requiere una tapa para dicha recámara ya que el cable queda a la vista",
+    "costo": 1200000.0
+  },
+  {
+    "consecutivo": "30",
+    "fecha": "2026-02-14",
+    "ubicacion": "C13 K103",
+    "hallazgo": "C13 K103, 102\n se llega al 5/20 por solicitud del Coordinador de zona, la intersección se encuentra apagada. \n Se procede a revisar equipo controlador y BAZ muestra error de sistemas, se toman mediciones y todo está dentro de los parametros, se hace recorrido en la intersección y se videncia que el cruce de la C13 K103 fue vandalizado. Se restablece el equipo y entra en funcionamiento, se esperan varios ciclos. La intersección queda funcionando, con la novedad que la C13 K103 queda apagada por vandalismo. \n \n M24 \n Nicolás Pasmiño\n Edwin Caicedo\n Nastier Rodríguez\n Leandro Lerma",
+    "costo": 1800000.0
+  },
+  {
+    "consecutivo": "31",
+    "fecha": "2026-02-14",
+    "ubicacion": "C13 C14",
+    "hallazgo": "Llegamos a la intersección por solicitud del coordinador de la zona el cual se evidencia que han vandalizado una caja sobre el flujo 1 y 2, se procede a destapar esas dos cajas de paso y se evidencia que han cortado todos los cables, se procede a realizar empalmes y se evidencia que hacen faltan dos líneas una peatonal y una vehicular, para lo cual se utilizan 10 mts de cable 4x16 y 10 mts de cable 3x16.\n Se procede a sellar dos cajas con lámina y soldadura para evitar posibles hechos de vandalismo. \n La intersección queda apagada hasta que el contratista realice el trabajo pertinente en el equipo controlador.\n \n Móvil 24\n Nicolás pazmiño \n Leandro Lerma \n Edwin Caicedo \n Natier Rodríguez",
+    "costo": 1300000.0
+  },
+  {
+    "consecutivo": "32",
+    "fecha": "2026-02-16",
+    "ubicacion": "C70 K3",
+    "hallazgo": "C70 K3\n Se llega al 5/20, por solicitud del Coordinador de zona, la intersección se encuentra apagada, se parece a revisar equipo controlador, se toman mediciones y se evidencia ausencia de fluido eléctrico. Se le hace seguimiento a la acometida y se observa que la recámara que está al lado del equipo fue vandalizada, encontrando aproximadamente el 80% del cableado cortado. \n Se procede a enviar señal directa para la identificación de cada flujos, luego se realizan empalmes. \n Los compañeros Pablo Congo y Carlos Martínez nos hacen el relevo, \n Junto a ellos, se restablece el equipo y \n entra en funcionamiento. \n Con apoyo del móvil 24 se aseguran con soldadura dos recámaras. \n La intersección queda funcionando correctamente por todos sus flujos \n \n M 21 turno mañana \n Mauricio Garces \n Pablo piedrahita\n Leandro Lerma\n \n M 21 turno tarde\n Pablo Congo \n Alberto Martínez\n \n M24\n Carlos García\n Andrés miramag\n Luiz Franco\n Hector Pastrana",
+    "costo": 5000000.0
+  },
+  {
+    "consecutivo": "33",
+    "fecha": "2026-02-16",
+    "ubicacion": "C73 K19",
+    "hallazgo": "C73 K19 (16 de febrero 2026)\n El cruce se encuentra 57 se revisa cámaras de registro y se encuentran abiertas 3 cajas el cual trosaron el cableado y fue hurtado.\n Móvil personal \n Michael Douglas",
+    "costo": 3000000.0
+  },
+  {
+    "consecutivo": "34",
+    "fecha": "2026-02-18",
+    "ubicacion": "C13 K56",
+    "hallazgo": "Se llega al cruce por solicitud del coordinador de zona el cruce se encuentra apagado se hace inspección de la zona y se evidencia caja de paso vandalizada cortaron los cables del F91 F291 \n Se hacen el respectivo empalme y se le pone lámina de bajo de la tapa y se asegurar con soldadura \n El cruce continúa apagado ala espera del contratista \n \n M21\n Luis Franco \n Pablo congo \n Ever guerrero",
+    "costo": 1200000.0
+  },
+  {
+    "consecutivo": "35",
+    "fecha": "2026-02-18",
+    "ubicacion": "C13 K83",
+    "hallazgo": "C13 K83\n Se llega al 5/20 por solicitud del coordinador de zona el cruce se encuentra apagado se hace inspección de y se evidencia 3 cajas de paso vandalizada cortaron los cables del F3 ,F23 ,F2 \n Se procede hacer su respectivo empalme y se pone lámina de bajo de las tapas y se aseguran con soldadura \n El cruce continúa apagado ala espera del contratista \n \n M21\n Ever guerrero \n Luis Franco \n Pablo congo",
+    "costo": 5400000.0
+  },
+  {
+    "consecutivo": "36",
+    "fecha": "2026-02-19",
+    "ubicacion": "C70 K26",
+    "hallazgo": "C70 K26\n Se llega al 5/20 por solicitud del coordinador de zona se hace inspección de lugar y se evidencia el cruce fue terminado de vandalizar \n \n M21\n Pablo congo \n Andres miramag \n Ever guerrero \n Luis Franco",
+    "costo": 5400000.0
+  },
+  {
+    "consecutivo": "37",
+    "fecha": "2026-02-22",
+    "ubicacion": "C19 K15",
+    "hallazgo": "C19 K15\n Se pasa por intersección y se encuentra el equipo controlador abierto se robaron el regulador y cortaron los cables de alimentación de los flujos, se deja puerta sellada con tornillos para evitar que lo terminen de hurtar.\n Móvil personal\n Ricardo Mosquera \n Nicolas Pasmiño",
+    "costo": 1000000.0
+  },
+  {
+    "consecutivo": "38",
+    "fecha": "2026-02-23",
+    "ubicacion": "C21 K8",
+    "hallazgo": "C21 K8\n \n Llegamos a la intersección la cual se encuentra apagada, se procede a revisar el equipo controlador y se evidencia que han vandalizado la caja principal del equipo y han cortado los cables.\n La intersección queda apagada por la novedad mencionada.\n \n Móvil 24\n Julio cruz\n Nicolas Pasmiño \n Nattier Rodríguez \n Edwin Caicedo",
+    "costo": 3600000.0
+  },
+  {
+    "consecutivo": "39",
+    "fecha": "2026-02-26",
+    "ubicacion": "C14 K83",
+    "hallazgo": "C14 K83\n\nLlegamos a la intersección la cual se encuentra apagada, se procede a tender 30 MTS de cable 4x16 suministrado por la bodega,  para alimentar el flujo 1, se procede a realizar los empalmes correspondientes donde vandalizaron las cajas y se procede a enviar señal y se ajusta conexiones en el equipo controlador.\nSe sellan dos cajas con soldadura.\nSe prende el equipo controlador y entra en funcionamiento.\n\nMóvil 24\nNicolas Pasmiño \nNattier Rodríguez \nM51C\nRicardo Mosquera",
+    "costo": 4200000.0
+  },
+  {
+    "consecutivo": "40",
+    "fecha": "2026-03-02",
+    "ubicacion": "C70 K3",
+    "hallazgo": "C70 K3\n\nLlegamos a la intersección la cual se encuentra apagada, se procede a revisar el equipo controlador, el cual arrojaba falla en el sistema SSE, se procede a realizar ajuste de tarjetas y a reiniciar el equipo controlador el cual entra en funcionamiento pero en el primer ciclo se sale por el F2, se logra visualizar a lo lejos, 2 semáforos vandalizados, se procede a apagar el equipo y a revisar que vandalizaron los repetidores del F42 y F24, se aisle el cableado y más adelante se encuentran los semáforos tirados sin los módulos.\nSe procede a prender el equipo controlador el cual entra en funcionamiento por todos sus flujos y sin anomalia.\n\nMóvil 24\nNicolás pasmiño \nNattier Rodríguez",
+    "costo": 6000000.0
+  },
+  {
+    "consecutivo": "41",
+    "fecha": "2026-03-02",
+    "ubicacion": "C70 K23",
+    "hallazgo": "C70 K23\nSe llega a la intersección por reporte de equipo controlador de trafico bloqueado, se realiza inspección encontrando Tapa de caja de paso del flujo 93 vandalizado, queda pendiente que el grupo técnico realice la reparación del cableado.\nAlexander Castillo",
+    "costo": 1800000.0
+  },
+  {
+    "consecutivo": "42",
+    "fecha": "2026-03-03",
+    "ubicacion": "C70 K26",
+    "hallazgo": "C70 K26\n\nLlegamos a la intersección la cual se encuentra apagada, por solicitud del coordinador de la zona se procede a revisar el área y la forma en recuperar el cableado vandalizado para ir habilitando la intersección, se procede a destapar 5 cajas de paso desde el equipo controlador hacia la ductería que alimenta los flujos del lado derecho, se devuelve el cable hasta la caja que alimenta la mensual del F13, se desenreda el cableado y se identifica el sentido de dicho mismo, para recuperar señal se utilizo 210mts de cable 4x16 y 138 mts de cable 3x16, se realizan conexiones en el equipo controlador de los flujos, 2, 2B, 22, 22A, 242, con sus respectivos repetidores, y el Flujo 117, 34, 41, sin repetidor, se suben al equipo controlador los cables de la parte del  F4 y queda pendiente para identificar y realizar las respectivas conexiones.\nSe cierran 5 cajas de paso y el cable que se retira se entrega a la bodega.\n\nMovil 24\nNicolas Pasmiño \nJulio Cruz\nNattier Rodriguez\n\nMovil 21\nLeandro Lerma\nPablo Piedrahita\nRicardo Mosquera",
+    "costo": 0.0
+  },
+  {
+    "consecutivo": "43",
+    "fecha": "2026-03-07",
+    "ubicacion": "C25 K56",
+    "hallazgo": "C25 K56\n\nLlegamos a la intersección la cual se encuentra apagada, se procede a revisar la caja de paso por donde llega la señal del F34 el cual fue vandalizado, se realiza inspección visual y se evidencia 4 cajas de paso mas que se encuentran sin soldar y se encuentran los F11, F211 y F41 vandalizados, se procede a halar la reserva del cable para realizar los empalmes correspondientes, se procede a sellar 5 cajas de paso con soldadura.\nCon ayuda del Ing. Alexander Castillo se realizar identificación del cableado en el equipo y se realiza ajuste de conexión, se procede a cambiar una LSHS que el Ingeniero trajo del laboratorio, ya que la LSHS #3 se encuentra con un corto interno a raíz del vandalismo.\nSe procede a reiniciar el equipo controlador el cual entra en funcionamiento por todos sus flujos.\nLa tarjeta LSHS que se retiro se deja en central.\n\nLa intersección queda operando sin anomalia.\n\nMovil 24\nING. Alexander Castillo\nNicolas Pasmiño\nLeandro Lerma\nNattier Rodriguez",
+    "costo": 50000000.0
+  },
+  {
+    "consecutivo": "44",
+    "fecha": "2026-03-09",
+    "ubicacion": "C36 K41B",
+    "hallazgo": "Al arribar a la intersección con la Móvil 24, el técnico Nicolas Pasmiño observó que, aunque el cruce se encontraba funcionando, los repetidores asociados a los flujos F4 y F24 habían sido vandalizados por completo. La inspección confirmó que solo el componente T1 permanecía intacto.\r\n",
+    "costo": 2500000.0
+  },
+  {
+    "consecutivo": "45",
+    "fecha": "2026-03-10",
+    "ubicacion": "C72W K28D",
+    "hallazgo": "Se llega a la intersección la cual se encuentra apagada, se procede a instalar 2 tarjetas LSHS, se realiza inspección visual y se evidencia que el cableado del F1 y F21 fueron vandalizados, se procede a realizar los respectivos empalmes, se envía señal a todos los flujos para descartar corto, se procede a prender el equipo controlador el cual entra en funcionamiento.\nLa intersección queda operando sin anomalia.",
+    "costo": 10500000.0
+  },
+  {
+    "consecutivo": "46",
+    "fecha": "2026-03-11",
+    "ubicacion": "C3 K56",
+    "hallazgo": "Se llega al 5 20 por solicitud del coordinador de zona para revisar el cruce se realiza una inspección de visual y se encuentran 4 cámaras vandalizadas hurtaron el cableado El cruce sigue apagado por lo antes mencionado M30",
+    "costo": 5000000.0
+  },
+  {
+    "consecutivo": "47",
+    "fecha": "2026-03-12",
+    "ubicacion": "C3 K56",
+    "hallazgo": "C3 K56\n\nSe llega a la intersección por solicitud del coordinador de la zona la cual se encuentra apagada por vandalismo, se procede a destapar 8 cajas de paso por donde pasa el cableado,\nPara esta labor se utilizaron 91 MTS de cable 4x16 y 205 MTS de cable 3x16, nuevo suministrado por la bodega.\nSe procede a realizar los empalmes correspondientes y las conexiones correspondientes en el equipo acorde al plan de señales.\nSe procede a revisar los fusibles de la tarjeta LSHS y se encuentran 2 reventados, se procede a cambiar por dos fusibles de la segunda LSHS y se procede a encender el equipo controlador.\nEl cual entra en funcionamiento sin anomalía por todos sus flujos.\n\nMóvil 24\nJulio cruz\nNicolas Pasmiño \nMauricio garces \n\nM64E\nRicardo Mosquera",
+    "costo": 4440000.0
+  },
+  {
+    "consecutivo": "48",
+    "fecha": "2026-03-16",
+    "ubicacion": "C23 K18",
+    "hallazgo": "Se llega a la intersección la cual se encuentra en intermitencia y se revisa el F4 el cual sufrió actos de vandalismo, se procede a instalar semáforo repotenciado. Se procede a entrar al sistema wise y se reinicia el equipo controlador el cual entra en funcionamiento. La intersección queda funcionando sin anomalías.",
+    "costo": 4000000.0
+  },
+  {
+    "consecutivo": "49",
+    "fecha": "2026-03-16",
+    "ubicacion": "C5 K55",
+    "hallazgo": "Se llega a la intersección, se encuentra apagada, se revisa el equipo controlador, se mide tension y está en 0 Vac, se baja breaker, se revisa el área y la caja de paso Contigua al equipo controlador, se encuentra rota y han cortado los cables de alimentación al equipo controlador. La intersección continúa apagada por vandalismo y hasta que venga un móvil para destapar caja de paso soldada y haga el respectivo arreglo.",
+    "costo": 2800000.0
+  },
+  {
+    "consecutivo": "50",
+    "fecha": "2026-03-16",
+    "ubicacion": "C9 K50",
+    "hallazgo": "El cruce se encontraba sin conmutación debido a un procesador bloqueado. La falla fue corregida y el cruce ahora trabaja con normalidad. Adicionalmente, se reporta que al equipo le robaron el ángulo que dificulta la apertura de la puerta.",
+    "costo": 500000.0
+  },
+  {
+    "consecutivo": "51",
+    "fecha": "2026-03-17",
+    "ubicacion": "C39 K1",
+    "hallazgo": "Se llega a sitio por autorización de coordinador, el cruce se encuentra apagado. Tras revisión del equipo controlador, se encuentra sin fluido eléctrico. Se hace seguimiento y se evidencia que la acometida fue vandalizada. El cruce continúa apagado hasta la reposición del cable.",
+    "costo": 5000000.0
+  },
+  {
+    "consecutivo": "52",
+    "fecha": "2026-03-17",
+    "ubicacion": "C70 K15",
+    "hallazgo": "Se llega a sitio y se encuentra cruce apagado. Se procede a revisar equipo controlador y se toman medidas, todo se encuentra dentro de los parámetros. Al reiniciar el equipo, se cae el servicio. Se realiza seguimiento y se evidencia que las cajas de paso fueron vandalizadas.",
+    "costo": 30000000.0
+  },
+  {
+    "consecutivo": "53",
+    "fecha": "2026-03-18",
+    "ubicacion": "C44 A3N",
+    "hallazgo": "Al llegar a la intersección 5/20 (C44 A3N), se encuentra apagada. Se evidencia que el S1 de F2 fue vandalizado, dejando el módulo verde con su soporte en el piso. Se procedió a instalar el soporte y el módulo, realizar la conexión y restablecer el equipo, el cual entró en funcionamiento. Tras esperar varios ciclos, la intersección quedó funcionando correctamente.",
+    "costo": 4000000.0
+  },
+  {
+    "consecutivo": "54",
+    "fecha": "2026-03-18",
+    "ubicacion": "C13 K23",
+    "hallazgo": "Intersección C13 K23 apagada en todos sus flujos. Tras revisión del equipo controlador, no hay tensión. Se localiza falla de robo de la acometida. Se procede a reponer la línea utilizando 10 metros de cable encauchetado de 2x8. Se realiza la conexión, quedando con 125 voltios. Se reinicia el equipo, que entra en funcionamiento y todos los flujos quedan trabajando en normalidad.",
+    "costo": 500000.0
+  },
+  {
+    "consecutivo": "55",
+    "fecha": "2026-03-19",
+    "ubicacion": "C13 k83",
+    "hallazgo": "Se inspeccionó el punto 5.20 debido a intermitencia reportada por el coordinador de zona. Se observaron dos cajas de paso y cables vandalizados en el giro hacia la k83. La intersección continúa intermitente. Se requiere personal para reparación.",
+    "costo": 3600000.0
+  },
+  {
+    "consecutivo": "56",
+    "fecha": "2026-03-22",
+    "ubicacion": "C14 K70",
+    "hallazgo": "En la intersección La Esmeralda, los flujos 2, 3 y 4 funcionan correctamente, pero el flujo 1 no recibe señal. Al revisar cámaras de paso, se detectó vandalismo en un tramo de 4x16. Se instalaron 17 metros de 4x16 entre cámaras y se reinició el equipo. Sin embargo, al encender, el disparador provocó un cortocircuito. Se envió señal directa a los flujos, logrando que funcionaran y mostraran los colores. Se decidió extraer las tarjetas para revisión en laboratorio.",
+    "costo": 5000000.0
+  },
+  {
+    "consecutivo": "57",
+    "fecha": "2026-03-24",
+    "ubicacion": "C70 A2N",
+    "hallazgo": "En la intersección C70 A2N, se encontró el cruce apagado debido a vandalismo detectado en el cableado de los flujos F32 y F342 y en la caja de paso. Tras realizar el empalme y reposición física, el equipo no inició su operación normal.",
+    "costo": 2800000.0
+  },
+  {
+    "consecutivo": "58",
+    "fecha": "2026-03-25",
+    "ubicacion": "C16 K98",
+    "hallazgo": "El técnico Edwin Caicedo, en labores de inspección técnica, detectó que la intersección fue objeto de un ataque deliberado. Se observaron múltiples cajas de paso vulneradas, incluyendo la caja adyacente al equipo controlador principal. El cableado interno fue extraído de las canalizaciones y dejado expuesto, lo que inhabilitó la operación segura de los flujos semafóricos de la zona.\r",
+    "costo": 10000000.0
+  },
+  {
+    "consecutivo": "59",
+    "fecha": "2026-03-26",
+    "ubicacion": "C16 K80",
+    "hallazgo": "El técnico Edwin Caicedo detectó el hecho durante la atención de un reporte de falla. Al realizar la inspección en sitio, se confirmó el hurto del cableado en cuatro cajas de paso que fueron vulneradas. Debido a la magnitud de la sustracción de los conductores, la intersección permanece apagada, lo que genera una afectación crítica a la seguridad vial y el flujo de tránsito en este sector.",
+    "costo": 8000000.0
+  },
+  {
+    "consecutivo": "60",
+    "fecha": "2026-03-26",
+    "ubicacion": "C73 K9",
+    "hallazgo": "Al atender la falla en el sector, el técnico Juan Carlos Garcia evidenció la ausencia del cableado en el flujo F2 de la intersección. La sustracción del material dejó inoperativos los componentes de señalización, lo que requirió una intervención inmediata para restablecer la seguridad vial en la zona.",
+    "costo": 5000000.0
+  },
+  {
+    "consecutivo": "61",
+    "fecha": "2026-03-26",
+    "ubicacion": "C73 K7MB",
+    "hallazgo": "Al atender la falla en el sector, el técnico Juan Carlos Garcia evidenció la ausencia del cableado en el flujo F2 de la intersección. La sustracción del material dejó inoperativos los componentes de señalización, lo que requirió una intervención inmediata para restablecer la seguridad vial en la zona.",
+    "costo": 5000000.0
+  },
+  {
+    "consecutivo": "62",
+    "fecha": "2026-03-26",
+    "ubicacion": "C16 K86",
+    "hallazgo": "El técnico Edwin Caicedo SM reportó el hallazgo durante la revisión de una falla técnica. Se constató que dos cajas de paso fueron violentadas para sustraer el cableado interno. Una de las cajas afectadas es la que proporciona continuidad eléctrica al equipo controlador principal. Debido a este sabotaje, la intersección permanece operando en modo intermitente, lo que compromete la regulación normal del tráfico hasta que se realicen las reparaciones definitivas.",
+    "costo": 5000000.0
+  },
+  {
+    "consecutivo": "63",
+    "fecha": "2026-03-27",
+    "ubicacion": "C44 K8",
+    "hallazgo": "El técnico Nicolas Pasmiño SM intervino la intersección tras detectar fallas críticas derivadas de actos vandálicos. Durante la inspección, se evidenció que los conductores fueron cortados directamente desde la raíz del tubo en la caja principal, lo cual inhabilitó la red de control. Para recuperar la operatividad, fue necesario destapar y habilitar 9 cajas de paso. Se detectó que el flujo F3 contaba con cableado con excesivos empalmes y que los flujos peatonales sufrieron daños por cortocircuito derivado de la manipulación indebida.",
+    "costo": 13480000.0
+  },
+  {
+    "consecutivo": "64",
+    "fecha": "2026-03-28",
+    "ubicacion": "C11A K70",
+    "hallazgo": "El técnico Edwin Caicedo SM acudió al sitio tras el reporte generado por el operador de cómputo, quien informó que la intersección se encontraba fuera de servicio. Tras realizar la inspección visual, se confirmó un acto de vandalismo a gran escala que afectó once cajas de paso, incluyendo la caja que protege al equipo controlador principal. Debido a la magnitud del daño en el cableado y la infraestructura, la intersección permanece apagada. En el sitio se requiere el apoyo constante de agentes de tránsito para la regulación del flujo vehicular y la mitigación del riesgo de siniestralidad.",
+    "costo": 59800000.0
+  },
+  {
+    "consecutivo": "65",
+    "fecha": "2026-03-28",
+    "ubicacion": "C13 K70",
+    "hallazgo": "El técnico Edwin Caicedo SM acudió al sitio tras el reporte generado por el operador de cómputo, quien informó que la intersección se encontraba fuera de servicio. Tras realizar la inspección visual, se confirmó un acto de vandalismo a gran escala que afectó once cajas de paso, incluyendo la caja que protege al equipo controlador principal. Debido a la magnitud del daño en el cableado y la infraestructura, la intersección permanece apagada. En el sitio se requiere el apoyo constante de agentes de tránsito para la regulación del flujo vehicular y la mitigación del riesgo de siniestralidad.",
+    "costo": 59800000.0
+  },
+  {
+    "consecutivo": "66",
+    "fecha": "2026-03-31",
+    "ubicacion": "C10 K15",
+    "hallazgo": "Caja del T1 del F1 vandalizada, cable que alimenta dicho flujo cortado. Se realiza empalme y se identifica que el equipo controlador entra en funcionamiento pero se sale. Al sacar cuchillas de los amarillos y verdes, y el amarillo del grupo 1 saca el equipo de funcionamiento. Se deja por fuera el amarillo y el equipo entra en funcionamiento. La intersección queda operando con esta anomalía. Se puso una lámina a la fuerza sobre la caja vandalizada, requiere ser sellada.",
+    "costo": 3000000.0
+  },
+  {
+    "consecutivo": "67",
+    "fecha": "2026-04-01",
+    "ubicacion": "C13 K70",
+    "hallazgo": "12 cajas vandalizadas en la intersección, que se encuentran apagadas. Se sellaron 12 cajas de paso, el cruce continúa apagado.",
+    "costo": 21600000.0
+  },
+  {
+    "consecutivo": "68",
+    "fecha": "2026-04-04",
+    "ubicacion": "C6 K29",
+    "hallazgo": "Se encontró equipo controlador abierto y siendo vandalizado en las intersecciones C6 C7 K29. Se ajustó la puerta del equipo y las intersecciones continúan funcionando. Se requiere revisión del pedestal debido a mal estado por forcejeo.",
+    "costo": 1000000.0
+  },
+  {
+    "consecutivo": "69",
+    "fecha": "2026-04-04",
+    "ubicacion": "C7 K29",
+    "hallazgo": "Se encontró equipo controlador abierto y siendo vandalizado en las intersecciones C6 C7 K29. Se ajustó la puerta del equipo y las intersecciones continúan funcionando. Se requiere revisión del pedestal debido a mal estado por forcejeo.",
+    "costo": 1000000.0
+  },
+  {
+    "consecutivo": "70",
+    "fecha": "2026-04-04",
+    "ubicacion": "C52 K5N",
+    "hallazgo": "El F5 se encuentra vandalizado. Se necesita vehículo de alturas. El cruce sigue trabajando con la novedad mencionada. Móvil 64.",
+    "costo": 3000000.0
+  },
+  {
+    "consecutivo": "71",
+    "fecha": "2026-04-06",
+    "ubicacion": "C5 K6",
+    "hallazgo": "Vandalismo en la caja de paso ubicada sobre el F2, al lado de la ménsula izquierda. Se cortaron los cables. Se repararon los empalmes con 1 metro de cable 4x16 y se envió señal directa. La tapa de la caja de paso quedó dañada y se cubrió temporalmente con una lámina de acero. Se recomienda tapar la caja de paso con concreto.",
+    "costo": 3000000.0
+  },
+  {
+    "consecutivo": "72",
+    "fecha": "2026-04-06",
+    "ubicacion": "C52 K1D",
+    "hallazgo": "El S1 de la ménsula del F4 fue vandalizado, se arrancó el Módulo verde y se dañó el soporte. Se realizó empalme y la ménsula quedó en funcionamiento. Pendiente la instalación del módulo verde por falta de suministro.",
+    "costo": 3000000.0
+  },
+  {
+    "consecutivo": "73",
+    "fecha": "2026-04-06",
+    "ubicacion": "C44 K27",
+    "hallazgo": "Se detectó vandalismo en el cruce C44 K27, donde el cable del S1 del F14 lado derecho fue halado, causando un corto. Se logró reparar el cableado en la regleta del S1, restaurando el flujo a la normalidad.",
+    "costo": 1000000.0
+  },
+  {
+    "consecutivo": "74",
+    "fecha": "2026-04-09",
+    "ubicacion": "A6N C18",
+    "hallazgo": "El técnico Michael Douglas identificó la situación a las 17:01 horas durante una inspección técnica motivada por el apagado del flujo dos en la intersección vial. Al realizar la verificación del punto 520, se observó que la caja de seguridad se encontraba abierta. La inspección interna confirmó la ausencia de la unidad UPS y el corte deliberado de los cables de alimentación.",
+    "costo": 3000000.0
+  },
+  {
+    "consecutivo": "75",
+    "fecha": "2026-04-10",
+    "ubicacion": "C13 K102",
+    "hallazgo": "El técnico Nicolás Pazmiño SM identificó la magnitud del daño a las 08:38 horas tras atender un reporte de desincronización y apagado general en el sector. La inspección de campo reveló que cuatro cajas de paso fueron vulneradas físicamente para acceder al cableado. Este acto de vandalismo afectó directamente la operación de los flujos 12, 212, 31, 3, 23 y 31, dejando la intersección en un estado de vulnerabilidad para la seguridad de los usuarios de la vía.",
+    "costo": 18200000.0
+  },
+  {
+    "consecutivo": "76",
+    "fecha": "2026-04-10",
+    "ubicacion": "C13 K103",
+    "hallazgo": "El técnico Nicolás Pazmiño SM identificó la magnitud del daño a las 08:38 horas tras atender un reporte de desincronización y apagado general en el sector. La inspección de campo reveló que cuatro cajas de paso fueron vulneradas físicamente para acceder al cableado. Este acto de vandalismo afectó directamente la operación de los flujos 12, 212, 31, 3, 23 y 31, dejando la intersección en un estado de vulnerabilidad para la seguridad de los usuarios de la vía.",
+    "costo": 18200000.0
+  },
+  {
+    "consecutivo": "77",
+    "fecha": "2026-04-11",
+    "ubicacion": "C3 K52",
+    "hallazgo": "El técnico Edwin Caicedo SM realizó el hallazgo a las 14:16 horas durante una revisión operativa motivada por el apagado total de la intersección. En la inspección de campo se constató que la caja correspondiente al flujo tres fue objeto de una intrusión violenta. Aunque no se reporta el hurto de materiales o equipos, el ataque directo a la infraestructura interna comprometió la integridad eléctrica del sistema.",
+    "costo": 3000000.0
+  },
+  {
+    "consecutivo": "78",
+    "fecha": "2026-04-11",
+    "ubicacion": "C44 K23",
+    "hallazgo": "El equipo técnico integrado por Nicolas Pasmiño, Mauricio Garcés, Pablo Piedrahita y Nattier Rodríguez detectó la afectación a las 17:33 horas. Durante la inspección en la intersección se evidenció que tres cables aéreos que alimentan los flujos uno, cuatro y siete fueron descolgados de su posición original y amarrados de forma precaria con una piola, hecho ocurrido tras la sustitución de un poste en el sector. Esta manipulación irregular dejó la infraestructura expuesta y comprometió la continuidad del servicio público esencial.",
+    "costo": 7000000.0
+  },
+  {
+    "consecutivo": "79",
+    "fecha": "2026-04-12",
+    "ubicacion": "C5 K66",
+    "hallazgo": "El técnico Nicolás Pazmiño SM detectó la afectación a las 17:05 horas durante una revisión técnica de emergencia. En la inspección del flujo 32, se identificó que la infraestructura había sido objeto de manipulación indebida, lo que provocó que dos fusibles de las tarjetas LSHS resultaron reventados. A pesar de los intentos iniciales por desbloquear el sistema y restablecer la operación, el equipo controlador se mantiene en estado de bloqueo crítico, impidiendo el funcionamiento normal de la señalización.",
+    "costo": 3000000.0
+  },
+  {
+    "consecutivo": "80",
+    "fecha": "2026-04-14",
+    "ubicacion": "C5 K50",
+    "hallazgo": "El técnico Nicolas Pasmiño realizó la intervención a las 13:18 horas en respuesta al estado de inoperatividad reportado en la intersección de la C5 con K50. Durante la diligencia técnica se ratificó la ausencia de la red de alimentación por causa de hurto, lo que motivó la ejecución inmediata de maniobras de reposición para mitigar el riesgo de siniestralidad vial en el sector.",
+    "costo": 1000000.0
+  },
+  {
+    "consecutivo": "81",
+    "fecha": "2026-04-15",
+    "ubicacion": "C34 K5",
+    "hallazgo": "El equipo técnico integrado por Nicolas Pasmiño, Mauricio Garcés, Julio Cruz y Ricardo Mosquera detectó la afectación a las 07:26 horas. Durante la inspección en la intersección se evidenció que sufrió vandalismo, con la evidencia en el lugar dejaron tirada la navaja con que forcejearon la puerta y la abrieron, cortando la acometida, hurtando un disyuntor y reventando cables de alimentación interna del equipo.",
+    "costo": 7000000.0
+  },
+  {
+    "consecutivo": "82",
+    "fecha": "2026-04-19",
+    "ubicacion": "C3 K56",
+    "hallazgo": "El equipo técnico integrado por Julian Alzate detectó la afectación a las 09:48 horas. Durante la inspección en la intersección se evidenció que sufrió vandalismo en caja de red de potencia.",
+    "costo": 1800000.0
+  },
+  {
+    "consecutivo": "83",
+    "fecha": "2026-04-24",
+    "ubicacion": "C5 K55",
+    "hallazgo": "El hallazgo se produjo a las 12:08 horas del 24 de abril de 2026. por el equipo técnico integrado por Julio Cruz, Nicolas Pasminio, Nattier Rodríguez, Ricardo Mosquera. llegan a la intersección por solicitud del coordinador de la zona, la cual se encuentra apagada, se procede abrir la caja principal y se evidencia que los cables están cortados, pero solo están los cables que salen del equipo y la acometida que viene del poste pero no tiene energía, se procede abrir 3 cajas de paso han realizado vandalismo sobre el cableado.",
+    "costo": 5400000.0
+  },
+  {
+    "consecutivo": "84",
+    "fecha": "2026-04-24",
+    "ubicacion": "C91 K26P",
+    "hallazgo": "El hallazgo se produjo a las 19:14 horas del 24 de abril de 2026. por el equipo técnico integrado por Michel Duglas. Por solicitud del coordinador se llega al 520  se encuentra apagado se verifica y se encuentra que el semáforo del flujo 43 en el s2 fue vandalizado el cruce el equipo no no enciende por falta el semáforo y está bloqueado. El equipo sigue 57 hasta reponer el semáforo.",
+    "costo": 1000000.0
+  },
+  {
+    "consecutivo": "85",
+    "fecha": "2026-04-26",
+    "ubicacion": "C44 K1",
+    "hallazgo": "El hallazgo se produjo a las 12:56 horas del 24 de abril de 2026. por el equipo técnico integrado por Julio César Cruz, Natier Rodriguez, Ever Guerrero, Ricardo Mosquera. Se llega a la intersección, se encuentra apagada, se revisa equipo controlador y el BAZ reporta falla de lámparas, de hacen mediciones y está normal, se restablece el equipo controlador pero este no ingresa, se envía señal directa y no llega a los flujos, se procede a buscar en las cajas alguna anomalía y en la caja principal del equipo controlador han vandalizado todos los cables.",
+    "costo": 1000000.0
+  },
+  {
+    "consecutivo": "86",
+    "fecha": "2026-04-27",
+    "ubicacion": "C16 K80",
+    "hallazgo": "El hallazgo se produjo a las 08:06 horas del 26 de abril de 2026. por el equipo técnico integrado por Edwin Caicedo Moto ACJ 64E Se acude a la intersección por solicitud del coordinador de la zona, la cuál estaba apagada, se realiza inspección visual y se observa que fue vandalizado donde cortaron cableado en el flujo 3 y rompieron 4 cajas de paso entre ellas la anteriormente mencionada.La intersección continúa apagada y siendo regulada por agentes hasta que se realicen labores para restablecer el servicio",
+    "costo": 7200000.0
+  },
+  {
+    "consecutivo": "87",
+    "fecha": "2026-05-04",
+    "ubicacion": "C44 A2N",
+    "hallazgo": "El hallazgo se produjo a las 07:50 horas del 4 de mayo de 2026. por el equipo técnico integrado por Nicolas Pasminio, Pablo Piedrahita, Ricardo Mosquera. Se llega a la intersección por solicitud del coordinador de la zona la cual se encuentra funcionando sobre los Flujos 1, 2 y 4, pero en el Flujo 3 han derribado la ménsula por hechos de vandalismo; al llegar no se encuentra el cableado, se procede hacer retiro del semáforo y a cortar la ménsula a la altura del doblaje.Se procede a apagar el equipo controlador por seguridad y la intersección queda regulada por agentes de tránsito. Debido a que no hay vehículo de alturas porque se encuentra varado no se cuenta con la herramienta necesaria para realizar la labor, por ende queda apagada.",
+    "costo": 5300000.0
+  },
+  {
+    "consecutivo": "88",
+    "fecha": "2026-05-04",
+    "ubicacion": "C14 K80",
+    "hallazgo": "El hallazgo se produjo a las 08:34 horas del 4 de mayo de 2026. por el equipo técnico integrado por Edwin Caicedo. Moto ACJ 64E Se llega a la intersección por solicitud del coordinador de la zona, la cuál estaba intermitente, se procede a realizar inspección visual y se observa que flujo 3 no genera salida de lámparas, se hace recorrido y se evidencia que en  la caja del dicho flujo vandalizaron el cableado, en el t1 del lado izq del flujo antes mencionado. La intersección queda apagada hasta que se realicen las respectivas reparaciones, y siendo regulada por agentes.",
+    "costo": 1000000.0
+  },
+  {
+    "consecutivo": "89",
+    "fecha": "2026-05-11",
+    "ubicacion": "C23 K1",
+    "hallazgo": "El hallazgo se produjo a las 07:42 horas del 11 de mayo de 2026. por el equipo técnico integrado por Nicolas Pasminio, Julio Cruz, y Ricardo Mosquera. Se llega a la intersección Se llega a la intersección la cual se encuentra apagada, se procede a revisar el equipo controlador y se evidencia que la chapa se encuentra vandalizada y los cables por fuera, al abrir la puerta han realizado vandalismo, se robaron la fuente MDU, la BSE y la BBX, los cables y la fibra cortados. Se procede a retirar equipo controlador ya que no se puede cerrar y se meten los cables por la tubería. Se deja el equipo en cómputo.",
+    "costo": 150000000.0
+  },
+  {
+    "consecutivo": "90",
+    "fecha": "2026-05-11",
+    "ubicacion": "C24 K1",
+    "hallazgo": "El hallazgo se produjo a las 07:44 horas del 11 de mayo de 2026. por el equipo técnico integrado por Nicolas Pasminio, Julio Cruz, y Ricardo Mosquera.   Se llega a la intersección, se encuentra apagado, se revisa el equipo controlador y está vandalizado, se encontraba abierto, la fibra, 2 flujos reventado y la chapa del equipo controlador dañada, se procede a arreglar el flujo dejándolo funcional y se deja cerrado el equipo controlador, pero hay que arreglar la chapa ya que el equipo controlador se encuentra expuesto.  ",
+    "costo": 3000000.0
+  },
+  {
+    "consecutivo": "91",
+    "fecha": "2026-05-22",
+    "ubicacion": "C11 K15",
+    "hallazgo": "El hallazgo se produjo a las 07:19 horas del 22 de mayo de 2026. por el equipo técnico integrado por Edwin Caicedo y Nicolas pasmiño. C11 k15 Se llega a la intersección por solicitud del coordinador de la zona, la cuál estaba apagada, se revisa el equipo controlador y se hacen mediciones y se evidencia que el equipo no tiene fluido eléctrico, se realiza inspección visual y se observa que vandalizaron la acometida principal que alimenta al equipo en el flujo 2, se requiere implementar codo para proteger el cableado al momento de realizar la respectiva reparación y el carro canasta para realizar la respectiva conexión de la acometida. La intersección continúa apagada hasta que se realicen las respectivas reparaciones. M24",
+    "costo": 1000000.0
+  },
+  {
+    "consecutivo": "92",
+    "fecha": "2026-05-28",
+    "ubicacion": "C2 K1",
+    "hallazgo": "El hallazgo se produjo a las 08:00 horas del 28 de mayo de 2026. por el equipo técnico integrado por Luis Franco, Guillermo Bravo, Carlos Martínez, Ever Guerrero, Héctor Pastrana, Juan García. C2 K1 Se llega al 5/20 la intersección se encuentra apagada Por solicitud del coordinador se realiza el mantenimiento correctivo por vandalismo Se utilizan 20m de 4x16 para los flujos semafóricos, t12m de 1x8 para la tierra del equipo y 10m de 2 x 8 para la acometida del equipo Se sondea en las cajas de paso y se realizan los empalmes correspondientes Se revisa el equipo controlador y se cambian 4 fusibles de los disparadores Se conectan los cables de señal según el plan de señales Se restablece el funcionamiento del equipo controlador Se sellan 3 cajas de paso con lámina y soldadura M24",
+    "costo": 2000000.0
+  },
+  {
+    "consecutivo": "93",
+    "fecha": "2026-05-29",
+    "ubicacion": "C10 K23",
+    "hallazgo": "Se llega a la intersección se encontraba intermitente, se revisa el área y el F3 de la C10 K23A vandalizaron la caja de paso y cortaron el cable, se utiliza 1 metro de cable 4x16 para corregir la falla, se corta lámina para hacer una tapa y sellar la caja de paso y soldar, se restablece el equipo controlador, se esperan varios minutos y ciclos y la intersección queda funcionando por todos sus flujos y colores. M 24",
+    "costo": 0.0
+  },
+  {
+    "consecutivo": "94",
+    "fecha": "2026-06-11",
+    "ubicacion": "C31A T29",
+    "hallazgo": "El hallazgo se produjo a las 17:30 horas del 11 de junio de 2026, por el equipo técnico integrado por Carlos Martínez y Guillermo Bravo. adscritos al equipo interno de trabajo de semaforización de la Subsecretaría de Movilidad Sostenible y Seguridad Vial del Distrito de Cali.  Se llegar 520 por petición del coordinador de la zona el cruce se encuentra apagado se evidencia que el equipo ha sido alterado donde cortan los cables, se asegura el equipo mediante platinas para evitar que se lleven el gabinete el cruce sigue apagado hasta que se haga cambio de cableado. Móvil 21",
+    "costo": 2000000.0
+  },
+  {
+    "consecutivo": "95",
+    "fecha": "2026-06-12",
+    "ubicacion": "C5 K21",
+    "hallazgo": "El hallazgo se produjo a las 11:42 horas del 12 de julio del 2026. por el equipo técnico integrado por Nicolás pasmiño, Leandro Lerma, Nattier Rodríguez y Mauricio Garcés. Móvil 21 C 5 k 21 Se llega a la intersección la cual se encuentra apagada, al revisar el equipo controlador se evidencia que la puerta está abierta y han hurtado el equipo controlador por completo. La intercesión queda apagada hasta que se restablezca el equipo",
+    "costo": 150000000.0
+  },
+  {
+    "consecutivo": "96",
+    "fecha": "2026-06-13",
+    "ubicacion": "C15 K2",
+    "hallazgo": "\"El hallazgo se produjo a las 08:40 horas del 13 de junio de 2026, por el equipo técnico integrado por Pablo Piedrahita, Nattier Rodríguez, y Edwin Caicedo. adscritos al equipo interno de trabajo de semaforización de la Subsecretaría de Movilidad Sostenible y Seguridad Vial del Distrito de Cali. Se llega a la intersección la cual se encuentra apagada, se procede a revisar el equipo cortaron cableado La intersección queda apagada hasta que se realice las respectivas reparaciones. \n\n\"",
+    "costo": 1000000.0
+  },
+  {
+    "consecutivo": "97",
+    "fecha": "2026-06-13",
+    "ubicacion": "C18 A3N",
+    "hallazgo": "El hallazgo se produjo a las 13:30 horas del 13 de junio de 2026, por el equipo técnico integrado por Nattier Rodríguez, Pablo Piedrahita y Edwin Caicedo. adscritos al equipo interno de trabajo de semaforización de la Subsecretaría de Movilidad Sostenible y Seguridad Vial del Distrito de Cali. Se llega al 5.20 por solicitud del coordinador de la zona, la cual estaba apagada, se revisa el equipo controlador y se evidencia que el gabinete fue alterado, donde hurtaron el cableado y se observa que la acometida principal del poste esta reventada debido al corto que hizo en el momento del hurto. Móvil 30\n\n\n\n",
+    "costo": 3000000.0
+  },
+  {
+    "consecutivo": "98",
+    "fecha": "2026-06-14",
+    "ubicacion": "C34 A4N",
+    "hallazgo": "El hallazgo se produjo a las 13:30 horas del 14 de junio de 2026, por el equipo técnico integrado por Nicolás Pazmiño y Nattier Rodríguez adscritos al equipo interno de trabajo de semaforización de la Subsecretaría de Movilidad Sostenible y Seguridad Vial del Distrito de Cali. Se llega a la intersección la cual se encuentra en intermitencia sobre la AV4N, Se procede a inspeccionar el área y se evidencia que han alterado dos cajas de paso. La intersección queda apagada sobre la AV4N por la novedad mencionada. Móvil 21",
+    "costo": 2000000.0
+  },
+  {
+    "consecutivo": "99",
+    "fecha": "2026-06-16",
+    "ubicacion": "C10 K15",
+    "hallazgo": "El hallazgo se produjo a las 13:40 horas del 16 de junio de 2026, por el equipo técnico integrado por Pablo Piedrahita. Nattier Rodríguez, Leandro Lerma. adscritos al equipo interno de trabajo de semaforización de la Subsecretaría de Movilidad Sostenible y Seguridad Vial del Distrito de Cali. Se llega al 5/20 por solicitud del Coordinador de zona, la intersección se encuentra apagada. Se procede a instalar 2 LSC y 1 MDU Se restablece el equipo y automáticamente se va a fallo Se verifican los flujos 1   por 1 y se evidencia que el F1 está presentando fallo. \nSe le hace seguimiento a dicho flujo y se observa que el T1 tiene el cable alterado, se destapa la recámara que está contigua a la ménsula del F1 y se puede presenciar que en la punta del cable alterado estaba generando corto Se organiza el cable y se hace nuevo empalme. Se restablece el equipo y entra en funcionamiento. Se esperan varios ciclos, la intersección queda funcionando con la novedad que el T1 del F1 queda fuera de servicio por cableado. \n",
+    "costo": 1000000.0
+  },
+  {
+    "consecutivo": "100",
+    "fecha": "2026-06-17",
+    "ubicacion": "C52 K1",
+    "hallazgo": "El hallazgo se produjo a las 10:30 horas del 17 de junio de 2026, por el equipo técnico integrado por Pablo Piedrahita. Nattier Rodríguez, Leandro Lerma. adscritos al equipo interno de trabajo de semaforización de la Subsecretaría de Movilidad Sostenible y Seguridad Vial del Distrito de Cali. Se llega al 5/20 por solicitud del Coordinador de zona, la cual estaba intermitente, se revisa el equipo controlador y el BAZ arroja fallo en 14B, se realiza inspección visual y se observa que el 14B fue alterado, por lo que el equipo entra a operar, pero lo saca nuevamente, se pone en prueba y arroja el fallo en el flujo antes mencionado, la intersección continúa apagada hasta que se realices las respectivas reparaciones",
+    "costo": 1000000.0
+  },
+  {
+    "consecutivo": "101",
+    "fecha": "2026-06-17",
+    "ubicacion": "C19 K100",
+    "hallazgo": "El hallazgo se produjo a las 17:30 horas del 17 de junio de 2026, por el equipo técnico integrado por Julián álzate. adscritos al equipo interno de trabajo de semaforización de la Subsecretaría de Movilidad Sostenible y Seguridad Vial del Distrito de Cali. Se llega al cruce la cual está funcionando con la novedad que por F3a, la caja de paso fue alterada. Se requiere cambiar cable afectado y sellar tapa. La intersección queda funcionando con la novedad mencionada ",
+    "costo": 3000000.0
+  },
+  {
+    "consecutivo": "102",
+    "fecha": "2026-06-19",
+    "ubicacion": "C32 T29",
+    "hallazgo": "El hallazgo se produjo a las 09:30 horas del 19 de junio de 2026, por el equipo técnico integrado por Nicolás Pazmiño, Nattier Rodríguez y Julio cruz. adscritos al equipo interno de trabajo de semaforización de la Subsecretaría de Movilidad Sostenible y Seguridad Vial del Distrito de Cali. Se llega al 5/20 por solicitud del coordinador de la zona, la cual se encuentra funcionando, se evidencia que sobre el F3 el T1 fue derribado y el semáforo alterado,Se procede a retirar el T1 y se deja operando la intersección en la C33C K27 y apagada en la C32 T29. Móvil 30",
+    "costo": 2000000.0
+  },
+  {
+    "consecutivo": "103",
+    "fecha": "2026-06-19",
+    "ubicacion": "C23 A6N",
+    "hallazgo": "El hallazgo se produjo a las 17:10 horas del 19 de junio de 2026, por el equipo técnico integrado por René Fajardo. adscritos al equipo interno de trabajo de semaforización de la Subsecretaría de Movilidad Sostenible y Seguridad Vial del Distrito de Cali. Se llega al 520 por solicitud del coordinador de zona, encontrando la intersección completamente apagada, se verifica el equipo controlador, se encuentra encendido con falla en rojo fundido, se evidencia que la tapa del registro del equipo controlador se encuentra rota por un lateral, y los cables de los grupos cortados Se evidencia alteración e intento de hurto del cableado",
+    "costo": 3000000.0
+  },
+  {
+    "consecutivo": "104",
+    "fecha": "2026-06-20",
+    "ubicacion": "C52 A3FN",
+    "hallazgo": "El hallazgo se produjo a las 13:30 horas del 20 de junio de 2026, por el equipo técnico integrado por Natier Rodríguez, Héctor Pastrana, Guillermo Bravo, Pablo Congo. adscritos al equipo interno de trabajo de semaforización de la Subsecretaría de Movilidad Sostenible y Seguridad Vial del Distrito de Cali. Se llega al 5/20 el cruce se encuentra funcionando con la novedad de que en el F13 no está dando ningún color se hace inspección de la zona y se evidencia cable alterado se utilizan 30mt de cable 4X16 y 30mt de cable 3x16 de va desde la ménsula del F4 ala ménsula de F13 el cruce queda funcionando.\n\n",
+    "costo": 3000000.0
+  },
+  {
+    "consecutivo": "105",
+    "fecha": "2026-06-21",
+    "ubicacion": "C25 K65",
+    "hallazgo": "El hallazgo se produjo a las 14:00 horas del 21 de junio de 2026, por el equipo técnico integrado por Natier Rodríguez, Guillermo Bravo. adscritos al equipo interno de trabajo de semaforización de la Subsecretaría de Movilidad Sostenible y Seguridad Vial del Distrito de Cali. Se llega al 5/20 con la novedad de que El cruce se encuentra apagado se revisa y se encuentra en una caja con cable cortado se repuso cable de 4x16",
+    "costo": 1000000.0
+  },
+  {
+    "consecutivo": "106",
+    "fecha": "2026-06-14",
+    "ubicacion": "C23DN A6AN",
+    "hallazgo": "El hallazgo se produjo a las 13:30 horas del 14 de junio de 2026, por el equipo técnico integrado por Nattier Rodríguez, Pablo Piedrahita, Edwin Caicedo Nicolás Pazmiño adscritos al equipo interno de trabajo de semaforización de la Subsecretaría de Movilidad Sostenible y Seguridad Vial del Distrito de Cali. se llega al 5.20 por solicitud del coordinador de la zona, la cual estaba apagada, porque fue alterado, se realiza la respectiva conexión de la acometida principal, donde se utilizan 5 mt de cable de 2x8, además se procede a realizar recuperar la reserva de cable del flujo y se realizan los respectivos empalmes y se envía señal a los flujos y todo queda ok. Móvil\n\n",
+    "costo": 2000000.0
+  },
+  {
+    "consecutivo": "107",
+    "fecha": "2026-06-23",
+    "ubicacion": "C33A K15",
+    "hallazgo": "El hallazgo se produjo a las 06:00 horas del 23 de junio de 2026, por el equipo técnico integrado por Edwin Caicedo. adscritos al equipo interno de trabajo de semaforización de la Subsecretaría de Movilidad Sostenible y Seguridad Vial del Distrito de Cali. Se llega a la intersección por solicitud del coordinador de la zona, se realiza inspección visual la cual estaba apagada, se evidencia que el equipo fue alterado el gabinete de la UPS, la puerta estaba abierta y se observa que los cables fueron cortados.\n\n",
+    "costo": 2000000.0
+  },
+  {
+    "consecutivo": "108",
+    "fecha": "2026-06-30",
+    "ubicacion": "C21 K15",
+    "hallazgo": "Se llega al 5/20 la intersección se encuentra apagado\nSe procede a reparar el cableado que se encontraba alterado\nen el gabinete de la UPS\nSe utilizan 6m de 4x16 para subir la señal hasta el equipo controlador\nSe realizan los empalmes del cableado, se conecta la cometida\nY se conectan los cables según el plan de señales luego de enviar señal directa\nSe restablece el equipo el cual entra en operación\nSe asegura el gabinete con remaches y tornillos de sugestión\nLa intersección queda operando M24",
+    "costo": 1000000.0
+  },
+  {
+    "consecutivo": "109",
+    "fecha": "2026-07-10",
+    "ubicacion": "C6 K34",
+    "hallazgo": "Se llega al 5/20 por solicitud del coordinador de zona el cruce se encuentra apagado se hace inspección de la zona y se evidencia que el equipo controlador fue hurtado en su totalidad el cruce continúa apagado ",
+    "costo": 150000000.0
+  },
+  {
+    "consecutivo": "110",
+    "fecha": "2026-07-11",
+    "ubicacion": "C3 K56",
+    "hallazgo": "Se llega al 5/20 por solicitud del coordinador de zona el cruce se encuentra apagado se hace inspección de zona y se evidencia que la caja de paso principal y la del F2 que está al lado de la ménsula fueron abiertas y Cortaron el cable el cruce continúa apagado",
+    "costo": 2000000.0
+  },
+  {
+    "consecutivo": "111",
+    "fecha": "2026-07-22",
+    "ubicacion": "C9 K36",
+    "hallazgo": "Se llega a la intersección por solicitud del coordinador de zona, el cruce se encuentra apagado, se evidencia que fue hurtado el controlador",
+    "costo": 150000000.0
+  },
+  {
+    "consecutivo": "112",
+    "fecha": "2026-07-22",
+    "ubicacion": "C9 K29",
+    "hallazgo": "Se llega al 5 20 por solicitud del coordinador de zona para verificar el estado del cruce y este se encuentra alterado se robaron el gabinete en su totalidad ",
+    "costo": 150000000.0
+  },
+  {
+    "consecutivo": "113",
+    "fecha": "2026-07-28",
+    "ubicacion": "C70 A2N",
+    "hallazgo": "Se llega al 5 20 por solicitud del coordinador de zona para verificar el cruce y este se encuentra en intermitencia se revisa el equipo se hacen pruebas y todo dentro de lo normal se reinicia el equipo se sale inmediatamente se le hace un recorrido visual y encentrando dos cámaras alteradas sobre los flujos 3 y 4 cortaron los cables que pasa la calle ",
+    "costo": 2000000.0
+  },
+  {
+    "consecutivo": "114",
+    "fecha": "2026-07-30",
+    "ubicacion": "C5 K42",
+    "hallazgo": "Se llega a la intersección por solicitud del operador de turno el cruce se encuentra apagado, se procede a revisar el equipo controlador, el BAZ indica error de sistema se toman las medidas pertinentes encontrando todo ok, se reinicia el controlador e inmediatamente se va a falla, se realiza inspección visual del cruce y se encuentra en el F3 la cámara que alimenta el flujo abierta y los cables cortados, hay q reponer 6 líneas 2 vehiculares 4 peatonales cada línea con una medida de 50 metros incluyendo con reserva ",
+    "costo": 6000000.0
+  },
+  {
+    "consecutivo": "115",
+    "fecha": "2026-08-03",
+    "ubicacion": "C15 K17",
+    "hallazgo": "Se llega al 5/20 por solicitud del coordinador de zona el cruce se encuentra apagado se hace inspección de la zona y se evidencia que el equipo controlador fue hurtado en su totalidad Se procede a desmontar gabinete para ser llevarlo a cómputo el cruce continúa apagado.",
+    "costo": 150000000.0
+  },
+  {
+    "consecutivo": "116",
+    "fecha": "2026-08-04",
+    "ubicacion": "C15 K4",
+    "hallazgo": " \nSe llega al 5/20 la intersección se encuentra apagada, se evidencia que el equipo fue alterado, se desmonta el rack, el cual es lleva a laboratorio para verificar el funcionamiento y reponer elementos faltantes, en este caso hacía falta el breaker que controla la alimentación del equipo y la chapa dañada La intersección continúa apagada. M24.\n",
+    "costo": 1000000.0
+  },
+  {
+    "consecutivo": "117",
+    "fecha": "2026-08-08",
+    "ubicacion": "C13 K15",
+    "hallazgo": "C13 K15 | C13 k15 Se llega al 5.20 por solicitud del coordinador de la zona, la cuál estaba apagada, se evidencia que fue vandalizado, se llevaron el equipo controlador, solo está el gabinete. La intersección continúa apagada hasta que se reemplaze nuevamente el equipo controlador y se realicen las respectivas conexiones.  MIVO57C  Edwin caicedo | IVO57C | EDWIN CAICEDO MOSQUERA",
+    "costo": 120000000.0
+  },
+  {
+    "consecutivo": "118",
+    "fecha": "2026-08-11",
+    "ubicacion": "C48 K122",
+    "hallazgo": "C48 K122 | C48 k122  Se llega al 5 20 por solicitud del coordinador de zona el cruce se encuentra apagado se hacen pruebas y está dentro de los parámetros se reinicia el equipo pero no entra las tarjetas LSC no dan intermitencia se le hace un recorrido visual y se encuentra una cámara que ha sido violentadas pero los cables está bien y otra cámara que está en el separador no tiene tapa la destruyeron hay que revisar el cableado para descartar daño el cruce sigue apagado M personal  Guillermo Bravo | 81-KZM81D | GUILLERMO LEON BRAVO LUNA",
+    "costo": 3000000.0
+  },
+  {
+    "consecutivo": "119",
+    "fecha": "2026-08-11",
+    "ubicacion": "C11 K15",
+    "hallazgo": "\nSe llega al 5 20 por solicitud del coordinador de zona para verificar el funcionamiento de cruce encontrándolo apagada, se instalan las tarjetas suministradas por laboratorio, y no genera salida de lámparas, se realiza inspección visual y se evidencia que la ménsula del flujo 4 está hueca y alterado el cableado,",
+    "costo": 3000000.0
+  },
+  {
+    "consecutivo": "120",
+    "fecha": "2026-08-12",
+    "ubicacion": "C13 K102",
+    "hallazgo": "\nSe llega al 5 20 por solicitud del coordinador de zona para verificar el funcionamiento de cruce se hacen pruebas y todo está dentro de los parámetros el cruce entra en funcionamiento, pero el flujo uno no da los colores se hace una revisión visual y se encuentra en la caja que queda en el separador del flujo uno ha sido alterado el cableado y en el flujo 3 también cortaron cable.\n ",
+    "costo": 3000000.0
+  },
+  {
+    "consecutivo": "121",
+    "fecha": "2026-08-15",
+    "ubicacion": "C70 K1A5",
+    "hallazgo": "C70 K1A5 |   Se llega al 5 /20 por solicitud del coordinador de zona,la cuando se encuentra apagada  se procede a revisar el cruce se evidencia que esta vandalizado, se informa al coordinador de zona que el cableado no alcanza para dicha labor ahí 4 cajas vandalisadas desde la caja principal  la intersección continúa apagada  | 21-ONK776 | NATTIER RODRÍGUEZ, MAURICIO GARCES ESCOBAR",
+    "costo": 3000000.0
+  },
+  {
+    "consecutivo": "122",
+    "fecha": "2026-08-15",
+    "ubicacion": "C70 K7",
+    "hallazgo": "\nSe llega al 5/20 por solicitud del coordinador de zona el cruce se encuentra apagado se hace inspección de zona y se evidencia, que fue hurtado el equipo controlador",
+    "costo": 155000000.0
+  },
+  {
+    "consecutivo": "123",
+    "fecha": "2026-08-16",
+    "ubicacion": "C5O K1",
+    "hallazgo": "C5O K1 | Vandalismo  | 24-OKZ095 | IVAN ANDRES MIRAMAG GAMAJOA, JUAN CARLOS GARCIA MUÑOZ",
+    "costo": 3000000.0
+  },
+  {
+    "consecutivo": "124",
+    "fecha": "2026-08-18",
+    "ubicacion": "C70 K1A5",
+    "hallazgo": "C70 K1A5 |  | 21-ONK776 | LEANDRO LERMA CUERO, FREDY CORDOBA GARCIA, NATTIER RODRÍGUEZ",
+    "costo": 3000000.0
+  },
+  {
+    "consecutivo": "125",
+    "fecha": "2026-08-20",
+    "ubicacion": "C5 K22",
+    "hallazgo": " Se llega al cruce por solicitud del coordinador de la zona, encontrando el cruce apagado, se verifica la entrada, realizando inspección y evidenciando que el cable fue hurtado, para lo cual se destapan 5 cajas de paso y en una de ellas se identifica la acometida, se procede a introducir la sonda para reponer el cable hurtado, para lo cual se utilizaron 50 metros de cable 4x16 y 50 de 3x16",
+    "costo": 3000000.0
+  },
+  {
+    "consecutivo": "126",
+    "fecha": "2026-08-21",
+    "ubicacion": "C11 K23",
+    "hallazgo": "\nSe llega al 5 20 por solicitud del coordinador de zona para verificar el funcionamiento del cruce este se encuentra apagado Se verifica voltaje y no tiene se realiza una revisión y se visualiza el pasador del gabinete donde va la UPS está torcido se logra abrir, el equipo lo han alterado los cables están cortados y no hay UPS El cruce sigue apagado\nM personal ",
+    "costo": 2000000.0
+  },
+  {
+    "consecutivo": "127",
+    "fecha": "2026-08-25",
+    "ubicacion": "C10 K10",
+    "hallazgo": "\nSe llega al cruce por solicitud del coordinador de zona, encontrando el cruce de la C 11 funcionando y el cruce de C10 K 10 apagado, se realiza inspección evidenciando el cable cortado y hurtado daños en la caja de paso.",
+    "costo": 2000000.0
+  },
+  {
+    "consecutivo": "128",
+    "fecha": "2026-08-29",
+    "ubicacion": "C13 K44",
+    "hallazgo": "C13 K44 |  Se llega al 5.20 por solicitud del coordinador de zona,la intersección se encuentra apagada, se procede a revisar el equipo,  se evidencia que el crece esta vandalizado, en 3 cajas  cableado cortado, la cajas quedan soldadas , intersección continúa apagada.   | 21-ONK776 | GUILLERMO LEON BRAVO LUNA, MAURICIO GARCES ESCOBAR",
+    "costo": 5000000.0
+  },
+  {
+    "consecutivo": "129",
+    "fecha": "2026-08-31",
+    "ubicacion": "C70 K15",
+    "hallazgo": "Se llega a la intersección la cual se encuentra apagada, se llega para reparar la conectividad del controlador con la central scala, se ingresa a la estación 7 de agosto, luego de tener los permisos de ingreso por parte de metro Cali, se evidencia en el cuarto de equipo que el patch Core Lc/Sc fue dañado por roedores, se procede a cambiarlo por uno nuevo suministrado por bodega, se envía luz con el OTDR hasta el controlador pero no llega la luz, se inspecciona la zona y se evidencia que en la caja de paso frente a la estación fue alterada, la Fibra óptica fue cortada, y el cableado fue hurtado siendo la causa del estado del cruce la intersección continua apagada.",
+    "costo": 2000000.0
+  },
+  {
+    "consecutivo": "130",
+    "fecha": "2026-09-03",
+    "ubicacion": "C5 K50",
+    "hallazgo": "Se llega al 5 20 por solicitud del coordinador de zona para verificar el cruce y este se encuentra en intermitencia se revisa el equipo se hacen pruebas y todo dentro de lo normal se reinicia el equipo se sale inmediatamente se le hace un recorrido visual y encentrando dos cámaras alteradas sobre los flujos 3 y 4 cortaron los cables que pasa la calle ",
+    "costo": 3000000.0
+  },
+  {
+    "consecutivo": "131",
+    "fecha": "2026-09-04",
+    "ubicacion": "C34 A4N",
+    "hallazgo": "C34 A4N | C34 A2BN,A4N Se llega al 5.20 por solicitud del coordinador de la, la cuál estaba funcionando la C34 a2bn, y C34 a4n esta intermitente, se revisa el equipo controlador y imatic  donde la tarjeta fuente me arroja fallo de rojo en el flujo 4, se mide tension la cual esta en 124 vac, se miden los fusibles dende se encuentra uno quemado,  se hace inspección visual y se observa que en dicho flujo no genera salida de lámparas, se hace un recorrido y  se verifica en una caja que conecta el flujo 4 y se ve que cortaron cableado, se tapa nuevamente la caja de paso, a demás hay presencia de trabajadores de emcali quienes a su vez informan que un vehículo rebentó  los cables. La intersección del flujo1 anterior mencionado queda intermitente hasta que el realicen las respectivas reparaciones.  MKZM81D  Edwin caicedo | 81-KZM81D | EDWIN CAICEDO MOSQUERA",
+    "costo": 3000000.0
+  },
+  {
+    "consecutivo": "132",
+    "fecha": "2026-09-08",
+    "ubicacion": "C21 A8N",
+    "hallazgo": "C21 A8N | Se llega a la intersección por solicitud del coordinador de turno el cruce se encuentra apagado, debido a que fue vandalizado. Se destapa caja principal evidenciando cableado hurtado y gabinete de UPS violentado. Se reponen 106m de cable 4x16 y se sueldan 3 recámaras. Cruce queda operando. | 21-ONK776 | NATTIER RODRÍGUEZ, FREDY CORDOBA GARCIA",
+    "costo": 7520000.0
+  },
+  {
+    "consecutivo": "133",
+    "fecha": "2026-09-08",
+    "ubicacion": "C69 A3N",
+    "hallazgo": "C69 A3N | Se llega al cruce por solicitud de coordinación encontrando cruce apagado. Se destapa caja principal contigua al controlador evidenciando acometida cortada dentro de ducto de 4 pulgadas. Se hace inspección de cajas de paso. | 23-ONK964 | EDINSON WALTER SANCHEZ, JULIO CESAR CRUZ",
+    "costo": 3000000.0
+  },
+  {
+    "consecutivo": "134",
+    "fecha": "2026-09-15",
+    "ubicacion": "C16 K80",
+    "hallazgo": "C16 K80 | Se llega al cruce flujos 94 y 92 sin salida. En dos cajas vandalizaron cableado y rompieron 3 cajas de paso. Se reponen 22m de 4x16 y 21m de 3x16. Cruce queda ok y se soldan 3 cajas con lámina y concreto. | 21-ONK776 | EDWIN CAICEDO MOSQUERA, LEANDRO LERMA CUERO, NATTIER RODRÍGUEZ",
+    "costo": 6260000.0
+  },
+  {
+    "consecutivo": "135",
+    "fecha": "2026-09-23",
+    "ubicacion": "C48 K42B",
+    "hallazgo": "C48 K42B | Se llega a la intersección por solicitud del coordinador de zona, el cruce se encuentra apagado; se procede a revisar el equipo controlador y se evidencia que presenta los breakers en posición OFF. Se suben breakers y equipo arranca. En inspección visual en flujo 1 los cables que alimentan la ménsula están vandalizados y cable suelto en S1 sin llegar ningún color. Cruce queda encendido pero con salida de lámparas abajo para evitar accidentes. Continúa apagado pendiente de reposición de cableado. | 80-KZM80D | FREDY CORDOBA GARCIA",
+    "costo": 3000000.0
+  }
+]
