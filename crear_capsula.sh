@@ -27,24 +27,31 @@ echo "=================================================="
 mkdir -p "$CAPSULA_DIR" "$TMP_DIR/hermes_root" "$TMP_DIR/databases"
 chmod 700 "$CAPSULA_DIR" "$TMP_DIR"
 
-# 1. Backups atómicos de bases de datos SQLite
-echo "[1/6] Realizando backups atómicos de bases de datos SQLite..."
-if [ -f /root/.hermes/state.db ]; then
-    sqlite3 /root/.hermes/state.db ".backup '$TMP_DIR/databases/state.db'"
-fi
-if [ -f /root/.hermes/kanban.db ]; then
-    sqlite3 /root/.hermes/kanban.db ".backup '$TMP_DIR/databases/kanban.db'"
-fi
-if [ -f /root/hermes-agent/inventario_ssi.db ]; then
-    sqlite3 /root/hermes-agent/inventario_ssi.db ".backup '$TMP_DIR/databases/inventario_ssi.db'"
-fi
+# 1. Backups atómicos de TODAS las bases de datos SQLite (con verificación de integridad)
+echo "[1/6] Realizando backups atómicos de TODAS las bases SQLite..."
+DB_COUNT=0
+while IFS= read -r -d '' db; do
+    [ -s "$db" ] || continue
+    rel="${db#/root/}"
+    safe_name="${rel//\//__}"
+    dest="$TMP_DIR/databases/${safe_name}.backup"
+    sqlite3 "$db" ".timeout 10000" ".backup '$dest'"
+    chk=$(sqlite3 -readonly "$dest" "PRAGMA quick_check;" 2>&1 || true)
+    if [ "$chk" != "ok" ]; then
+        echo "ERROR: Integrity check falló en $db ($chk)" >&2
+        exit 1
+    fi
+    DB_COUNT=$((DB_COUNT + 1))
+done < <(find /root/.hermes /root/hermes-agent -maxdepth 4 -type f -name "*.db" \
+    -not -path "*/state-snapshots/*" -not -path "*/.git/*" -not -path "*/obsidian_vault/*" -print0)
+echo "    ✓ $DB_COUNT bases SQLite respaldadas atómicamente y verificadas."
 
 # 2. Exportar configuraciones del sistema
-echo "[2/6] Exportando crontab y servicio systemd..."
+echo "[2/6] Exportando crontab y servicios systemd..."
 crontab -l > "$TMP_DIR/crontab.txt" 2>/dev/null || true
-if [ -f /etc/systemd/system/hermes-gateway.service ]; then
-    cp /etc/systemd/system/hermes-gateway.service "$TMP_DIR/hermes-gateway.service"
-fi
+for unit in /etc/systemd/system/hermes-gateway.service /etc/systemd/system/sello-campo.service; do
+    [ -f "$unit" ] && cp "$unit" "$TMP_DIR/"
+done
 
 # 3. Copiar credenciales y cerebro de Hermes
 echo "[3/6] Recolectando credenciales y cerebro de Hermes..."
@@ -57,13 +64,16 @@ cp -a /root/.hermes/gcp-creds.json "$TMP_DIR/hermes_root/" 2>/dev/null || true
 cp -a /root/.hermes/memories "$TMP_DIR/hermes_root/" 2>/dev/null || true
 cp -a /root/.hermes/skills "$TMP_DIR/hermes_root/" 2>/dev/null || true
 
-# 4. Empaquetar y cifrar al vuelo con age (sin escribir tar sin cifrar a disco)
+# 4. Empaquetar y cifrar al vuelo con age (excluyendo .db vivas para evitar copias corruptas)
 echo "[4/6] Comprimiendo y cifrando cápsula ($ARCHIVO_CAPSULA)..."
 tar -czf - \
     --exclude='*.log' \
     --exclude='*.sock' \
     --exclude='*.pid' \
     --exclude='*.lock' \
+    --exclude='*.db' \
+    --exclude='*.db-wal' \
+    --exclude='*.db-shm' \
     --exclude='__pycache__' \
     -C "$TMP_DIR" . \
     -C /root hermes-agent | age -R "$AGE_PUB" -o "$ARCHIVO_CAPSULA"
