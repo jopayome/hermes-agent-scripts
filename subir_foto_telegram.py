@@ -1,1 +1,0 @@
-/root/hermes-agent/CARTUCHOS_TRABAJO/movilidad_cali/herramientas/subir_foto_telegram.py

@@ -1,1 +1,0 @@
-/root/hermes-agent/CARTUCHOS_TRABAJO/movilidad_cali/herramientas/generar_denuncia_test.py

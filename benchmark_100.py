@@ -1,1 +1,0 @@
-/root/hermes-agent/CORE_PERMANENTE/orquestador/benchmark_100.py

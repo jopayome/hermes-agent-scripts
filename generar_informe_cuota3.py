@@ -1,1 +1,0 @@
-/root/hermes-agent/CARTUCHOS_TRABAJO/movilidad_cali/herramientas/generar_informe_cuota3.py

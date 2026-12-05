@@ -1,1 +1,0 @@
-/root/hermes-agent/CORE_PERMANENTE/devops/alerta_actualizacion_apple.py

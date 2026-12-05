@@ -1,1 +1,0 @@
-/root/hermes-agent/CORE_PERMANENTE/devops/alerta_cierre_cuarentena_jev.py
