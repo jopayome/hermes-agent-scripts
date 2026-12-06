@@ -75,6 +75,18 @@ def main():
         print(json.dumps({"context": context_injection}, ensure_ascii=False))
         sys.exit(0)
 
+    # Si el mensaje contiene una URL web (no Drive), recordar usar extract_url por terminal en vez de web_extract
+    m_url = re.search(r"https?://\S+", user_message)
+    if m_url and "drive.google.com" not in m_url.group(0) and "docs.google.com" not in m_url.group(0):
+        url_clean = m_url.group(0).rstrip(".,);?!")
+        ctx = (
+            f"🌐 [LECTURA WEB HEADLESS]: El usuario compartió la URL {url_clean}. "
+            f"PROHIBIDO llamar a `web_extract` (no funciona con DuckDuckGo). "
+            f"Ejecuta `extract_url \"{url_clean}\"` vía `terminal` y responde con base en ese texto."
+        )
+        print(json.dumps({"context": ctx}, ensure_ascii=False))
+        sys.exit(0)
+
     script_path = os.path.join(BASE_DIR, "despachador_atajos.py")
     if not os.path.exists(script_path):
         script_path = "/root/hermes-agent/despachador_atajos.py"

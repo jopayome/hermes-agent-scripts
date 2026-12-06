@@ -769,12 +769,13 @@ def procesar_nivel_0(mensaje: str) -> Dict[str, Any]:
     if vandalismo_res:
         return vandalismo_res
 
-    # 3. War Room ENRUTA Táctico (<30 palabras, Regla 7 AGENTS.md)
-    for trigger, respuesta_tactica in RESPUESTAS_WAR_ROOM.items():
-        if trigger in msg_lower:
+    # 3. War Room ENRUTA Táctico (solo consultas cortas de 1 tema; preguntas compuestas van al LLM + skill contratos-movilidad)
+    if len(mensaje.strip()) <= 45:
+        matches_wr = [r for k, r in RESPUESTAS_WAR_ROOM.items() if k in msg_lower]
+        if len(set(matches_wr)) == 1:
             return {
                 "subtipo": "enruta_war_room",
-                "salida": respuesta_tactica,
+                "salida": matches_wr[0],
                 "exit_code": 0
             }
 
@@ -883,8 +884,8 @@ def procesar_nivel_0(mensaje: str) -> Dict[str, Any]:
         except Exception as e:
             return {"subtipo": "auditoria_sistema", "salida": f"Error ejecutando auditoría: {e}", "exit_code": 1}
 
-    # 8. Inventario SSI / Cruces / Seriales (Regla 4 AGENTS.md)
-    if any(k in msg_lower for k in ["inventario", "cruce", "serial", "controlador", "bodega", "switch", "ptz", "anpr", "ups", "semáforo", "semaforo"]):
+    # 8. Inventario SSI rápido (solo consultas explícitas de bodega; reportes de fallas o cruces en calle van al LLM + skill)
+    if "bodega" in msg_lower and not any(w in msg_lower for w in ["falla", "daño", "dano", "reportan", "apagado"]):
         try:
             script_rapido = "/root/hermes-agent/consultar_inventario_rapido.py"
             if os.path.exists(script_rapido):
