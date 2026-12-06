@@ -890,6 +890,8 @@ def procesar_nivel_0(mensaje: str) -> Dict[str, Any]:
             if os.path.exists(script_rapido):
                 res = subprocess.run(["python3", script_rapido, mensaje], capture_output=True, text=True, timeout=5)
                 salida = res.stdout.strip()
+                if not salida or salida.startswith("No se encontraron coincidencias"):
+                    return None
             else:
                 res = subprocess.run(["python3", "/root/hermes-agent/consultar_inventario.py", "SELECT count(*) FROM inventario_ssi"], capture_output=True, text=True, timeout=5)
                 salida = res.stdout.strip()
