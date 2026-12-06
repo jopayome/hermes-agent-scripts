@@ -1063,7 +1063,7 @@ if __name__ == "__main__":
     if as_json:
         print(json.dumps(resultado, indent=2, ensure_ascii=False))
     else:
-        if resultado.get("status") == "COMPLETED_LOCAL":
+        if resultado and resultado.get("status") == "COMPLETED_LOCAL":
             print(resultado.get("respuesta", ""))
         else:
             print(f"[REMITIR_A_LLM:N{resultado.get('nivel', 1)}] {resultado.get('destino', '')}")
