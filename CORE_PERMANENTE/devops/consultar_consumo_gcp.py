@@ -52,7 +52,7 @@ def calcular_ciclo_facturacion():
 
 def obtener_token_gcloud():
     try:
-        return subprocess.check_output("gcloud auth print-access-token", shell=True).decode().strip()
+        return subprocess.check_output("gcloud auth print-access-token", shell=True, timeout=15).decode().strip()
     except Exception as e:
         print(f"Error obteniendo token gcloud: {e}")
         return None
@@ -78,7 +78,7 @@ def consultar_metricas_completas():
     daily_hermes = {}
     totales_key_hermes = {}
     try:
-        with urllib.request.urlopen(req_hermes) as resp:
+        with urllib.request.urlopen(req_hermes, timeout=15) as resp:
             data = json.loads(resp.read().decode())
             for s in data.get("timeSeries", []):
                 cred = s["resource"]["labels"].get("credential_id", "").replace("apikey:", "")
@@ -117,7 +117,7 @@ def consultar_metricas_completas():
 
         req_p = urllib.request.Request(url_otros, headers={"Authorization": f"Bearer {token}"})
         try:
-            with urllib.request.urlopen(req_p) as resp:
+            with urllib.request.urlopen(req_p, timeout=15) as resp:
                 data_p = json.loads(resp.read().decode())
                 by_svc = {}
                 for s in data_p.get("timeSeries", []):

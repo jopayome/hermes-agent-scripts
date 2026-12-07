@@ -610,17 +610,17 @@ def cmd_publish_obsidian(args: argparse.Namespace) -> None:
         DASHBOARD_MD.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
         if not args.no_push:
-            subprocess.run(["git", "-C", str(VAULT_DIR), "pull", "--rebase", "origin", "main"], check=True)
-            subprocess.run(["git", "-C", str(VAULT_DIR), "add", str(DASHBOARD_MD)], check=True)
-            diff = subprocess.run(["git", "-C", str(VAULT_DIR), "diff", "--cached", "--quiet"])
+            subprocess.run(["git", "-C", str(VAULT_DIR), "pull", "--rebase", "--autostash", "origin", "main"], check=True, timeout=30)
+            subprocess.run(["git", "-C", str(VAULT_DIR), "add", str(DASHBOARD_MD)], check=True, timeout=30)
+            diff = subprocess.run(["git", "-C", str(VAULT_DIR), "diff", "--cached", "--quiet"], timeout=30)
             if diff.returncode != 0:
                 subprocess.run(
                     ["git", "-C", str(VAULT_DIR), "commit", "-m", f"finanzas: actualizar Dashboard_Finanzas ({mes})"],
-                    check=True,
+                    check=True, timeout=30,
                 )
-                subprocess.run(["git", "-C", str(VAULT_DIR), "push", "origin", "main"], check=True)
+                subprocess.run(["git", "-C", str(VAULT_DIR), "push", "origin", "main"], check=True, timeout=45)
             if SYNC_DRIVE_SCRIPT.exists():
-                subprocess.run([sys.executable, str(SYNC_DRIVE_SCRIPT), str(DASHBOARD_MD)], check=True)
+                subprocess.run([sys.executable, str(SYNC_DRIVE_SCRIPT), str(DASHBOARD_MD)], check=True, timeout=60)
 
         set_sync_state(conn, "last_obsidian_sync", now)
         conn.commit()

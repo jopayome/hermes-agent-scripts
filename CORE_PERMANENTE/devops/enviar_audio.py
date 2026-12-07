@@ -21,7 +21,7 @@ def generar_audio(texto: str) -> str:
         '--text', texto,
         '--write-media', str(tmp_mp3)
     ]
-    res_tts = subprocess.run(cmd_tts, capture_output=True, text=True)
+    res_tts = subprocess.run(cmd_tts, capture_output=True, text=True, timeout=45)
     if res_tts.returncode != 0 or not tmp_mp3.exists() or tmp_mp3.stat().st_size == 0:
         sys.stderr.write(f'Error generando TTS con edge-tts: {res_tts.stderr}\n')
         sys.exit(1)
@@ -34,7 +34,7 @@ def generar_audio(texto: str) -> str:
         '-vbr', 'on',
         str(final_ogg)
     ]
-    res_ffmpeg = subprocess.run(cmd_ffmpeg, capture_output=True, text=True)
+    res_ffmpeg = subprocess.run(cmd_ffmpeg, capture_output=True, text=True, timeout=45)
     
     if tmp_mp3.exists():
         tmp_mp3.unlink()

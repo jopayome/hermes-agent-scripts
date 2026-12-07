@@ -164,13 +164,13 @@ def main():
         out_file = os.path.join(OUT_DIR, f"Pareto_Peticiones_{ym}.md")
         with open(out_file, "w", encoding="utf-8") as f:
             f.write(report_md)
-        subprocess.run(["git", "-C", VAULT_DIR, "add", out_file], check=False)
-        subprocess.run(["git", "-C", VAULT_DIR, "commit", "-m", f"docs(hermes): reporte Pareto peticiones {ym}"], check=False)
-        subprocess.run(["git", "-C", VAULT_DIR, "pull", "--rebase", "--autostash", "origin", "main"], check=False)
-        subprocess.run(["git", "-C", VAULT_DIR, "push", "origin", "main"], check=False)
+        subprocess.run(["git", "-C", VAULT_DIR, "add", out_file], check=False, timeout=30)
+        subprocess.run(["git", "-C", VAULT_DIR, "commit", "-m", f"docs(hermes): reporte Pareto peticiones {ym}"], check=False, timeout=30)
+        subprocess.run(["git", "-C", VAULT_DIR, "pull", "--rebase", "--autostash", "origin", "main"], check=False, timeout=30)
+        subprocess.run(["git", "-C", VAULT_DIR, "push", "origin", "main"], check=False, timeout=45)
         sync = subprocess.run(
             ["python3", "/root/hermes-agent/sincronizar_vault_drive.py", out_file],
-            capture_output=True, text=True
+            capture_output=True, text=True, timeout=60
         )
         m_link = re.search(r"https://docs\.google\.com/\S+", sync.stdout)
         if m_link:

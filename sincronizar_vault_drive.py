@@ -268,11 +268,11 @@ def sincronizar_desde_git_diff(service, force: bool = False) -> List[Dict[str, A
     """Obtiene los archivos modificados en el último commit o staged y los sincroniza."""
     cmd = ["git", "-C", VAULT_DIR, "diff-tree", "-r", "--no-commit-id", "--name-only", "HEAD"]
     try:
-        proc = subprocess.run(cmd, capture_output=True, text=True, check=True)
+        proc = subprocess.run(cmd, capture_output=True, text=True, check=True, timeout=30)
         archivos = [line.strip() for line in proc.stdout.splitlines() if line.strip()]
     except Exception:
         cmd2 = ["git", "-C", VAULT_DIR, "status", "--porcelain"]
-        proc2 = subprocess.run(cmd2, capture_output=True, text=True)
+        proc2 = subprocess.run(cmd2, capture_output=True, text=True, timeout=30)
         archivos = [line[3:].strip() for line in proc2.stdout.splitlines() if line.strip()]
 
     resultados = []

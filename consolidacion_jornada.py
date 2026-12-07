@@ -198,10 +198,10 @@ def sincronizar_git(fecha_hoy: str):
     if not os.path.exists(os.path.join(VAULT_DIR, ".git")):
         return
     try:
-        subprocess.run(["git", "add", "-A"], cwd=VAULT_DIR, check=True)
+        subprocess.run(["git", "add", "-A"], cwd=VAULT_DIR, check=True, timeout=30)
         msg = f"chore(cierre): consolidacion de jornada {fecha_hoy}"
-        subprocess.run(["git", "commit", "-m", msg], cwd=VAULT_DIR, capture_output=True)
-        subprocess.run(["git", "pull", "--rebase", "origin", "main"], cwd=VAULT_DIR, capture_output=True, timeout=15)
+        subprocess.run(["git", "commit", "-m", msg], cwd=VAULT_DIR, capture_output=True, timeout=30)
+        subprocess.run(["git", "pull", "--rebase", "--autostash", "origin", "main"], cwd=VAULT_DIR, capture_output=True, timeout=30)
         subprocess.run(["git", "push", "origin", "main"], cwd=VAULT_DIR, capture_output=True, timeout=20)
         print("✅ Vault sincronizado con GitHub.")
     except Exception as e:

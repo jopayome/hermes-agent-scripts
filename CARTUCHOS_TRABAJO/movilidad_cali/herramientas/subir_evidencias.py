@@ -113,7 +113,7 @@ def registrar_en_bitacora(titulo, evidencias_subidas, folder_id):
     try:
         cmd_git = (
             f"cd {VAULT_DIR} && "
-            f"git pull --rebase origin main && "
+            f"git pull --rebase --autostash origin main && "
             f"git add '{bitacora_path}' && "
             f"git commit -m 'Bitacora {hoy_str} {hora_str}: Evidencias {titulo}' && "
             f"git push origin main"

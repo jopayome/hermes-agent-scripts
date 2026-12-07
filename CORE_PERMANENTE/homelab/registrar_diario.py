@@ -23,12 +23,12 @@ def registrar(titulo, contenido):
     
     # Auto git sync con pull previo para evitar conflictos
     try:
-        subprocess.run(["git", "pull", "--rebase", "origin", "main"], cwd=VAULT_DIR, capture_output=True)
-        subprocess.run(["git", "add", "."], cwd=VAULT_DIR, check=True)
-        status = subprocess.run(["git", "status", "--porcelain"], cwd=VAULT_DIR, capture_output=True, text=True)
+        subprocess.run(["git", "pull", "--rebase", "--autostash", "origin", "main"], cwd=VAULT_DIR, capture_output=True, timeout=30)
+        subprocess.run(["git", "add", "."], cwd=VAULT_DIR, check=True, timeout=30)
+        status = subprocess.run(["git", "status", "--porcelain"], cwd=VAULT_DIR, capture_output=True, text=True, timeout=30)
         if status.stdout.strip():
-            subprocess.run(["git", "commit", "-m", f"Bitacora {hoy} {hora}: {titulo}"], cwd=VAULT_DIR, check=True)
-            subprocess.run(["git", "push", "origin", "main"], cwd=VAULT_DIR, check=True)
+            subprocess.run(["git", "commit", "-m", f"Bitacora {hoy} {hora}: {titulo}"], cwd=VAULT_DIR, check=True, timeout=30)
+            subprocess.run(["git", "push", "origin", "main"], cwd=VAULT_DIR, check=True, timeout=45)
             print(f"✅ Entrada registrada y sincronizada a GitHub: 01_Diario/{hoy}.md")
         else:
             print(f"✅ Entrada guardada localmente: 01_Diario/{hoy}.md")
