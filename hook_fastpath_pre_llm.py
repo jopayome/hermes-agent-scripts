@@ -46,7 +46,7 @@ def es_fastpath_inequivoco(msg_l: str) -> bool:
         "casa", "/casa", "estado casa", "estado de la casa", "luces",
         "comedor", "/comedor", "balcon", "balcón", "/balcon", "/balcón",
         "impresora", "/impresora", "apagar luces", "/apagar_luces",
-        "encender tv", "apagar tv", "prende tv", "apaga tv",
+        "encender tv", "apagar tv", "prende tv", "apaga tv", "smart tv", "tv",
     }
     if msg_l in dom_exact:
         return True
@@ -85,7 +85,8 @@ def main():
     if not user_message:
         sys.exit(0)
 
-    msg_l = re.sub(r'\s+', ' ', user_message.lower()).strip(" ?!.,¡¿")
+    msg_l = re.sub(r'^[^\w/]+', '', user_message.lower())
+    msg_l = re.sub(r'\s+', ' ', msg_l).strip(" ?!.,¡¿")
 
     # 1. Delegación explícita a Anti Engine
     es_orden_anti = bool(
