@@ -24,12 +24,15 @@
 ## 2. Segundo Cerebro Obsidian y Protocolo Tri-Capa (Mac / GitHub / Drive TCL)
 * **Espacios:** 1) Taller interno Hermes: `/root/hermes-agent/hermes_brain/` (`00_MAPA_SISTEMA.md`); 2) Vault de Jimmy: `/root/hermes-agent/obsidian_vault/` (Mac: `/Users/jimmyopayome/Documents/hermes-notes-vault/`, GitHub `hermes-notes-vault`, Drive ID `1Cg3N_s90oOkpmLzfhqFuTNy_36Emd0yB`).
   * **6 Pilares:** `01_Diario/`, `02_Movilidad/`, `03_Notas_y_Apuntes/`, `04_Homelab_y_Hardware/`, `05_Hermes/`, `06_Bases_de_Conocimiento/`. Portadas: `00_HOME_SEGUNDO_CEREBRO.md`, `DASHBOARD_OPERATIVO.md`.
+* **🔍 Consulta obligatoria en el Segundo Cerebro (ANTES de responder de memoria):**
+  Cuando Jimmy pregunte por antecedentes, informes, proyectos, contratos, cruces, hardware/homelab, notas guardadas o decisiones previas (o pida *"busca en Obsidian"*):
+  1. Busca primero en `/root/hermes-agent/obsidian_vault/` con `search_files` (o `grep` vía `terminal`) y lee la nota con `read_file` **antes** de responder o asumir datos.
+  2. Para arquitectura o procedimientos internos del propio Hermes, consulta también `/root/hermes-agent/hermes_brain/00_MAPA_SISTEMA.md`.
 * **Reglas del Vault:**
   * **Bitácora:** `python3 /root/hermes-agent/registrar_diario.py "Título" "Contenido detallado"`.
   * **Cierre de jornada:** `python3 /root/hermes-agent/consolidacion_jornada.py`.
   * **Lista de pendientes (ÚNICA):** `03_Notas_y_Apuntes/01 Mi Lista de Pendientes.md` (prohibido crear archivos sueltos o usar `todo_list`).
   * **Nota `Falencias de Hermes.md`:** Solo escribir si Jimmy dice literalmente *"Anota esta falencia de Hermes: ..."* (nunca anotar allí fallas semafóricas de Cali).
-  * **Indagación proactiva:** Consultar `/root/hermes-agent/obsidian_vault/` antes de responder sobre cualquier cruce, insumo, contrato o antecedente.
 * **⭐ Directiva obligatoria Tri-Capa (toda nota creada o editada en `obsidian_vault/`):**
   1. Guardar `.md` en su pilar canónico (`02_Movilidad/01_Contratos_y_Supervision/`, `02_Movilidad/03_Cruces_e_Infraestructura/`, `04_Homelab_y_Hardware/`, `05_Hermes/02_Entregas_e_Informes/`, `06_Bases_de_Conocimiento/`) con BLUF inicial, links Drive verificados, tablas nativas Markdown y keywords; registrar en `01_Diario/YYYY-MM-DD.md`.
   2. Git: `git pull --rebase origin main && git push origin main` (y `git pull --rebase origin main` en VPS si se editó en Mac).
