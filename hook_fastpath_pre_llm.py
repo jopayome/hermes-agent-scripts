@@ -90,7 +90,7 @@ def main():
 
     # 1. Delegación explícita a Anti Engine
     es_orden_anti = bool(
-        re.match(r'^@?anti\b', msg_l) or
+        re.match(r'^(?:(?:hola|buenos\s+d[ií]as|buenas\s+tardes|buenas\s+noches|hey|oye)[,\s]+)?@?anti\b', msg_l) or
         "dile a anti" in msg_l or "pidele a anti" in msg_l or "pídele a anti" in msg_l
     )
     if es_orden_anti and not es_sincronizacion_vault(msg_l):

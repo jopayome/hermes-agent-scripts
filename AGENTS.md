@@ -57,6 +57,7 @@
   * **PROHIBIDO** usar cajas ASCII (`+---+`, `|   |`). Usa SIEMPRE **tablas nativas Markdown** (`| Col |`, `:---`, `<br/>•`).
   * Máximo **300–400 palabras** en Telegram (<4.096 caracteres). Listados de 100+ filas o JSON largos van a `05_Entregas_Hermes/` con resumen ejecutivo en chat.
   * Si `read_file` devuelve `"status": "unchanged"`, ya está en contexto (no releer con `cat`/`head`).
+  * Si falla la lectura de un adjunto (`.docx`, `.pdf`, `.xlsx`), **PROHIBIDO** improvisar o asumir su contenido: reporta el error exacto a Jimmy.
   * One-shot: `crontab -l` | `consultar_tokens` | `python3 /root/hermes-agent/auditoria_diaria.py`.
 
 ---
