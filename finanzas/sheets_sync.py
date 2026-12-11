@@ -30,7 +30,7 @@ HEADERS = {
     "Movimientos": [
         "ID", "Fecha", "Mes", "Tipo", "Monto", "Moneda",
         "Cuenta", "Cuenta Destino", "Categoria", "Comercio",
-        "Descripcion", "Origen", "Estado",
+        "Descripcion", "Origen", "Estado", "Ajuste",
     ],
     "Resumen Mensual": [
         "Mes (YYYY-MM)", "Ingresos", "Gastos", "Ahorro Neto",
@@ -167,7 +167,7 @@ def _build_movimientos_rows(conn: sqlite3.Connection) -> list[list]:
         SELECT m.id, m.fecha, substr(m.fecha, 1, 7) AS mes, m.tipo, m.monto,
                c.moneda, c.nombre AS cuenta, COALESCE(cd.nombre, '') AS cuenta_destino,
                COALESCE(cat.nombre, 'Por clasificar') AS categoria,
-               m.comercio, m.descripcion, m.origen, m.estado
+               m.comercio, m.descripcion, m.origen, m.estado, m.es_ajuste
         FROM movimientos m
         JOIN cuentas c ON c.id = m.cuenta_id
         LEFT JOIN cuentas cd ON cd.id = m.cuenta_destino_id
@@ -180,6 +180,7 @@ def _build_movimientos_rows(conn: sqlite3.Connection) -> list[list]:
         rows.append([
             r[0], r[1], r[2], r[3], float(r[4]), r[5],
             r[6], r[7], r[8], r[9], r[10], r[11], r[12],
+            "Si" if r[13] else "",
         ])
     return rows
 
@@ -193,7 +194,7 @@ def _build_resumen_mensual_rows(conn: sqlite3.Connection, now_str: str) -> list[
                COALESCE(SUM(CASE WHEN tipo = 'gasto' THEN monto ELSE 0 END), 0) AS gastos,
                COUNT(*) AS total_mov
         FROM movimientos
-        WHERE estado != 'anulado'
+        WHERE estado != 'anulado' AND es_ajuste = 0
         GROUP BY substr(fecha, 1, 7)
         ORDER BY mes DESC
         """
@@ -222,6 +223,7 @@ def _build_presupuesto_rows(conn: sqlite3.Connection) -> list[list]:
                      AND substr(m.fecha, 1, 7) = p.anio_mes
                      AND m.tipo = 'gasto'
                      AND m.estado != 'anulado'
+                     AND m.es_ajuste = 0
                ), 0) AS ejecutado
         FROM presupuestos p
         JOIN categorias cat ON cat.id = p.categoria_id

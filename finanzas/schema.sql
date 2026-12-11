@@ -43,6 +43,7 @@ CREATE TABLE IF NOT EXISTS movimientos (
     hash_unico TEXT NOT NULL UNIQUE,
     gmail_msg_id TEXT UNIQUE,
     estado TEXT NOT NULL DEFAULT 'confirmado' CHECK(estado IN ('confirmado', 'por_clasificar', 'anulado')),
+    es_ajuste INTEGER NOT NULL DEFAULT 0,
     creado_en TEXT NOT NULL DEFAULT (datetime('now', 'localtime'))
 );
 
@@ -79,9 +80,24 @@ CREATE TABLE IF NOT EXISTS sync_state (
     actualizado_en TEXT NOT NULL DEFAULT (datetime('now', 'localtime'))
 );
 
+-- 7. Motor de aprendizaje: reglas de categorizacion automatica por comercio
+CREATE TABLE IF NOT EXISTS reglas_categorizacion (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    patron TEXT NOT NULL UNIQUE,
+    comercio_ejemplo TEXT NOT NULL DEFAULT '',
+    categoria_id INTEGER NOT NULL REFERENCES categorias(id),
+    tipo TEXT NOT NULL DEFAULT 'gasto',
+    confianza REAL NOT NULL DEFAULT 1.0,
+    veces_origen INTEGER NOT NULL DEFAULT 0,
+    veces_usada INTEGER NOT NULL DEFAULT 0,
+    creado_en TEXT NOT NULL DEFAULT (datetime('now', 'localtime')),
+    actualizado_en TEXT NOT NULL DEFAULT (datetime('now', 'localtime'))
+);
+
 -- Indices de rendimiento
 CREATE INDEX IF NOT EXISTS idx_movimientos_fecha ON movimientos(fecha);
 CREATE INDEX IF NOT EXISTS idx_movimientos_cuenta ON movimientos(cuenta_id);
 CREATE INDEX IF NOT EXISTS idx_movimientos_categoria ON movimientos(categoria_id);
 CREATE INDEX IF NOT EXISTS idx_movimientos_estado ON movimientos(estado);
 CREATE INDEX IF NOT EXISTS idx_presupuestos_mes ON presupuestos(anio_mes);
+CREATE INDEX IF NOT EXISTS idx_reglas_patron ON reglas_categorizacion(patron);
