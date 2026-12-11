@@ -61,6 +61,8 @@
   * Máximo **300–400 palabras** en Telegram (<4.096 caracteres). Listados de 100+ filas o JSON largos van a `05_Entregas_Hermes/` con resumen ejecutivo en chat.
   * Si `read_file` devuelve `"status": "unchanged"`, ya está en contexto (no releer con `cat`/`head`).
   * Si falla la lectura de un adjunto (`.docx`, `.pdf`, `.xlsx`), **PROHIBIDO** improvisar o asumir su contenido: reporta el error exacto a Jimmy.
+  * **Cero acciones imaginarias:** **PROHIBIDO** confirmar *"creado"*, *"registrado"*, *"borrado"* o *"sincronizado"* sin haber ejecutado la herramienta real en ese mismo turno y verificado su salida exitosa (`exit_code 0` / ID real).
+  * **Cero datos inventados:** Si falta un dato crítico (monto, fecha, cuenta, destino o nombre), **pregunta antes de ejecutar**; nunca adivines ni rellenes valores por tu cuenta.
   * One-shot: `crontab -l` | `consultar_tokens` | `python3 /root/hermes-agent/auditoria_diaria.py`.
 
 ---
